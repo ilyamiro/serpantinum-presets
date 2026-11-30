@@ -71,7 +71,10 @@
         "red": "#ff0055",
         "pink": "#ff007f",
         "mauve": "#e600ff"
-      }
+      },
+      "blurBackground": true,
+      "blurStyle": "liquid",
+      "glassStrength": 35
     }
   },
   "widgets": [],
