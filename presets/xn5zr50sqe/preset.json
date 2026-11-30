@@ -142,6 +142,20 @@
       "stretchHeight": false
     },
     {
+      "type": "image",
+      "wType": "image",
+      "wVariant": "round",
+      "wX": 78,
+      "wY": 636,
+      "wWidth": 360,
+      "wHeight": 360,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false,
+      "wImage": "image-0"
+    },
+    {
       "type": "music",
       "wType": "music",
       "wVariant": "simpleLyrics",
@@ -229,6 +243,15 @@
   "canvas": {
     "width": 1920,
     "height": 1200
+  },
+  "images": {
+    "image-0": {
+      "file": "image-0.jpg",
+      "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-xn5zr50sqe/image-0.jpg",
+      "sha256": "823c7b2a283ff8b7c5804680ce0306cf4c47814901a32ca505bdfe816957b1c8",
+      "width": 766,
+      "height": 400
+    }
   },
   "wallpaper": {
     "file": "wallpaper.jpg",
