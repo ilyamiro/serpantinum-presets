@@ -136,26 +136,6 @@
       "exclusive": true,
       "autohide": true,
       "autohideTimeout": 1000,
-      "apps": [
-        {
-          "name": "Brave",
-          "comment": "Доступ в Интернет",
-          "desktop_id": "brave-browser",
-          "icon": "brave-desktop"
-        },
-        {
-          "name": "Telegram",
-          "comment": "New era of messaging",
-          "desktop_id": "org.telegram.desktop",
-          "icon": "org.telegram.desktop"
-        },
-        {
-          "name": "PulseEffects",
-          "comment": "Аудиоэффекты для приложений PulseAudio",
-          "desktop_id": "com.github.wwmm.pulseeffects",
-          "icon": "com.github.wwmm.pulseeffects"
-        }
-      ],
       "overrideBoundsCorrection": false,
       "enableScrolling": false,
       "visibleElements": 7,
