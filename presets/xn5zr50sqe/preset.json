@@ -71,17 +71,15 @@
         ]
       },
       "workspacesStyle": "christmas",
-      "timeStyle": "christmas",
+      "timeStyle": "badge",
       "weatherStyle": "christmas",
-      "sysmonStyle": "christmas",
-      "kbStyle": "christmas",
+      "sysmonStyle": "wave",
+      "kbStyle": "text",
       "wifiStyle": "christmas",
-      "btStyle": "christmas",
+      "btStyle": "text",
       "volStyle": "christmas",
-      "batStyle": "christmas",
-      "menuStyle": "christmas",
-      "mediaStyle": "christmas",
-      "trayStyle": "christmas"
+      "batStyle": "text",
+      "workspaceCount": 5
     },
     "dock": {
       "enabled": true,
