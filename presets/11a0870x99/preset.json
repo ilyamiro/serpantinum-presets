@@ -103,9 +103,6 @@
         "nightlight",
         "shuffle"
       ],
-      "workspaces": {
-        "perMonitorNumbering": false
-      },
       "volStyle": "button",
       "mediaHideWhenIdle": true,
       "mediaStyle": "classic",

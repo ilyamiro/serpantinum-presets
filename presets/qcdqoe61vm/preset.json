@@ -135,10 +135,6 @@
       "menuStyle": "icon",
       "menuShowLauncher": true,
       "mediaHideWhenIdle": false,
-      "workspaces": {
-        "perMonitorNumbering": false,
-        "groupSize": 6
-      },
       "menuShowNightLight": false,
       "menuShowCaffeine": false,
       "menuItems": [
