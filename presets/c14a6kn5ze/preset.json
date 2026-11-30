@@ -1,0 +1,47 @@
+{
+  "format": 1,
+  "kind": "serpantinum-preset",
+  "id": "c14a6kn5ze",
+  "name": "violet-white ghost in the shell",
+  "description": "",
+  "tags": [],
+  "author": {
+    "id": 193549308,
+    "login": "eclipse0323"
+  },
+  "created": 1796035875222,
+  "shellVersion": "2.6.1",
+  "palette": {
+    "base": "#ffffff",
+    "mantle": "#f5f2fa",
+    "crust": "#fbf8ff",
+    "surface0": "#efedf4",
+    "surface1": "#e9e7ef",
+    "surface2": "#e4e1e9",
+    "overlay0": "#303036",
+    "overlay1": "#303036",
+    "overlay2": "#303036",
+    "text": "#1b1b21",
+    "subtext0": "#46464f",
+    "subtext1": "#767680",
+    "blue": "#525b92",
+    "sapphire": "#dee0ff",
+    "teal": "#5b5d72",
+    "green": "#5b5d72",
+    "yellow": "#e0e1f9",
+    "peach": "#77536d",
+    "maroon": "#ffdad6",
+    "red": "#ba1a1a",
+    "pink": "#ffd7f1",
+    "mauve": "#525b92"
+  },
+  "settings": {},
+  "widgets": [],
+  "wallpaper": {
+    "file": "wallpaper.jpg",
+    "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-c14a6kn5ze/wallpaper.jpg",
+    "sha256": "837aef32d603264a26164cd25debcb3dff3ef72700b5b7529c955b68f6193243",
+    "width": 1900,
+    "height": 1200
+  }
+}
