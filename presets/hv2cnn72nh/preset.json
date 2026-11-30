@@ -1,0 +1,211 @@
+{
+  "format": 1,
+  "kind": "serpantinum-preset",
+  "id": "hv2cnn72nh",
+  "name": "Burger",
+  "description": "Burger Humour",
+  "tags": [
+    "burger"
+  ],
+  "author": {
+    "id": 236038644,
+    "login": "gurkenei"
+  },
+  "created": 1796060134376,
+  "shellVersion": "2.6.2",
+  "palette": {
+    "base": "#011627",
+    "mantle": "#01111d",
+    "crust": "#010a12",
+    "surface0": "#0b2942",
+    "surface1": "#11375c",
+    "surface2": "#1d3b5a",
+    "overlay0": "#5f7e97",
+    "overlay1": "#7e97ab",
+    "overlay2": "#9cb2c3",
+    "text": "#d6deeb",
+    "subtext0": "#637777",
+    "subtext1": "#a1b0b8",
+    "blue": "#82aaff",
+    "sapphire": "#7fdbca",
+    "teal": "#7fdbca",
+    "green": "#22da6e",
+    "yellow": "#ecc48d",
+    "peach": "#f78c6c",
+    "maroon": "#e35656",
+    "red": "#ef5350",
+    "pink": "#ff5874",
+    "mauve": "#c792ea"
+  },
+  "settings": {
+    "bar": {
+      "position": "top",
+      "width": 100,
+      "height": 40,
+      "style": "modular",
+      "distinctPills": false,
+      "centerByEdges": true,
+      "time": {
+        "format": "HH:mm:ss"
+      },
+      "autohide": false,
+      "autohideTimeout": 1000,
+      "groupColors": {
+        "g_kb": "#cdbdff"
+      },
+      "modules": {
+        "left": [
+          "left",
+          "workspaces"
+        ],
+        "center": [
+          "info",
+          "weather"
+        ],
+        "right": [
+          "tray",
+          [
+            "kb",
+            "wifi",
+            "bt",
+            "vol",
+            "bat"
+          ]
+        ]
+      },
+      "workspacesStyle": "numbers",
+      "menuStyle": "icon"
+    },
+    "theme": {
+      "fontFamily": "Noto Sans",
+      "borderRadius": 8,
+      "elementOpacity": 60,
+      "blurBackground": true,
+      "blurStyle": "blur",
+      "matugen": false,
+      "colors": {
+        "base": "#011627",
+        "blue": "#82aaff",
+        "crust": "#010a12",
+        "green": "#22da6e",
+        "mantle": "#01111d",
+        "maroon": "#e35656",
+        "mauve": "#c792ea",
+        "overlay0": "#5f7e97",
+        "overlay1": "#7e97ab",
+        "overlay2": "#9cb2c3",
+        "peach": "#f78c6c",
+        "pink": "#ff5874",
+        "red": "#ef5350",
+        "sapphire": "#7fdbca",
+        "subtext0": "#637777",
+        "subtext1": "#a1b0b8",
+        "surface0": "#0b2942",
+        "surface1": "#11375c",
+        "surface2": "#1d3b5a",
+        "teal": "#7fdbca",
+        "text": "#d6deeb",
+        "yellow": "#ecc48d"
+      },
+      "christmasDecorations": false
+    },
+    "lockscreen": {
+      "backgroundMode": "follow"
+    },
+    "notifications": {
+      "position": "top right",
+      "horizontalPosition": 88,
+      "verticalPosition": 15,
+      "showEmptyGraphic": true
+    },
+    "dock": {
+      "enabled": false,
+      "position": "bottom",
+      "onTop": true,
+      "elementSize": 44,
+      "floating": false,
+      "background": true,
+      "exclusive": false,
+      "autohide": false,
+      "smartAutohide": true,
+      "autohideTimeout": 1000,
+      "overrideBoundsCorrection": false,
+      "enableScrolling": false,
+      "visibleElements": 7,
+      "scrollingElements": 7,
+      "maxVisibleElements": 7,
+      "maxElements": 7,
+      "hoverScale": 120,
+      "cascadeScale": false,
+      "focusRunning": true,
+      "showRunningIndicators": true,
+      "showRunningApps": false,
+      "runningScope": "auto"
+    }
+  },
+  "widgets": [
+    {
+      "type": "time",
+      "wType": "time",
+      "wVariant": "digital",
+      "wX": 760,
+      "wY": 143,
+      "wWidth": 360,
+      "wHeight": 240,
+      "wOpacity": 0.6642857142857143,
+      "wRotation": 0,
+      "wId": "w_1796059543500_946",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "music",
+      "wType": "music",
+      "wVariant": "full",
+      "wX": 1536.8387515376694,
+      "wY": 877,
+      "wWidth": 332.3224969246612,
+      "wHeight": 120,
+      "wOpacity": 0.4142857142857143,
+      "wRotation": 0,
+      "wId": "w_1796059616942_812",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "image",
+      "wType": "image",
+      "wVariant": "rect",
+      "wX": 0,
+      "wY": 83,
+      "wWidth": 300,
+      "wHeight": 200,
+      "wOpacity": 0.45714285714285713,
+      "wRotation": 0,
+      "wId": "w_1796060002110_528",
+      "stretchWidth": false,
+      "stretchHeight": false,
+      "wImage": "image-0"
+    }
+  ],
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "images": {
+    "image-0": {
+      "file": "image-0.jpg",
+      "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-hv2cnn72nh/image-0.jpg",
+      "sha256": "a54a5ee63c9d6bb00101b4e8bfbb1a0bcbc5393771b4d0e527404f315f7ad27d",
+      "width": 348,
+      "height": 291
+    }
+  },
+  "wallpaper": {
+    "file": "wallpaper.jpg",
+    "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-hv2cnn72nh/wallpaper.jpg",
+    "sha256": "886f0b4a07c5badd4d30af15fba17e9eca3769d54a31d877b1ce64b8304af4a1",
+    "width": 1920,
+    "height": 1080
+  }
+}
