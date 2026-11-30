@@ -37,7 +37,43 @@
     "pink": "#ff007f",
     "mauve": "#e600ff"
   },
-  "settings": {},
+  "settings": {
+    "bar": {
+      "position": "left",
+      "style": "solid"
+    },
+    "dock": {
+      "enabled": true,
+      "position": "left",
+      "floating": true
+    },
+    "theme": {
+      "colors": {
+        "base": "#101014",
+        "mantle": "#0a0a0d",
+        "crust": "#050506",
+        "surface0": "#1a1a24",
+        "surface1": "#262636",
+        "surface2": "#333348",
+        "overlay0": "#4d4d6c",
+        "overlay1": "#666690",
+        "overlay2": "#8080b3",
+        "text": "#00f0ff",
+        "subtext0": "#d0006f",
+        "subtext1": "#ff007f",
+        "blue": "#00f0ff",
+        "sapphire": "#00a8ff",
+        "teal": "#00f0ff",
+        "green": "#00ff66",
+        "yellow": "#ffea00",
+        "peach": "#ffb800",
+        "maroon": "#ff0055",
+        "red": "#ff0055",
+        "pink": "#ff007f",
+        "mauve": "#e600ff"
+      }
+    }
+  },
   "widgets": [],
   "wallpaper": {
     "file": "wallpaper.jpg",

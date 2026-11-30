@@ -35,7 +35,54 @@
     "pink": "#f4a6b4",
     "mauve": "#d92f43"
   },
-  "settings": {},
+  "settings": {
+    "bar": {
+      "position": "left",
+      "style": "solid",
+      "workspacesStyle": "christmas-2",
+      "timeStyle": "christmas",
+      "sysmonStyle": "christmas",
+      "batStyle": "christmas",
+      "wifiStyle": "christmas",
+      "btStyle": "christmas",
+      "volStyle": "christmas",
+      "kbStyle": "christmas",
+      "menuStyle": "christmas",
+      "mediaStyle": "christmas",
+      "trayStyle": "christmas",
+      "weatherStyle": "christmas"
+    },
+    "dock": {
+      "enabled": false
+    },
+    "theme": {
+      "colors": {
+        "base": "#0f2419",
+        "mantle": "#0b1d14",
+        "crust": "#08160f",
+        "surface0": "#173323",
+        "surface1": "#1f402d",
+        "surface2": "#2a4f39",
+        "overlay0": "#4d7560",
+        "overlay1": "#668c77",
+        "overlay2": "#80a28f",
+        "text": "#fdf8ee",
+        "subtext0": "#c9d6cc",
+        "subtext1": "#e3e9e2",
+        "blue": "#a8d8f0",
+        "sapphire": "#7cc0e3",
+        "teal": "#5cc9a7",
+        "green": "#3fae5a",
+        "yellow": "#f6c945",
+        "peach": "#e5975a",
+        "maroon": "#a3162b",
+        "red": "#d62839",
+        "pink": "#f4a6b4",
+        "mauve": "#d92f43"
+      },
+      "christmasDecorations": true
+    }
+  },
   "widgets": [],
   "wallpaper": {
     "file": "wallpaper.jpg",
