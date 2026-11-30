@@ -1,0 +1,47 @@
+{
+  "format": 1,
+  "kind": "serpantinum-preset",
+  "id": "28bocs5nqu",
+  "name": "grey lain",
+  "description": "",
+  "tags": [],
+  "author": {
+    "id": 193549308,
+    "login": "eclipse0323"
+  },
+  "created": 1796035911267,
+  "shellVersion": "2.6.1",
+  "palette": {
+    "base": "#000000",
+    "mantle": "#050505",
+    "crust": "#000000",
+    "surface0": "#1a1a1a",
+    "surface1": "#2a2a2a",
+    "surface2": "#3a3a3a",
+    "overlay0": "#5a5a5a",
+    "overlay1": "#7a7a7a",
+    "overlay2": "#9a9a9a",
+    "text": "#ffffff",
+    "subtext0": "#a0a0a0",
+    "subtext1": "#c0c0c0",
+    "blue": "#ffffff",
+    "sapphire": "#e0e0e0",
+    "teal": "#c0c0c0",
+    "green": "#ffffff",
+    "yellow": "#ffffff",
+    "peach": "#cccccc",
+    "maroon": "#808080",
+    "red": "#a0a0a0",
+    "pink": "#e0e0e0",
+    "mauve": "#d0d0d0"
+  },
+  "settings": {},
+  "widgets": [],
+  "wallpaper": {
+    "file": "wallpaper.jpg",
+    "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-28bocs5nqu/wallpaper.jpg",
+    "sha256": "ab220afd2a6f4d452521ae4025166294135c21e03cafa6270f9072b859806ba7",
+    "width": 2560,
+    "height": 1440
+  }
+}
