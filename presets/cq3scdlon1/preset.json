@@ -1,0 +1,414 @@
+{
+  "format": 1,
+  "kind": "serpantinum-preset",
+  "id": "cq3scdlon1",
+  "name": "christmas cars",
+  "description": "merry christmas! (im sorry this is the only idea i had)",
+  "tags": [
+    "christmas"
+  ],
+  "author": {
+    "id": 316907926,
+    "login": "rxp1dx"
+  },
+  "created": 1796041983307,
+  "shellVersion": "2.6.1",
+  "palette": {
+    "base": "#0f2419",
+    "mantle": "#0b1d14",
+    "crust": "#08160f",
+    "surface0": "#173323",
+    "surface1": "#1f402d",
+    "surface2": "#2a4f39",
+    "overlay0": "#4d7560",
+    "overlay1": "#668c77",
+    "overlay2": "#80a28f",
+    "text": "#fdf8ee",
+    "subtext0": "#c9d6cc",
+    "subtext1": "#e3e9e2",
+    "blue": "#a8d8f0",
+    "sapphire": "#7cc0e3",
+    "teal": "#5cc9a7",
+    "green": "#3fae5a",
+    "yellow": "#f6c945",
+    "peach": "#e5975a",
+    "maroon": "#a3162b",
+    "red": "#d62839",
+    "pink": "#f4a6b4",
+    "mauve": "#d92f43"
+  },
+  "settings": {
+    "bar": {
+      "position": "top",
+      "width": 100,
+      "height": 43,
+      "style": "modular",
+      "distinctPills": true,
+      "centerByEdges": true,
+      "time": {
+        "format": "HH:mm:ss"
+      },
+      "autohide": true,
+      "autohideTimeout": 500,
+      "groupColors": {
+        "g_kb": "#5a3d59"
+      },
+      "modules": {
+        "left": [
+          "left",
+          "workspaces"
+        ],
+        "center": [
+          "weather",
+          "timedate"
+        ],
+        "right": [
+          "tray",
+          [
+            "kb",
+            "wifi",
+            "bt",
+            "vol",
+            "bat"
+          ]
+        ]
+      },
+      "opacity": 100,
+      "menuItems": [
+        "settings",
+        "launcher",
+        "colorpicker",
+        "clipboard",
+        "nightlight",
+        "caffeine",
+        "shuffle"
+      ],
+      "menuStyle": "christmas",
+      "mediaHideWhenIdle": true,
+      "mediaStyle": "christmas",
+      "workspacesStyle": "christmas-2",
+      "timeStyle": "christmas",
+      "weatherStyle": "christmas",
+      "sysmonStyle": "christmas",
+      "kbStyle": "christmas",
+      "wifiStyle": "christmas",
+      "btStyle": "christmas",
+      "volStyle": "christmas",
+      "batStyle": "christmas",
+      "trayStyle": "christmas",
+      "visAccent": "blue",
+      "trayAccent": "blue"
+    },
+    "theme": {
+      "fontFamily": "Misc Fixed",
+      "borderRadius": 8,
+      "matugen": false,
+      "mode": "dark",
+      "elementOpacity": 0,
+      "blurBackground": true,
+      "blurStyle": "blur",
+      "colors": {
+        "base": "#0f2419",
+        "blue": "#a8d8f0",
+        "crust": "#08160f",
+        "green": "#3fae5a",
+        "mantle": "#0b1d14",
+        "maroon": "#a3162b",
+        "mauve": "#d92f43",
+        "overlay0": "#4d7560",
+        "overlay1": "#668c77",
+        "overlay2": "#80a28f",
+        "peach": "#e5975a",
+        "pink": "#f4a6b4",
+        "red": "#d62839",
+        "sapphire": "#7cc0e3",
+        "subtext0": "#c9d6cc",
+        "subtext1": "#e3e9e2",
+        "surface0": "#173323",
+        "surface1": "#1f402d",
+        "surface2": "#2a4f39",
+        "teal": "#5cc9a7",
+        "text": "#fdf8ee",
+        "yellow": "#f6c945"
+      },
+      "christmasDecorations": true
+    },
+    "notifications": {
+      "position": "top right",
+      "defaultStyle": "christmas",
+      "screenshotStyle": "christmas",
+      "weatherStyle": "christmas",
+      "batteryStyle": "christmas",
+      "updateStyle": "christmas"
+    },
+    "dock": {
+      "enabled": true,
+      "position": "bottom",
+      "onTop": false,
+      "elementSize": 44,
+      "floating": true,
+      "background": false,
+      "exclusive": false,
+      "autohide": true,
+      "smartAutohide": false,
+      "autohideTimeout": 750,
+      "overrideBoundsCorrection": false,
+      "enableScrolling": false,
+      "visibleElements": 7,
+      "scrollingElements": 7,
+      "maxVisibleElements": 7,
+      "maxElements": 7,
+      "hoverScale": 160,
+      "cascadeScale": false,
+      "iconsOnly": false,
+      "focusRunning": true,
+      "showRunningIndicators": true,
+      "showRunningApps": true,
+      "runningScope": "auto"
+    },
+    "lockscreen": {
+      "backgroundMode": "follow"
+    },
+    "wallpaperTransition": {
+      "mode": "random",
+      "pool": [
+        "fade",
+        "wipe",
+        "circle",
+        "swipe",
+        "paint",
+        "wave",
+        "blinds",
+        "clock",
+        "hex",
+        "ink"
+      ],
+      "effects": {
+        "fade": {
+          "duration": 1000
+        },
+        "wipe": {
+          "duration": 1600,
+          "orientation": "random"
+        },
+        "circle": {
+          "duration": 1600,
+          "origin": "random"
+        },
+        "swipe": {
+          "duration": 1600,
+          "direction": "random"
+        },
+        "paint": {
+          "duration": 2400
+        },
+        "wave": {
+          "duration": 1800,
+          "direction": "random"
+        },
+        "blinds": {
+          "duration": 1600,
+          "orientation": "random"
+        },
+        "clock": {
+          "duration": 1800,
+          "origin": "center"
+        },
+        "hex": {
+          "duration": 2000,
+          "size": 80
+        },
+        "ink": {
+          "duration": 3000
+        }
+      }
+    },
+    "osd": {
+      "showCapsLock": false,
+      "horizontalPosition": 90,
+      "verticalPosition": 90
+    },
+    "launcher": {
+      "position": "center"
+    }
+  },
+  "widgets": [
+    {
+      "type": "music",
+      "wType": "music",
+      "wVariant": "full",
+      "wX": 0,
+      "wY": 0,
+      "wWidth": 340,
+      "wHeight": 120,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1796040889642_431",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "weather",
+      "wType": "weather",
+      "wVariant": "compact",
+      "wX": 355,
+      "wY": 0,
+      "wWidth": 250,
+      "wHeight": 120,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1796040898192_220",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "battery",
+      "wType": "battery",
+      "wVariant": "default",
+      "wX": 638,
+      "wY": 5,
+      "wWidth": 262,
+      "wHeight": 110,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1796040943768_116",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "cpu",
+      "wType": "cpu",
+      "wVariant": "default",
+      "wX": 0,
+      "wY": 140,
+      "wWidth": 180,
+      "wHeight": 130,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1796040917759_410",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "disk",
+      "wType": "disk",
+      "wVariant": "default",
+      "wX": 212,
+      "wY": 140,
+      "wWidth": 180,
+      "wHeight": 130,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1796040940083_554",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "temp",
+      "wType": "temp",
+      "wVariant": "default",
+      "wX": 424,
+      "wY": 140,
+      "wWidth": 180,
+      "wHeight": 130,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1796040937185_338",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "ram",
+      "wType": "ram",
+      "wVariant": "default",
+      "wX": 638,
+      "wY": 140,
+      "wWidth": 180,
+      "wHeight": 130,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1796040933728_100",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "time",
+      "wType": "time",
+      "wVariant": "lockscreen",
+      "wX": 934,
+      "wY": 5,
+      "wWidth": 467.0491803278688,
+      "wHeight": 166.80327868852459,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1796041017924_209",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "text",
+      "wType": "text",
+      "wVariant": "default",
+      "wX": 800,
+      "wY": 495,
+      "wWidth": 320,
+      "wHeight": 90,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1796041108195_451",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "visualizer",
+      "wType": "visualizer",
+      "wVariant": "bars",
+      "wX": 0,
+      "wY": 900,
+      "wWidth": 1920,
+      "wHeight": 180,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1796040875870_275",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "fontFamily": "3270 Nerd Font",
+      "textContent": "Merry Christmas !",
+      "type": "text",
+      "wType": "text",
+      "wVariant": "default",
+      "wX": 884.0491803278687,
+      "wY": 171.80327868852459,
+      "wWidth": 517,
+      "wHeight": 90,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1796041053075_247",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "timer",
+      "wType": "timer",
+      "wVariant": "timer",
+      "wX": 0,
+      "wY": 191,
+      "wWidth": 232,
+      "wHeight": 285,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1796041156089_327",
+      "stretchWidth": false,
+      "stretchHeight": false
+    }
+  ],
+  "wallpaper": {
+    "file": "wallpaper.jpg",
+    "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-cq3scdlon1/wallpaper.jpg",
+    "sha256": "2abb9351f2f0b701a03a9c761ef619a1f387e4c8ea996d0b5a752b0e333f6b9d",
+    "width": 2560,
+    "height": 1440
+  }
+}
