@@ -1,0 +1,47 @@
+{
+  "format": 1,
+  "kind": "serpantinum-preset",
+  "id": "6ndmqdk1v5",
+  "name": "my preset",
+  "description": "",
+  "tags": [],
+  "author": {
+    "id": 230639163,
+    "login": "MrQuster"
+  },
+  "created": 1796034684335,
+  "shellVersion": "2.6.1",
+  "palette": {
+    "base": "#0f2419",
+    "mantle": "#0b1d14",
+    "crust": "#08160f",
+    "surface0": "#173323",
+    "surface1": "#1f402d",
+    "surface2": "#2a4f39",
+    "overlay0": "#4d7560",
+    "overlay1": "#668c77",
+    "overlay2": "#80a28f",
+    "text": "#fdf8ee",
+    "subtext0": "#c9d6cc",
+    "subtext1": "#e3e9e2",
+    "blue": "#a8d8f0",
+    "sapphire": "#7cc0e3",
+    "teal": "#5cc9a7",
+    "green": "#3fae5a",
+    "yellow": "#f6c945",
+    "peach": "#e5975a",
+    "maroon": "#a3162b",
+    "red": "#d62839",
+    "pink": "#f4a6b4",
+    "mauve": "#d92f43"
+  },
+  "settings": {},
+  "widgets": [],
+  "wallpaper": {
+    "file": "wallpaper.jpg",
+    "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-6ndmqdk1v5/wallpaper.jpg",
+    "sha256": "d3f028c9589fb0721fcb2b54295d795cf27587d98f3ab732df2aee55d433f0c7",
+    "width": 3840,
+    "height": 2160
+  }
+}
