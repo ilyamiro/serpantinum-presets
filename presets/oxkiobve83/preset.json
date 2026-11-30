@@ -40,7 +40,10 @@
   "settings": {
     "bar": {
       "position": "left",
-      "style": "solid"
+      "style": "solid",
+      "height": 46,
+      "width": 100,
+      "opacity": 100
     },
     "dock": {
       "enabled": true,

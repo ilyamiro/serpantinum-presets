@@ -50,7 +50,10 @@
       "menuStyle": "christmas",
       "mediaStyle": "christmas",
       "trayStyle": "christmas",
-      "weatherStyle": "christmas"
+      "weatherStyle": "christmas",
+      "height": 42,
+      "width": 100,
+      "opacity": 100
     },
     "dock": {
       "enabled": false
