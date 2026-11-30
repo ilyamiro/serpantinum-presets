@@ -42,6 +42,10 @@
   },
   "settings": {},
   "widgets": [],
+  "canvas": {
+    "width": 1920,
+    "height": 1200
+  },
   "wallpaper": {
     "file": "wallpaper.jpg",
     "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-xn5zr50sqe/wallpaper.jpg",

@@ -94,6 +94,10 @@
     }
   },
   "widgets": [],
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
   "wallpaper": {
     "file": "wallpaper.jpg",
     "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-oxkiobve83/wallpaper.jpg",

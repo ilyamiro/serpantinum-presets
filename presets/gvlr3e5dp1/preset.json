@@ -272,6 +272,10 @@
       "stretchHeight": false
     }
   ],
+  "canvas": {
+    "width": 2560,
+    "height": 1440
+  },
   "wallpaper": {
     "file": "wallpaper.jpg",
     "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-gvlr3e5dp1/wallpaper.jpg",

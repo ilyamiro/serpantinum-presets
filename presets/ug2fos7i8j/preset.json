@@ -225,6 +225,10 @@
       "stretchHeight": false
     }
   ],
+  "canvas": {
+    "width": 2048,
+    "height": 1152
+  },
   "wallpaper": {
     "file": "wallpaper.jpg",
     "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-ug2fos7i8j/wallpaper.jpg",

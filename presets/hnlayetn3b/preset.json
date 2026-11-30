@@ -301,6 +301,10 @@
       "stretchHeight": false
     }
   ],
+  "canvas": {
+    "width": 1600,
+    "height": 900
+  },
   "wallpaper": {
     "file": "wallpaper.jpg",
     "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-hnlayetn3b/wallpaper.jpg",

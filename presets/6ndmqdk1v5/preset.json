@@ -106,6 +106,10 @@
       "stretchHeight": false
     }
   ],
+  "canvas": {
+    "width": 1920,
+    "height": 1085
+  },
   "wallpaper": {
     "file": "wallpaper.jpg",
     "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-6ndmqdk1v5/wallpaper.jpg",

@@ -404,6 +404,10 @@
       "stretchHeight": false
     }
   ],
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
   "wallpaper": {
     "file": "wallpaper.jpg",
     "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-cq3scdlon1/wallpaper.jpg",
