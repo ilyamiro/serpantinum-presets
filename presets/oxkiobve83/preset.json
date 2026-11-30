@@ -1,0 +1,49 @@
+{
+  "format": 1,
+  "kind": "serpantinum-preset",
+  "id": "oxkiobve83",
+  "name": "Cyberpunk",
+  "description": "Cyberpunk",
+  "tags": [
+    "cyberpunk"
+  ],
+  "author": {
+    "id": 208951136,
+    "login": "Deflol"
+  },
+  "created": 1796034879171,
+  "shellVersion": "2.6.1",
+  "palette": {
+    "base": "#101014",
+    "mantle": "#0a0a0d",
+    "crust": "#050506",
+    "surface0": "#1a1a24",
+    "surface1": "#262636",
+    "surface2": "#333348",
+    "overlay0": "#4d4d6c",
+    "overlay1": "#666690",
+    "overlay2": "#8080b3",
+    "text": "#00f0ff",
+    "subtext0": "#d0006f",
+    "subtext1": "#ff007f",
+    "blue": "#00f0ff",
+    "sapphire": "#00a8ff",
+    "teal": "#00f0ff",
+    "green": "#00ff66",
+    "yellow": "#ffea00",
+    "peach": "#ffb800",
+    "maroon": "#ff0055",
+    "red": "#ff0055",
+    "pink": "#ff007f",
+    "mauve": "#e600ff"
+  },
+  "settings": {},
+  "widgets": [],
+  "wallpaper": {
+    "file": "wallpaper.jpg",
+    "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-oxkiobve83/wallpaper.jpg",
+    "sha256": "19a3e0a9cac222ca1218ce25f1c5f08dc2fb6ee3ebaf60eb2b40e34999a73a41",
+    "width": 3840,
+    "height": 2160
+  }
+}
