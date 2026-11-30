@@ -1,0 +1,50 @@
+{
+  "format": 1,
+  "kind": "serpantinum-preset",
+  "id": "qcdqoe61vm",
+  "name": "Winter",
+  "description": "A simple winter preset!",
+  "tags": [
+    "light",
+    "seasonal"
+  ],
+  "author": {
+    "id": 142908366,
+    "login": "ilyamiro"
+  },
+  "created": 1796032605934,
+  "shellVersion": "2.6.0",
+  "palette": {
+    "base": "#0b0e12",
+    "mantle": "#191c20",
+    "crust": "#101418",
+    "surface0": "#1d2024",
+    "surface1": "#272a2f",
+    "surface2": "#32353a",
+    "overlay0": "#e0e2e8",
+    "overlay1": "#e0e2e8",
+    "overlay2": "#e0e2e8",
+    "text": "#e0e2e8",
+    "subtext0": "#c2c7cf",
+    "subtext1": "#8c9199",
+    "blue": "#9dcafc",
+    "sapphire": "#144a74",
+    "teal": "#bac8da",
+    "green": "#bac8da",
+    "yellow": "#3b4857",
+    "peach": "#d5bee5",
+    "maroon": "#93000a",
+    "red": "#ffb4ab",
+    "pink": "#514060",
+    "mauve": "#9dcafc"
+  },
+  "settings": {},
+  "widgets": [],
+  "wallpaper": {
+    "file": "wallpaper.jpg",
+    "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-qcdqoe61vm/wallpaper.jpg",
+    "sha256": "8677f4696c2aa2e62ee1d103c249fe56b8cda68a7389e532f1f16e7133ddcf38",
+    "width": 3840,
+    "height": 2564
+  }
+}
