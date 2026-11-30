@@ -38,7 +38,279 @@
     "pink": "#514060",
     "mauve": "#9dcafc"
   },
-  "settings": {},
+  "settings": {
+    "dock": {
+      "enabled": true,
+      "position": "bottom",
+      "itemCount": 0,
+      "elementSize": 48,
+      "floating": false,
+      "transparency": 100,
+      "autohide": false,
+      "autohideTimeout": 750,
+      "apps": [
+        {
+          "name": "kitty",
+          "comment": "Fast, feature-rich, GPU based terminal",
+          "desktop_id": "kitty",
+          "icon": "kitty"
+        },
+        {
+          "name": "Telegram",
+          "comment": "New era of messaging",
+          "desktop_id": "org.telegram.desktop",
+          "icon": "org.telegram.desktop"
+        },
+        {
+          "name": "Ski",
+          "comment": "A small, fast, keyboard-friendly file manager",
+          "desktop_id": "ski",
+          "icon": "ski"
+        },
+        {
+          "name": "Obsidian",
+          "comment": "Knowledge base",
+          "desktop_id": "obsidian",
+          "icon": "obsidian"
+        },
+        {
+          "name": "Discord",
+          "comment": "All-in-one voice and text chat for gamers that's free, secure, and works on both your desktop and phone.",
+          "desktop_id": "com.discordapp.Discord",
+          "icon": "com.discordapp.Discord"
+        },
+        {
+          "name": "Zen Browser",
+          "comment": "A fast, private and secure web browser built to improve your day-to-day experience.",
+          "desktop_id": "app.zen_browser.zen",
+          "icon": "app.zen_browser.zen"
+        },
+        {
+          "name": "Firefox",
+          "comment": "",
+          "desktop_id": "firefox",
+          "icon": "firefox"
+        },
+        {
+          "name": "OBS Studio",
+          "comment": "Free and Open Source Streaming/Recording Software",
+          "desktop_id": "com.obsproject.Studio",
+          "icon": "com.obsproject.Studio"
+        },
+        {
+          "name": "Calculator",
+          "comment": "Perform arithmetic, scientific or financial calculations",
+          "desktop_id": "org.gnome.Calculator",
+          "icon": "org.gnome.Calculator"
+        },
+        {
+          "name": "Virtual Machine Manager",
+          "comment": "Manage virtual machines",
+          "desktop_id": "virt-manager",
+          "icon": "virt-manager"
+        }
+      ],
+      "opacity": 100,
+      "overrideBoundsCorrection": false,
+      "enableScrolling": false,
+      "visibleElements": 7,
+      "hoverScale": 130,
+      "cascadeScale": true,
+      "exclusive": false,
+      "onTop": true,
+      "smartAutohide": true,
+      "runningScope": "auto",
+      "focusRunning": true,
+      "showRunningIndicators": true,
+      "background": true
+    },
+    "bar": {
+      "position": "top",
+      "width": 77,
+      "opacity": 100,
+      "style": "fill",
+      "distinctPills": true,
+      "time": {
+        "format": "HH:mm:ss"
+      },
+      "autohide": false,
+      "autohideTimeout": 1950,
+      "workspaceCount": 6,
+      "modules": {
+        "left": [
+          "left",
+          "workspaces",
+          "media"
+        ],
+        "center": [
+          "timedate",
+          "info",
+          "weather"
+        ],
+        "right": [
+          "tray",
+          [
+            "kb",
+            "wifi",
+            "bt",
+            "vol",
+            "bat"
+          ]
+        ]
+      },
+      "workspacesStyle": "pills",
+      "timeStyle": "material",
+      "timeShowDate": true,
+      "hideEmptyWorkspaces": false,
+      "visAlignment": "center",
+      "visBarCount": 11,
+      "visContinuous": false,
+      "sysmonStyle": "wave",
+      "sysmonStats": [
+        "cpu",
+        "ram",
+        "temp",
+        "disk"
+      ],
+      "batShowPercent": true,
+      "batShowIcon": true,
+      "batStyle": "button",
+      "wifiShowIcon": true,
+      "wifiShowName": false,
+      "wifiStyle": "button",
+      "btShowIcon": true,
+      "btShowName": false,
+      "btStyle": "button",
+      "volShowIcon": true,
+      "volShowPercent": true,
+      "volStyle": "button",
+      "kbStyle": "button",
+      "kbShowIcon": true,
+      "mediaShowDuration": true,
+      "mediaShowIcon": true,
+      "mediaShowControls": true,
+      "mediaInfoMode": "duration",
+      "mediaWidth": 177,
+      "mediaHeight": 60,
+      "centerByEdges": true,
+      "height": 41,
+      "menuStyle": "icon",
+      "menuShowLauncher": true,
+      "mediaHideWhenIdle": false,
+      "workspaces": {
+        "perMonitorNumbering": false,
+        "groupSize": 6,
+        "monitors": {
+          "eDP-1": {
+            "first": 1,
+            "count": 10
+          }
+        }
+      },
+      "menuShowNightLight": false,
+      "menuShowCaffeine": false,
+      "menuItems": [
+        "launcher",
+        "settings",
+        "nightlight",
+        "caffeine",
+        "shuffle"
+      ]
+    },
+    "notifications": {
+      "horizontalPosition": 88,
+      "verticalPosition": 10,
+      "position": "top right"
+    },
+    "theme": {
+      "fontFamily": "Adwaita Mono",
+      "borderRadius": 10,
+      "matugen": true,
+      "colors": {
+        "base": "#eeeeee",
+        "blue": "#0087af",
+        "crust": "#d0d0d0",
+        "green": "#87d700",
+        "mantle": "#e4e4e4",
+        "maroon": "#af0000",
+        "mauve": "#8700af",
+        "overlay0": "#a8a8a8",
+        "overlay1": "#878787",
+        "overlay2": "#5f5f5f",
+        "peach": "#d75f00",
+        "pink": "#d70087",
+        "red": "#d70000",
+        "sapphire": "#005f87",
+        "subtext0": "#878787",
+        "subtext1": "#5f5f5f",
+        "surface0": "#e4e4e4",
+        "surface1": "#d0d0d0",
+        "surface2": "#bcbcbc",
+        "teal": "#00a8a8",
+        "text": "#444444",
+        "yellow": "#d7a000"
+      },
+      "elementOpacity": 100,
+      "blur": false,
+      "blurBackground": false,
+      "blurStyle": "liquid",
+      "glassStrength": 35,
+      "glassReduceTransparency": false,
+      "glassIncreaseContrast": false,
+      "apps": [
+        "btop",
+        "cava",
+        "gtk",
+        "kitty",
+        "qt"
+      ]
+    },
+    "osd": {
+      "horizontalPosition": 50,
+      "verticalPosition": 90,
+      "orientation": "horizontal",
+      "showCapsLock": true,
+      "showNumLock": true,
+      "showAirplane": true,
+      "attachToBar": true
+    },
+    "launcher": {
+      "position": "center",
+      "width": 600,
+      "itemCount": 9,
+      "smartRanking": true
+    },
+    "widgets": {
+      "hideBarInRedactor": false,
+      "showDistances": true
+    },
+    "lockscreen": {
+      "backgroundMode": "follow"
+    },
+    "wallpaperTransition": {
+      "mode": "custom",
+      "pool": [
+        "wipe"
+      ],
+      "effects": {
+        "fade": {
+          "duration": 1000
+        },
+        "wipe": {
+          "duration": 1600,
+          "orientation": "horizontal"
+        },
+        "circle": {
+          "duration": 2100,
+          "origin": "random"
+        },
+        "swipe": {
+          "duration": 1600,
+          "direction": "random"
+        }
+      }
+    }
+  },
   "widgets": [],
   "wallpaper": {
     "file": "wallpaper.jpg",
