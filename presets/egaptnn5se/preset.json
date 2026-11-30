@@ -1,0 +1,213 @@
+{
+  "format": 1,
+  "kind": "serpantinum-preset",
+  "id": "egaptnn5se",
+  "name": "Gon",
+  "description": "",
+  "tags": [],
+  "author": {
+    "id": 161349321,
+    "login": "valepug"
+  },
+  "created": 1796045856461,
+  "shellVersion": "2.6.1",
+  "palette": {
+    "base": "#140c0d",
+    "mantle": "#22191a",
+    "crust": "#1a1112",
+    "surface0": "#271d1e",
+    "surface1": "#312828",
+    "surface2": "#3d3233",
+    "overlay0": "#f0dedf",
+    "overlay1": "#f0dedf",
+    "overlay2": "#f0dedf",
+    "text": "#f0dedf",
+    "subtext0": "#d7c1c2",
+    "subtext1": "#9f8c8d",
+    "blue": "#ffb2ba",
+    "sapphire": "#72333c",
+    "teal": "#e5bdc0",
+    "green": "#e5bdc0",
+    "yellow": "#5c3f42",
+    "peach": "#e9bf8e",
+    "maroon": "#93000a",
+    "red": "#ffb4ab",
+    "pink": "#5d411b",
+    "mauve": "#ffb2ba"
+  },
+  "settings": {
+    "bar": {
+      "position": "top",
+      "width": 100,
+      "opacity": 100,
+      "style": "modular",
+      "time": {
+        "format": "HH:mm:ss"
+      },
+      "autohide": false,
+      "autohideTimeout": 1000,
+      "modules": {
+        "left": [
+          "left",
+          "workspaces",
+          "media"
+        ],
+        "center": [
+          [
+            "timedate",
+            "info",
+            "weather"
+          ]
+        ],
+        "right": [
+          "tray",
+          [
+            "kb",
+            "wifi",
+            "bt",
+            "vol",
+            "bat"
+          ]
+        ]
+      },
+      "height": 40,
+      "distinctPills": false,
+      "centerByEdges": true,
+      "groupColors": {
+        "g_timedate": "#cba6f7",
+        "g_kb": "#f5c2e7"
+      },
+      "workspacesStyle": "pills",
+      "timeStyle": "classic",
+      "visContinuous": false,
+      "visAlignment": "center"
+    },
+    "theme": {
+      "fontFamily": "Adwaita Mono",
+      "borderRadius": 10,
+      "matugen": true,
+      "colors": {
+        "base": "#160a21",
+        "blue": "#8b3fd9",
+        "crust": "#09040f",
+        "green": "#89b4fa",
+        "mantle": "#100718",
+        "maroon": "#eba0ac",
+        "mauve": "#8b3fd9",
+        "overlay0": "#7841a3",
+        "overlay1": "#9252c4",
+        "overlay2": "#ad66e6",
+        "peach": "#cba6f7",
+        "pink": "#f5c2e7",
+        "red": "#f38ba8",
+        "sapphire": "#7058e0",
+        "subtext0": "#c59be6",
+        "subtext1": "#dfc2f7",
+        "surface0": "#2a143d",
+        "surface1": "#3d1e57",
+        "surface2": "#512873",
+        "teal": "#94e2d5",
+        "text": "#f3e6fc",
+        "yellow": "#f9e2af"
+      },
+      "blurBackground": true,
+      "blurStyle": "blur",
+      "christmasDecorations": false
+    },
+    "notifications": {
+      "position": "top right"
+    },
+    "dock": {
+      "enabled": false,
+      "position": "bottom",
+      "onTop": true,
+      "elementSize": 44,
+      "floating": false,
+      "background": true,
+      "exclusive": false,
+      "autohide": false,
+      "smartAutohide": true,
+      "autohideTimeout": 1000,
+      "overrideBoundsCorrection": false,
+      "enableScrolling": false,
+      "visibleElements": 7,
+      "hoverScale": 120,
+      "cascadeScale": false,
+      "focusRunning": true,
+      "showRunningIndicators": true,
+      "showRunningApps": true,
+      "runningScope": "auto"
+    },
+    "lockscreen": {
+      "introPool": [
+        "christmas",
+        "glitch"
+      ]
+    }
+  },
+  "widgets": [
+    {
+      "type": "visualizer",
+      "wType": "visualizer",
+      "wVariant": "continuous",
+      "wX": 0,
+      "wY": 860,
+      "wWidth": 1920,
+      "wHeight": 220,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1791476976352_370",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "time",
+      "wType": "time",
+      "wVariant": "material",
+      "wX": 0,
+      "wY": 40,
+      "wWidth": 200,
+      "wHeight": 260,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1791477052674_510",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "weather",
+      "wType": "weather",
+      "wVariant": "full",
+      "wX": 0,
+      "wY": 300,
+      "wWidth": 456.62921348314603,
+      "wHeight": 285.39325842696627,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1791477085013_480",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "music",
+      "wType": "music",
+      "wVariant": "round",
+      "wX": 200,
+      "wY": 40,
+      "wWidth": 250,
+      "wHeight": 250,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1791477219796_700",
+      "stretchWidth": false,
+      "stretchHeight": false
+    }
+  ],
+  "wallpaper": {
+    "file": "wallpaper.jpg",
+    "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-egaptnn5se/wallpaper.jpg",
+    "sha256": "3b8bcb43cad811b2c7a0390ad3c020d890f087401678f86bb712a9ff98354f4a",
+    "width": 2560,
+    "height": 1440
+  }
+}
