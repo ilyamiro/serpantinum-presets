@@ -83,10 +83,29 @@
         "pink": "#f4a6b4",
         "mauve": "#d92f43"
       },
-      "christmasDecorations": true
+      "christmasDecorations": true,
+      "fontFamily": "Adwaita Mono",
+      "borderRadius": 10,
+      "elementOpacity": 100,
+      "matugen": false,
+      "mode": "dark"
     }
   },
-  "widgets": [],
+  "widgets": [
+    {
+      "type": "time",
+      "wType": "time",
+      "wVariant": "digital",
+      "wX": 1440,
+      "wY": 60,
+      "wWidth": 170,
+      "wHeight": 80,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false
+    }
+  ],
   "wallpaper": {
     "file": "wallpaper.jpg",
     "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-6ndmqdk1v5/wallpaper.jpg",

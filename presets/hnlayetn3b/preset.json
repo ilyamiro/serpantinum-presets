@@ -157,7 +157,6 @@
       "position": "top right",
       "horizontalPosition": 88,
       "verticalPosition": 15,
-      "sound": true,
       "showEmptyGraphic": true
     },
     "launcher": {

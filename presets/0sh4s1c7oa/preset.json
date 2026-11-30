@@ -56,7 +56,11 @@
       "height": 32,
       "width": 100,
       "distinctPills": true,
-      "opacity": 100
+      "opacity": 90,
+      "time": {
+        "format": "HH.mm.ss"
+      },
+      "timeShowDate": true
     },
     "dock": {
       "enabled": false
@@ -86,7 +90,12 @@
         "pink": "#5b3d57",
         "mauve": "#b5c4ff"
       },
-      "christmasDecorations": true
+      "christmasDecorations": true,
+      "fontFamily": "Adwaita Mono",
+      "borderRadius": 10,
+      "elementOpacity": 100,
+      "matugen": false,
+      "mode": "dark"
     }
   },
   "widgets": [

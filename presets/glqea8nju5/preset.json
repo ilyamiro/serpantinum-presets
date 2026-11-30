@@ -86,8 +86,6 @@
       "defaultStyle": "material",
       "horizontalPosition": 50,
       "position": "top center",
-      "sound": false,
-      "timeoutLow": 3,
       "verticalPosition": 18
     },
     "theme": {
@@ -121,7 +119,8 @@
       "elementOpacity": 59,
       "fontFamily": "Adwaita Mono",
       "matugen": true,
-      "mode": "dark"
+      "mode": "dark",
+      "christmasDecorations": false
     },
     "wallpaperTransition": {
       "effects": {

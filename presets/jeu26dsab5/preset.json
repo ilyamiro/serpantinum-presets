@@ -44,7 +44,11 @@
       "distinctPills": true,
       "height": 36,
       "width": 68,
-      "opacity": 100
+      "opacity": 85,
+      "time": {
+        "format": "HH:mm:ss"
+      },
+      "timeShowDate": true
     },
     "dock": {
       "enabled": false
@@ -76,7 +80,11 @@
       },
       "blurBackground": true,
       "blurStyle": "blur",
-      "christmasDecorations": false
+      "christmasDecorations": false,
+      "borderRadius": 10,
+      "elementOpacity": 100,
+      "matugen": false,
+      "mode": "dark"
     }
   },
   "widgets": [

@@ -43,12 +43,19 @@
       "style": "solid",
       "height": 46,
       "width": 100,
-      "opacity": 100
+      "opacity": 100,
+      "time": {
+        "format": "HH:mm:ss"
+      },
+      "timeShowDate": true
     },
     "dock": {
       "enabled": true,
       "position": "left",
-      "floating": false
+      "floating": false,
+      "elementSize": 44,
+      "background": true,
+      "opacity": 100
     },
     "theme": {
       "colors": {
@@ -78,7 +85,12 @@
       "blurBackground": true,
       "blurStyle": "liquid",
       "glassStrength": 35,
-      "christmasDecorations": false
+      "christmasDecorations": false,
+      "fontFamily": "Adwaita Mono",
+      "borderRadius": 10,
+      "elementOpacity": 100,
+      "matugen": false,
+      "mode": "dark"
     }
   },
   "widgets": [],
