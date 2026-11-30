@@ -85,7 +85,99 @@
       "christmasDecorations": true
     }
   },
-  "widgets": [],
+  "widgets": [
+    {
+      "type": "music",
+      "wType": "music",
+      "wVariant": "round",
+      "wX": 26,
+      "wY": 66,
+      "wWidth": 190,
+      "wHeight": 190,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "weather",
+      "wType": "weather",
+      "wVariant": "compact",
+      "wX": 234,
+      "wY": 216,
+      "wWidth": 72,
+      "wHeight": 102,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "music",
+      "wType": "music",
+      "wVariant": "full",
+      "wX": 318,
+      "wY": 58,
+      "wWidth": 376,
+      "wHeight": 164,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "visualizer",
+      "wType": "visualizer",
+      "wVariant": "bars",
+      "wX": 342,
+      "wY": 222,
+      "wWidth": 330,
+      "wHeight": 66,
+      "wOpacity": 1,
+      "wRotation": 180,
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "time",
+      "wType": "time",
+      "wVariant": "material",
+      "wX": 1590,
+      "wY": 60,
+      "wWidth": 144,
+      "wHeight": 198,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "time",
+      "wType": "time",
+      "wVariant": "materialAnalog",
+      "wX": 1698,
+      "wY": 66,
+      "wWidth": 186,
+      "wHeight": 186,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "battery",
+      "wType": "battery",
+      "wVariant": "circle",
+      "wX": 1776,
+      "wY": 286,
+      "wWidth": 126,
+      "wHeight": 128,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false
+    }
+  ],
   "wallpaper": {
     "file": "wallpaper.jpg",
     "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-0sh4s1c7oa/wallpaper.jpg",
