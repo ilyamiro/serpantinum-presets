@@ -223,6 +223,32 @@
       "wId": "w_1796052549087_5_828",
       "stretchWidth": false,
       "stretchHeight": false
+    },
+    {
+      "type": "notes",
+      "wType": "notes",
+      "wVariant": "default",
+      "wX": 26,
+      "wY": 82,
+      "wWidth": 259,
+      "wHeight": 278,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "user",
+      "wType": "user",
+      "wVariant": "default",
+      "wX": 26,
+      "wY": 940,
+      "wWidth": 259,
+      "wHeight": 130,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false
     }
   ],
   "canvas": {
