@@ -37,8 +37,88 @@
     "pink": "#f5c2e7",
     "mauve": "#cba6f7"
   },
-  "settings": {},
-  "widgets": [],
+  "settings": {
+    "bar": {
+      "position": "top",
+      "style": "modular",
+      "distinctPills": true,
+      "height": 36,
+      "width": 68,
+      "opacity": 100
+    },
+    "dock": {
+      "enabled": false
+    },
+    "theme": {
+      "colors": {
+        "base": "#210d12",
+        "mantle": "#18090d",
+        "crust": "#100608",
+        "surface0": "#3d1822",
+        "surface1": "#592331",
+        "surface2": "#752e41",
+        "overlay0": "#ad4963",
+        "overlay1": "#c95b79",
+        "overlay2": "#e57191",
+        "text": "#fce5eb",
+        "subtext0": "#dc9cb0",
+        "subtext1": "#ecc2cf",
+        "blue": "#f57396",
+        "sapphire": "#f38ba8",
+        "teal": "#94e2d5",
+        "green": "#f5c2e7",
+        "yellow": "#f9e2af",
+        "peach": "#fab387",
+        "maroon": "#e64553",
+        "red": "#f57396",
+        "pink": "#f5c2e7",
+        "mauve": "#cba6f7"
+      },
+      "blurBackground": true,
+      "blurStyle": "blur"
+    }
+  },
+  "widgets": [
+    {
+      "type": "music",
+      "wType": "music",
+      "wVariant": "round",
+      "wX": 1608,
+      "wY": 96,
+      "wWidth": 198,
+      "wHeight": 198,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "music",
+      "wType": "music",
+      "wVariant": "full",
+      "wX": 1538,
+      "wY": 334,
+      "wWidth": 340,
+      "wHeight": 118,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "visualizer",
+      "wType": "visualizer",
+      "wVariant": "continuous",
+      "wX": 0,
+      "wY": 1040,
+      "wWidth": 1920,
+      "wHeight": 40,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": true,
+      "stretchHeight": false
+    }
+  ],
   "wallpaper": {
     "file": "wallpaper.jpg",
     "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-jeu26dsab5/wallpaper.jpg",
