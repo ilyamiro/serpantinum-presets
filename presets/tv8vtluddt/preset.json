@@ -1,0 +1,233 @@
+{
+  "format": 1,
+  "kind": "serpantinum-preset",
+  "id": "tv8vtluddt",
+  "name": "Minimal",
+  "description": "Just my setup that I use day by day, \"pls, repair the 2nd monitor gamma\"",
+  "tags": [
+    "minimalistic",
+    "arch"
+  ],
+  "author": {
+    "id": 136032910,
+    "login": "YanSito-x64"
+  },
+  "created": 1796064485388,
+  "shellVersion": "2.6.2",
+  "palette": {
+    "base": "#090f0e",
+    "mantle": "#171d1b",
+    "crust": "#0e1513",
+    "surface0": "#1b211f",
+    "surface1": "#252b29",
+    "surface2": "#303634",
+    "overlay0": "#dee4e0",
+    "overlay1": "#dee4e0",
+    "overlay2": "#dee4e0",
+    "text": "#dee4e0",
+    "subtext0": "#bfc9c4",
+    "subtext1": "#89938f",
+    "blue": "#84d6c2",
+    "sapphire": "#005144",
+    "teal": "#b1ccc4",
+    "green": "#b1ccc4",
+    "yellow": "#334b45",
+    "peach": "#aacbe4",
+    "maroon": "#93000a",
+    "red": "#ffb4ab",
+    "pink": "#2a4a5f",
+    "mauve": "#84d6c2"
+  },
+  "settings": {
+    "notifications": {
+      "position": "top right",
+      "horizontalPosition": 88,
+      "verticalPosition": 15,
+      "showEmptyGraphic": true,
+      "defaultStyle": "classic",
+      "screenshotStyle": "classic",
+      "weatherStyle": "classic",
+      "batteryStyle": "classic",
+      "updateStyle": "classic"
+    },
+    "launcher": {
+      "position": "center",
+      "width": 600,
+      "itemCount": 6,
+      "smartRanking": true,
+      "searchProvider": "google",
+      "appLayout": "grid"
+    },
+    "dock": {
+      "enabled": false,
+      "position": "bottom",
+      "onTop": true,
+      "elementSize": 40,
+      "floating": true,
+      "background": true,
+      "exclusive": false,
+      "autohide": true,
+      "smartAutohide": false,
+      "autohideTimeout": 1250,
+      "overrideBoundsCorrection": false,
+      "enableScrolling": false,
+      "visibleElements": 7,
+      "hoverScale": 120,
+      "cascadeScale": false,
+      "focusRunning": true,
+      "showRunningIndicators": true,
+      "showRunningApps": true,
+      "runningScope": "auto"
+    },
+    "bar": {
+      "position": "top",
+      "width": 100,
+      "height": 38,
+      "style": "modular",
+      "distinctPills": true,
+      "centerByEdges": true,
+      "time": {
+        "format": "hh:mm AP"
+      },
+      "autohide": true,
+      "autohideTimeout": 600,
+      "groupColors": {
+        "g_kb": "#cba6f7",
+        "g_tray": "#d2bcfd",
+        "g_sysmon": "#f2be6e"
+      },
+      "modules": {
+        "left": [
+          "workspaces",
+          "media",
+          "vis"
+        ],
+        "center": [
+          "timedate",
+          "info"
+        ],
+        "right": [
+          [
+            "tray",
+            "sysmon",
+            "kb",
+            "wifi",
+            "bt",
+            "vol",
+            "bat"
+          ]
+        ]
+      },
+      "menuStyle": "icon",
+      "workspacesStyle": "morph",
+      "sysmonStyle": "wave",
+      "batStyle": "button",
+      "workspaceCount": 5,
+      "timeStyle": "material",
+      "timeShowDate": true,
+      "visAlignment": "center",
+      "visContinuous": true,
+      "sysmonStats": [
+        "cpu",
+        "ram",
+        "temp"
+      ],
+      "wifiStyle": "button",
+      "wifiShowName": false,
+      "btShowName": false,
+      "btStyle": "button",
+      "volStyle": "button",
+      "volShowPercent": false,
+      "kbStyle": "button",
+      "mediaInfoMode": "duration",
+      "mediaShowControls": true,
+      "mediaShowIcon": true,
+      "mediaHideWhenIdle": false,
+      "menuItems": [
+        "settings",
+        "launcher"
+      ],
+      "mediaStyle": "classic",
+      "weatherStyle": "default",
+      "trayStyle": "default"
+    },
+    "theme": {
+      "fontFamily": "0xProto Nerd Font",
+      "borderRadius": 8,
+      "elementOpacity": 100,
+      "blurBackground": true,
+      "blurStyle": "blur",
+      "matugen": true,
+      "colors": {
+        "base": "#0f2419",
+        "blue": "#a8d8f0",
+        "crust": "#08160f",
+        "green": "#3fae5a",
+        "mantle": "#0b1d14",
+        "maroon": "#a3162b",
+        "mauve": "#d92f43",
+        "overlay0": "#4d7560",
+        "overlay1": "#668c77",
+        "overlay2": "#80a28f",
+        "peach": "#e5975a",
+        "pink": "#f4a6b4",
+        "red": "#d62839",
+        "sapphire": "#7cc0e3",
+        "subtext0": "#c9d6cc",
+        "subtext1": "#e3e9e2",
+        "surface0": "#173323",
+        "surface1": "#1f402d",
+        "surface2": "#2a4f39",
+        "teal": "#5cc9a7",
+        "text": "#fdf8ee",
+        "yellow": "#f6c945"
+      },
+      "mode": "dark",
+      "christmasDecorations": false
+    },
+    "wallpaperTransition": {
+      "mode": "custom",
+      "pool": [
+        "circle",
+        "swipe"
+      ],
+      "effects": {
+        "fade": {
+          "duration": 1000
+        },
+        "wipe": {
+          "duration": 1600,
+          "orientation": "random"
+        },
+        "circle": {
+          "duration": 1600,
+          "origin": "random"
+        },
+        "swipe": {
+          "duration": 1600,
+          "direction": "random"
+        },
+        "paint": {
+          "duration": 2400
+        }
+      }
+    },
+    "lockscreen": {
+      "backgroundMode": "follow",
+      "promptBackdropMode": "desktop"
+    }
+  },
+  "widgets": [],
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "images": {},
+  "wallpaper": {
+    "file": "wallpaper.jpg",
+    "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-tv8vtluddt/wallpaper.jpg",
+    "sha256": "019f62244cfdb0ffb1e451869f4c825221158580d70627f406d303447aa40c9c",
+    "width": 2800,
+    "height": 1575
+  }
+}
