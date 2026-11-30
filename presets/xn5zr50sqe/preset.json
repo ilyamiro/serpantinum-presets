@@ -40,8 +40,192 @@
     "pink": "#5b431a",
     "mauve": "#ffb3b2"
   },
-  "settings": {},
-  "widgets": [],
+  "settings": {
+    "bar": {
+      "position": "top",
+      "style": "solid",
+      "width": 80,
+      "height": 46,
+      "opacity": 100,
+      "time": {
+        "format": "HH:mm"
+      },
+      "timeShowDate": false,
+      "modules": {
+        "left": [
+          "workspaces"
+        ],
+        "center": [
+          "timedate",
+          "weather"
+        ],
+        "right": [
+          "sysmon",
+          [
+            "kb",
+            "wifi",
+            "bt",
+            "vol",
+            "bat"
+          ]
+        ]
+      },
+      "workspacesStyle": "christmas",
+      "timeStyle": "christmas",
+      "weatherStyle": "christmas",
+      "sysmonStyle": "christmas",
+      "kbStyle": "christmas",
+      "wifiStyle": "christmas",
+      "btStyle": "christmas",
+      "volStyle": "christmas",
+      "batStyle": "christmas",
+      "menuStyle": "christmas",
+      "mediaStyle": "christmas",
+      "trayStyle": "christmas"
+    },
+    "dock": {
+      "enabled": true,
+      "position": "bottom",
+      "floating": true,
+      "background": true,
+      "elementSize": 48,
+      "autohide": false,
+      "showRunningApps": true,
+      "showRunningIndicators": true
+    },
+    "theme": {
+      "mode": "dark",
+      "matugen": false,
+      "colors": {
+        "base": "#140c0c",
+        "mantle": "#221919",
+        "crust": "#1a1111",
+        "surface0": "#271d1d",
+        "surface1": "#322827",
+        "surface2": "#3d3232",
+        "overlay0": "#f0dede",
+        "overlay1": "#f0dede",
+        "overlay2": "#f0dede",
+        "text": "#f0dede",
+        "subtext0": "#d7c1c1",
+        "subtext1": "#a08c8c",
+        "blue": "#ffb3b2",
+        "sapphire": "#733335",
+        "teal": "#e6bdbc",
+        "green": "#e6bdbc",
+        "yellow": "#5d3f3f",
+        "peach": "#e4c18d",
+        "maroon": "#93000a",
+        "red": "#ffb4ab",
+        "pink": "#5b431a",
+        "mauve": "#ffb3b2"
+      },
+      "fontFamily": "JetBrains Mono",
+      "borderRadius": 10,
+      "elementOpacity": 100,
+      "blurBackground": false,
+      "christmasDecorations": true
+    }
+  },
+  "widgets": [
+    {
+      "type": "time",
+      "wType": "time",
+      "wVariant": "material",
+      "wX": 96,
+      "wY": 134,
+      "wWidth": 264,
+      "wHeight": 360,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "music",
+      "wType": "music",
+      "wVariant": "simpleLyrics",
+      "wX": 1564,
+      "wY": 200,
+      "wWidth": 320,
+      "wHeight": 170,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false,
+      "lyricsAlignment": "left",
+      "lyricsLines": 4
+    },
+    {
+      "type": "temp",
+      "wType": "temp",
+      "wVariant": "circle",
+      "wX": 1572,
+      "wY": 544,
+      "wWidth": 160,
+      "wHeight": 160,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false,
+      "sineWave": true
+    },
+    {
+      "type": "disk",
+      "wType": "disk",
+      "wVariant": "circle",
+      "wX": 1692,
+      "wY": 636,
+      "wWidth": 160,
+      "wHeight": 160,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false,
+      "sineWave": true
+    },
+    {
+      "type": "cpu",
+      "wType": "cpu",
+      "wVariant": "circle",
+      "wX": 1593,
+      "wY": 740,
+      "wWidth": 160,
+      "wHeight": 160,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false,
+      "sineWave": true
+    },
+    {
+      "type": "ram",
+      "wType": "ram",
+      "wVariant": "circle",
+      "wX": 1696,
+      "wY": 836,
+      "wWidth": 160,
+      "wHeight": 160,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false,
+      "sineWave": true
+    },
+    {
+      "type": "visualizer",
+      "wType": "visualizer",
+      "wVariant": "bars",
+      "wX": 0,
+      "wY": 1050,
+      "wWidth": 1920,
+      "wHeight": 150,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": true,
+      "stretchHeight": false
+    }
+  ],
   "canvas": {
     "width": 1920,
     "height": 1200
