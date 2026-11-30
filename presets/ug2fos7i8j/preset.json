@@ -1,0 +1,235 @@
+{
+  "format": 1,
+  "kind": "serpantinum-preset",
+  "id": "ug2fos7i8j",
+  "name": "Молчат дома",
+  "description": "",
+  "tags": [],
+  "author": {
+    "id": 212759881,
+    "login": "bomjislav"
+  },
+  "created": 1796041043083,
+  "shellVersion": "2.6.1",
+  "palette": {
+    "base": "#000000",
+    "mantle": "#050505",
+    "crust": "#000000",
+    "surface0": "#1a1a1a",
+    "surface1": "#2a2a2a",
+    "surface2": "#3a3a3a",
+    "overlay0": "#5a5a5a",
+    "overlay1": "#7a7a7a",
+    "overlay2": "#9a9a9a",
+    "text": "#ffffff",
+    "subtext0": "#a0a0a0",
+    "subtext1": "#c0c0c0",
+    "blue": "#ffffff",
+    "sapphire": "#e0e0e0",
+    "teal": "#c0c0c0",
+    "green": "#ffffff",
+    "yellow": "#ffffff",
+    "peach": "#cccccc",
+    "maroon": "#808080",
+    "red": "#a0a0a0",
+    "pink": "#e0e0e0",
+    "mauve": "#d0d0d0"
+  },
+  "settings": {
+    "bar": {
+      "position": "top",
+      "width": 100,
+      "opacity": 100,
+      "style": "fill",
+      "time": {
+        "format": "HH:mm"
+      },
+      "autohide": false,
+      "autohideTimeout": 1000,
+      "modules": {
+        "left": [
+          "left",
+          "workspaces",
+          "media"
+        ],
+        "center": [
+          "vis"
+        ],
+        "right": [
+          "tray",
+          "vol",
+          "timedate",
+          "bat"
+        ]
+      },
+      "distinctPills": true,
+      "groupColors": {
+        "g_timedate": "#99ccfa",
+        "g_kb": "#4e4161",
+        "g_sysmon": "#344d2f"
+      },
+      "workspacesStyle": "numbers",
+      "timeStyle": "classic",
+      "timeShowDate": true,
+      "workspaceCount": 8,
+      "visAlignment": "center",
+      "visBarCount": 30,
+      "visContinuous": false,
+      "sysmonStyle": "wave",
+      "height": 41,
+      "centerByEdges": true,
+      "sysmonStats": [
+        "cpu",
+        "ram",
+        "temp",
+        "disk"
+      ],
+      "wifiShowIcon": true,
+      "volShowIcon": true,
+      "volShowPercent": true,
+      "volStyle": "button",
+      "kbShowIcon": true,
+      "mediaInfoMode": "duration",
+      "mediaWidth": 172,
+      "mediaShowIcon": true,
+      "mediaShowControls": true,
+      "menuStyle": "button",
+      "hideEmptyWorkspaces": false,
+      "batStyle": "classic",
+      "btStyle": "button",
+      "kbStyle": "button",
+      "mediaHideWhenIdle": true
+    },
+    "theme": {
+      "fontFamily": "Sans Serif",
+      "borderRadius": 21,
+      "matugen": false,
+      "colors": {
+        "base": "#000000",
+        "blue": "#ffffff",
+        "crust": "#000000",
+        "green": "#ffffff",
+        "mantle": "#050505",
+        "maroon": "#808080",
+        "mauve": "#d0d0d0",
+        "overlay0": "#5a5a5a",
+        "overlay1": "#7a7a7a",
+        "overlay2": "#9a9a9a",
+        "peach": "#cccccc",
+        "pink": "#e0e0e0",
+        "red": "#a0a0a0",
+        "sapphire": "#e0e0e0",
+        "subtext0": "#a0a0a0",
+        "subtext1": "#c0c0c0",
+        "surface0": "#1a1a1a",
+        "surface1": "#2a2a2a",
+        "surface2": "#3a3a3a",
+        "teal": "#c0c0c0",
+        "text": "#ffffff",
+        "yellow": "#ffffff"
+      },
+      "elementOpacity": 100,
+      "blurBackground": false,
+      "blurStyle": "blur",
+      "christmasDecorations": false
+    },
+    "notifications": {
+      "position": "top right"
+    },
+    "launcher": {
+      "position": "left",
+      "width": 590,
+      "itemCount": 14,
+      "smartRanking": false
+    },
+    "dock": {
+      "enabled": true,
+      "position": "bottom",
+      "onTop": true,
+      "elementSize": 64,
+      "floating": false,
+      "opacity": 100,
+      "exclusive": true,
+      "autohide": false,
+      "smartAutohide": true,
+      "autohideTimeout": 250,
+      "overrideBoundsCorrection": true,
+      "enableScrolling": true,
+      "visibleElements": 9,
+      "hoverScale": 104,
+      "cascadeScale": true,
+      "showRunningApps": false,
+      "showRunningIndicators": true
+    },
+    "lockscreen": {
+      "backgroundMode": "follow"
+    },
+    "wallpaperTransition": {
+      "mode": "custom",
+      "pool": [
+        "fade",
+        "wipe",
+        "circle",
+        "swipe"
+      ],
+      "effects": {
+        "fade": {
+          "duration": 1000
+        },
+        "wipe": {
+          "duration": 1600,
+          "orientation": "random"
+        },
+        "circle": {
+          "duration": 1600,
+          "origin": "random"
+        },
+        "swipe": {
+          "duration": 1600,
+          "direction": "random"
+        },
+        "paint": {
+          "duration": 2400
+        }
+      }
+    }
+  },
+  "widgets": [
+    {
+      "type": "music",
+      "wType": "music",
+      "wVariant": "full",
+      "wX": 804,
+      "wY": 139.87278106508876,
+      "wWidth": 440,
+      "wHeight": 180,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1796040894307_1_605",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "lyricsAlignment": "center",
+      "type": "music",
+      "wType": "music",
+      "wVariant": "simpleLyrics",
+      "wX": 851.9286151042322,
+      "wY": 364.57772538246525,
+      "wWidth": 344.14276979153567,
+      "wHeight": 114.71425659717858,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1796040894307_2_444",
+      "stretchWidth": false,
+      "stretchHeight": false
+    }
+  ],
+  "wallpaper": {
+    "file": "wallpaper.jpg",
+    "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-ug2fos7i8j/wallpaper.jpg",
+    "sha256": "fc5f536c7df29360a785b5e3322108842d2f433701443a51a87c250b45c4591b",
+    "width": 2560,
+    "height": 1440
+  }
+}
