@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "kind": "serpantinum-preset",
+  "id": "xn5zr50sqe",
+  "name": "kitty christmas",
+  "description": "",
+  "tags": [
+    "christmas",
+    "kitty",
+    "newyear",
+    "vibe"
+  ],
+  "author": {
+    "id": 132046306,
+    "login": "AntonUniatitskyi"
+  },
+  "created": 1796048645764,
+  "shellVersion": "2.6.1",
+  "palette": {
+    "base": "#140c0c",
+    "mantle": "#221919",
+    "crust": "#1a1111",
+    "surface0": "#271d1d",
+    "surface1": "#322827",
+    "surface2": "#3d3232",
+    "overlay0": "#f0dede",
+    "overlay1": "#f0dede",
+    "overlay2": "#f0dede",
+    "text": "#f0dede",
+    "subtext0": "#d7c1c1",
+    "subtext1": "#a08c8c",
+    "blue": "#ffb3b2",
+    "sapphire": "#733335",
+    "teal": "#e6bdbc",
+    "green": "#e6bdbc",
+    "yellow": "#5d3f3f",
+    "peach": "#e4c18d",
+    "maroon": "#93000a",
+    "red": "#ffb4ab",
+    "pink": "#5b431a",
+    "mauve": "#ffb3b2"
+  },
+  "settings": {},
+  "widgets": [],
+  "wallpaper": {
+    "file": "wallpaper.jpg",
+    "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-xn5zr50sqe/wallpaper.jpg",
+    "sha256": "6f9870cdf415322b9578e129bf8a7e17e355f8a82bc7865aea8662d8ae219186",
+    "width": 3840,
+    "height": 2563
+  }
+}
