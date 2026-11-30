@@ -67,7 +67,8 @@
       "blurBackground": false,
       "blurStyle": "blur",
       "elementOpacity": 100,
-      "mode": "light"
+      "mode": "light",
+      "christmasDecorations": false
     },
     "bar": {
       "position": "top",

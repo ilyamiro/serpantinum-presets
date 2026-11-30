@@ -75,7 +75,8 @@
         "mauve": "#cba6f7"
       },
       "blurBackground": true,
-      "blurStyle": "blur"
+      "blurStyle": "blur",
+      "christmasDecorations": false
     }
   },
   "widgets": [

@@ -263,7 +263,8 @@
         "gtk",
         "kitty",
         "qt"
-      ]
+      ],
+      "christmasDecorations": false
     },
     "osd": {
       "horizontalPosition": 50,

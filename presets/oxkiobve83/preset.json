@@ -77,7 +77,8 @@
       },
       "blurBackground": true,
       "blurStyle": "liquid",
-      "glassStrength": 35
+      "glassStrength": 35,
+      "christmasDecorations": false
     }
   },
   "widgets": [],
