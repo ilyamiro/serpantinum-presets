@@ -45,7 +45,7 @@
     "dock": {
       "enabled": true,
       "position": "left",
-      "floating": true
+      "floating": false
     },
     "theme": {
       "colors": {
