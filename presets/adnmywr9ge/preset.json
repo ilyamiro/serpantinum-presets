@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "kind": "serpantinum-preset",
+  "id": "adnmywr9ge",
+  "name": "A clean preset",
+  "description": "A clean preset for you",
+  "tags": [
+    "sunset",
+    "clock",
+    "clean"
+  ],
+  "author": {
+    "id": 142908366,
+    "login": "ilyamiro"
+  },
+  "created": 1796036289462,
+  "shellVersion": "2.6.1",
+  "palette": {
+    "base": "#0d0e13",
+    "mantle": "#1b1b21",
+    "crust": "#121318",
+    "surface0": "#1f1f25",
+    "surface1": "#292a2f",
+    "surface2": "#34343a",
+    "overlay0": "#e3e1e9",
+    "overlay1": "#e3e1e9",
+    "overlay2": "#e3e1e9",
+    "text": "#e3e1e9",
+    "subtext0": "#c6c5d0",
+    "subtext1": "#90909a",
+    "blue": "#b9c3ff",
+    "sapphire": "#384379",
+    "teal": "#c3c5dd",
+    "green": "#c3c5dd",
+    "yellow": "#434659",
+    "peach": "#e5bad8",
+    "maroon": "#93000a",
+    "red": "#ffb4ab",
+    "pink": "#5c3c55",
+    "mauve": "#b9c3ff"
+  },
+  "settings": {},
+  "widgets": [],
+  "wallpaper": {
+    "file": "wallpaper.jpg",
+    "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-adnmywr9ge/wallpaper.jpg",
+    "sha256": "522e3bb082c572acb57fa5c2ad01811defe834301bd13d6e9884b08bf83b0232",
+    "width": 3840,
+    "height": 2152
+  }
+}
