@@ -1,0 +1,244 @@
+{
+  "format": 1,
+  "kind": "serpantinum-preset",
+  "id": "6o6vql3jyi",
+  "name": "forest",
+  "description": "my second work and maybe the greatest for all time.",
+  "tags": [
+    "forest",
+    "winter",
+    "white",
+    "minimalism"
+  ],
+  "author": {
+    "id": 226134487,
+    "login": "psyhoborsik-netizen"
+  },
+  "created": 1796124857050,
+  "shellVersion": "2.6.2",
+  "palette": {
+    "base": "#000000",
+    "mantle": "#050505",
+    "crust": "#000000",
+    "surface0": "#1a1a1a",
+    "surface1": "#2a2a2a",
+    "surface2": "#3a3a3a",
+    "overlay0": "#5a5a5a",
+    "overlay1": "#7a7a7a",
+    "overlay2": "#9a9a9a",
+    "text": "#ffffff",
+    "subtext0": "#a0a0a0",
+    "subtext1": "#c0c0c0",
+    "blue": "#ffffff",
+    "sapphire": "#e0e0e0",
+    "teal": "#c0c0c0",
+    "green": "#ffffff",
+    "yellow": "#ffffff",
+    "peach": "#cccccc",
+    "maroon": "#808080",
+    "red": "#a0a0a0",
+    "pink": "#e0e0e0",
+    "mauve": "#d0d0d0"
+  },
+  "settings": {
+    "bar": {
+      "position": "top",
+      "width": 5,
+      "height": 30,
+      "opacity": 100,
+      "style": "fill",
+      "time": {
+        "format": "HH:mm:ss"
+      },
+      "autohide": false,
+      "autohideTimeout": 1000,
+      "modules": {
+        "left": [
+          "workspaces"
+        ],
+        "center": [
+          "timedate"
+        ],
+        "right": [
+          "kb",
+          "wifi",
+          "vol"
+        ]
+      },
+      "distinctPills": false,
+      "centerByEdges": true,
+      "groupColors": {
+        "g_timedate": "#96ccf8",
+        "g_kb": "#4d4162"
+      },
+      "workspacesStyle": "morph",
+      "timeStyle": "material",
+      "wifiStyle": "text",
+      "btStyle": "button",
+      "mediaStyle": "ambient",
+      "mediaWidth": 157,
+      "mediaInfoMode": "duration",
+      "kbStyle": "text",
+      "volStyle": "text"
+    },
+    "theme": {
+      "fontFamily": "Adwaita Mono",
+      "borderRadius": 10,
+      "matugen": false,
+      "blurBackground": false,
+      "colors": {
+        "base": "#000000",
+        "blue": "#ffffff",
+        "crust": "#000000",
+        "green": "#ffffff",
+        "mantle": "#050505",
+        "maroon": "#808080",
+        "mauve": "#d0d0d0",
+        "overlay0": "#5a5a5a",
+        "overlay1": "#7a7a7a",
+        "overlay2": "#9a9a9a",
+        "peach": "#cccccc",
+        "pink": "#e0e0e0",
+        "red": "#a0a0a0",
+        "sapphire": "#e0e0e0",
+        "subtext0": "#a0a0a0",
+        "subtext1": "#c0c0c0",
+        "surface0": "#1a1a1a",
+        "surface1": "#2a2a2a",
+        "surface2": "#3a3a3a",
+        "teal": "#c0c0c0",
+        "text": "#ffffff",
+        "yellow": "#ffffff"
+      },
+      "christmasDecorations": false
+    },
+    "notifications": {
+      "position": "bottom center",
+      "horizontalPosition": 50,
+      "verticalPosition": 90
+    },
+    "dock": {
+      "enabled": true,
+      "position": "top",
+      "onTop": true,
+      "elementSize": 40,
+      "floating": false,
+      "background": true,
+      "exclusive": true,
+      "autohide": false,
+      "smartAutohide": true,
+      "autohideTimeout": 1000,
+      "overrideBoundsCorrection": false,
+      "enableScrolling": false,
+      "visibleElements": 7,
+      "scrollingElements": 7,
+      "maxVisibleElements": 7,
+      "maxElements": 7,
+      "hoverScale": 120,
+      "cascadeScale": true,
+      "focusRunning": true,
+      "showRunningIndicators": true,
+      "showRunningApps": false,
+      "runningScope": "auto"
+    },
+    "wallpaperTransition": {
+      "mode": "custom",
+      "pool": [
+        "fade",
+        "wipe",
+        "circle",
+        "swipe",
+        "paint",
+        "wave",
+        "blinds",
+        "clock",
+        "hex",
+        "ink"
+      ],
+      "effects": {
+        "fade": {
+          "duration": 1000
+        },
+        "wipe": {
+          "duration": 1600,
+          "orientation": "random"
+        },
+        "circle": {
+          "duration": 1600,
+          "origin": "random"
+        },
+        "swipe": {
+          "duration": 1600,
+          "direction": "random"
+        },
+        "paint": {
+          "duration": 2400
+        },
+        "wave": {
+          "duration": 1800,
+          "direction": "random"
+        },
+        "blinds": {
+          "duration": 1600,
+          "orientation": "random"
+        },
+        "clock": {
+          "duration": 1800,
+          "origin": "center"
+        },
+        "hex": {
+          "duration": 2000,
+          "size": 80
+        },
+        "ink": {
+          "duration": 3000
+        }
+      }
+    },
+    "launcher": {
+      "position": "bottom"
+    }
+  },
+  "widgets": [
+    {
+      "type": "visualizer",
+      "wType": "visualizer",
+      "wVariant": "bars",
+      "wX": 1192,
+      "wY": 0,
+      "wWidth": 728,
+      "wHeight": 150,
+      "wOpacity": 1,
+      "wRotation": 180,
+      "wId": "w_1796116578839_396",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "visualizer",
+      "wType": "visualizer",
+      "wVariant": "bars",
+      "wX": 0,
+      "wY": 0,
+      "wWidth": 722,
+      "wHeight": 170.25,
+      "wOpacity": 1,
+      "wRotation": 180,
+      "wId": "w_1796116556855_338",
+      "stretchWidth": false,
+      "stretchHeight": false
+    }
+  ],
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "images": {},
+  "wallpaper": {
+    "file": "wallpaper.jpg",
+    "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-6o6vql3jyi/wallpaper.jpg",
+    "sha256": "ae288465091be7304aff867738f05c2c6c1a75844f81cf02197d8baa2755d526",
+    "width": 1920,
+    "height": 1080
+  }
+}
