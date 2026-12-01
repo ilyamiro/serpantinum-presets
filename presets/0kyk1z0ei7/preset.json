@@ -1,0 +1,172 @@
+{
+  "format": 1,
+  "kind": "serpantinum-preset",
+  "id": "0kyk1z0ei7",
+  "name": "forest",
+  "description": "",
+  "tags": [
+    "minimalistic",
+    "green",
+    "minimal"
+  ],
+  "author": {
+    "id": 202477243,
+    "login": "sujay-kr-samal"
+  },
+  "created": 1796113838998,
+  "shellVersion": "2.6.2",
+  "palette": {
+    "base": "#0d0f08",
+    "mantle": "#1b1c15",
+    "crust": "#12140d",
+    "surface0": "#1f2019",
+    "surface1": "#292b23",
+    "surface2": "#34362d",
+    "overlay0": "#e3e3d7",
+    "overlay1": "#e3e3d7",
+    "overlay2": "#e3e3d7",
+    "text": "#e3e3d7",
+    "subtext0": "#c6c8b8",
+    "subtext1": "#909284",
+    "blue": "#bbcf82",
+    "sapphire": "#3d4c0d",
+    "teal": "#c3caa9",
+    "green": "#c3caa9",
+    "yellow": "#434931",
+    "peach": "#a1d0c6",
+    "maroon": "#93000a",
+    "red": "#ffb4ab",
+    "pink": "#204e47",
+    "mauve": "#bbcf82"
+  },
+  "settings": {
+    "bar": {
+      "position": "top",
+      "width": 100,
+      "height": 35,
+      "opacity": 100,
+      "style": "modular",
+      "time": {
+        "format": "hh:mm:ss AP"
+      },
+      "autohide": true,
+      "autohideTimeout": 1000,
+      "modules": {
+        "left": [
+          "left",
+          "workspaces"
+        ],
+        "center": [
+          [
+            "timedate",
+            "info",
+            "weather"
+          ]
+        ],
+        "right": [
+          "tray",
+          [
+            "wifi",
+            "bt",
+            "vol",
+            "bat"
+          ]
+        ]
+      },
+      "groupColors": {
+        "g_timedate": "#bdc2ff",
+        "g_kb": "#5e3c53",
+        "g_wifi": "#3c4279"
+      },
+      "centerByEdges": true
+    },
+    "theme": {
+      "fontFamily": "Adwaita Mono",
+      "borderRadius": 10,
+      "matugen": true,
+      "mode": "dark",
+      "blurBackground": true,
+      "elementOpacity": 80,
+      "christmasDecorations": false
+    },
+    "notifications": {
+      "position": "top right",
+      "defaultStyle": "material"
+    },
+    "dock": {
+      "enabled": false,
+      "position": "bottom",
+      "onTop": true,
+      "elementSize": 44,
+      "floating": false,
+      "background": true,
+      "exclusive": false,
+      "autohide": false,
+      "smartAutohide": true,
+      "autohideTimeout": 1000,
+      "overrideBoundsCorrection": false,
+      "enableScrolling": false,
+      "visibleElements": 7,
+      "scrollingElements": 7,
+      "maxVisibleElements": 7,
+      "maxElements": 7,
+      "hoverScale": 120,
+      "cascadeScale": false,
+      "iconsOnly": false,
+      "focusRunning": true,
+      "showRunningIndicators": true,
+      "showRunningApps": false,
+      "runningScope": "auto"
+    },
+    "launcher": {
+      "position": "bottom",
+      "appLayout": "grid",
+      "gridRows": 4,
+      "searchProvider": "duckduckgo"
+    }
+  },
+  "widgets": [
+    {
+      "type": "visualizer",
+      "wType": "visualizer",
+      "wVariant": "continuous",
+      "wX": 0,
+      "wY": 900,
+      "wWidth": 1920,
+      "wHeight": 180,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1796112559573_1_349",
+      "stretchWidth": true,
+      "stretchHeight": false
+    },
+    {
+      "lyricsAlignment": "center",
+      "hideText": true,
+      "type": "music",
+      "wType": "music",
+      "wVariant": "simpleLyrics",
+      "wX": 651.287109375,
+      "wY": 386.427734375,
+      "wWidth": 617.42578125,
+      "wHeight": 307.14453125,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1796112728056_137",
+      "stretchWidth": false,
+      "stretchHeight": false
+    }
+  ],
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "images": {},
+  "wallpaper": {
+    "file": "wallpaper.jpg",
+    "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-0kyk1z0ei7/wallpaper.jpg",
+    "sha256": "e31f2491f46d0045ed23549e7f75225fc9f53cc1cb11b91439f4a50f9f9fbcf4",
+    "width": 3840,
+    "height": 2560
+  }
+}
