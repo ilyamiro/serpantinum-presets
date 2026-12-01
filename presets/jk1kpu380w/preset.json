@@ -1,0 +1,248 @@
+{
+  "format": 1,
+  "kind": "serpantinum-preset",
+  "id": "jk1kpu380w",
+  "name": "konata christmas",
+  "description": "",
+  "tags": [
+    "christmas",
+    "anime"
+  ],
+  "author": {
+    "id": 325392498,
+    "login": "zerdplugg"
+  },
+  "created": 1796117809875,
+  "shellVersion": "2.6.2",
+  "palette": {
+    "base": "#140c0c",
+    "mantle": "#221919",
+    "crust": "#1a1111",
+    "surface0": "#271d1d",
+    "surface1": "#322827",
+    "surface2": "#3d3232",
+    "overlay0": "#f0dede",
+    "overlay1": "#f0dede",
+    "overlay2": "#f0dede",
+    "text": "#f0dede",
+    "subtext0": "#d7c1c1",
+    "subtext1": "#a08c8c",
+    "blue": "#ffb3b2",
+    "sapphire": "#733335",
+    "teal": "#e6bdbc",
+    "green": "#e6bdbc",
+    "yellow": "#5d3f3f",
+    "peach": "#e4c18d",
+    "maroon": "#93000a",
+    "red": "#ffb4ab",
+    "pink": "#5b431a",
+    "mauve": "#ffb3b2"
+  },
+  "settings": {
+    "bar": {
+      "batStyle": "text",
+      "btStyle": "text",
+      "height": 43,
+      "kbStyle": "text",
+      "modules": {
+        "left": [
+          "workspaces",
+          "media"
+        ],
+        "center": [
+          "timedate",
+          "weather"
+        ],
+        "right": [
+          "sysmon",
+          [
+            "kb",
+            "bt",
+            "vol",
+            "bat"
+          ]
+        ]
+      },
+      "opacity": 100,
+      "position": "top",
+      "style": "solid",
+      "sysmonStyle": "wave",
+      "time": {
+        "format": "HH:mm"
+      },
+      "timeShowDate": false,
+      "timeStyle": "badge",
+      "volStyle": "christmas",
+      "weatherStyle": "christmas",
+      "width": 99,
+      "wifiStyle": "christmas",
+      "workspaceCount": 5,
+      "workspacesStyle": "christmas",
+      "groupColors": {
+        "g_kb": "#ffb3b2"
+      },
+      "centerByEdges": true
+    },
+    "dock": {
+      "autohide": false,
+      "background": true,
+      "elementSize": 48,
+      "enabled": false,
+      "floating": true,
+      "position": "bottom",
+      "showRunningApps": true,
+      "showRunningIndicators": true
+    },
+    "theme": {
+      "blurBackground": false,
+      "borderRadius": 10,
+      "christmasDecorations": true,
+      "colors": {
+        "base": "#140c0c",
+        "blue": "#ffb3b2",
+        "crust": "#1a1111",
+        "green": "#e6bdbc",
+        "mantle": "#221919",
+        "maroon": "#93000a",
+        "mauve": "#ffb3b2",
+        "overlay0": "#f0dede",
+        "overlay1": "#f0dede",
+        "overlay2": "#f0dede",
+        "peach": "#e4c18d",
+        "pink": "#5b431a",
+        "red": "#ffb4ab",
+        "sapphire": "#733335",
+        "subtext0": "#d7c1c1",
+        "subtext1": "#a08c8c",
+        "surface0": "#271d1d",
+        "surface1": "#322827",
+        "surface2": "#3d3232",
+        "teal": "#e6bdbc",
+        "text": "#f0dede",
+        "yellow": "#5d3f3f"
+      },
+      "elementOpacity": 100,
+      "fontFamily": "JetBrains Mono",
+      "matugen": false,
+      "mode": "dark"
+    }
+  },
+  "widgets": [
+    {
+      "lyricsAlignment": "left",
+      "lyricsLines": 4,
+      "type": "music",
+      "wType": "music",
+      "wVariant": "simpleLyrics",
+      "wX": 1601,
+      "wY": 184,
+      "wWidth": 287,
+      "wHeight": 152,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1796117061578_2_839",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "visualizer",
+      "wType": "visualizer",
+      "wVariant": "bars",
+      "wX": 0,
+      "wY": 946,
+      "wWidth": 1920,
+      "wHeight": 134,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1796117061578_7_998",
+      "stretchWidth": true,
+      "stretchHeight": false
+    },
+    {
+      "type": "time",
+      "wType": "time",
+      "wVariant": "material",
+      "wX": 841.5,
+      "wY": 98.5,
+      "wWidth": 237,
+      "wHeight": 323,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1796117061578_0_641",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "sineWave": true,
+      "type": "temp",
+      "wType": "temp",
+      "wVariant": "circle",
+      "wX": 32.5,
+      "wY": 98.5,
+      "wWidth": 143,
+      "wHeight": 143,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1796117061578_3_295",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "sineWave": true,
+      "type": "ram",
+      "wType": "ram",
+      "wVariant": "circle",
+      "wX": 155.5,
+      "wY": 184,
+      "wWidth": 143,
+      "wHeight": 143,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1796117061578_6_105",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "sineWave": true,
+      "type": "cpu",
+      "wType": "cpu",
+      "wVariant": "circle",
+      "wX": 32,
+      "wY": 288.5,
+      "wWidth": 143,
+      "wHeight": 143,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1796117061578_5_801",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "sineWave": true,
+      "type": "disk",
+      "wType": "disk",
+      "wVariant": "circle",
+      "wX": 155.5,
+      "wY": 374,
+      "wWidth": 143,
+      "wHeight": 143,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1796117061578_4_654",
+      "stretchWidth": false,
+      "stretchHeight": false
+    }
+  ],
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "images": {},
+  "wallpaper": {
+    "file": "wallpaper.jpg",
+    "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-jk1kpu380w/wallpaper.jpg",
+    "sha256": "42710ec7f39d1219d6688c0ad53f80c1887e9d663ee134c757b04e3a92255ce5",
+    "width": 1920,
+    "height": 1200
+  }
+}
