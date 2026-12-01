@@ -1,0 +1,259 @@
+{
+  "format": 1,
+  "kind": "serpantinum-preset",
+  "id": "41mgek3co7",
+  "name": "Forest",
+  "description": "",
+  "tags": [],
+  "author": {
+    "id": 184855780,
+    "login": "pedrolourencosilva"
+  },
+  "created": 1796139075682,
+  "shellVersion": "2.6.2",
+  "palette": {
+    "base": "#0a0f11",
+    "mantle": "#171c1f",
+    "crust": "#0f1416",
+    "surface0": "#1b2023",
+    "surface1": "#252b2d",
+    "surface2": "#303638",
+    "overlay0": "#dee3e6",
+    "overlay1": "#dee3e6",
+    "overlay2": "#dee3e6",
+    "text": "#dee3e6",
+    "subtext0": "#bfc8cc",
+    "subtext1": "#899296",
+    "blue": "#86d1ea",
+    "sapphire": "#004e5f",
+    "teal": "#b3cad4",
+    "green": "#b3cad4",
+    "yellow": "#344a52",
+    "peach": "#c1c4eb",
+    "maroon": "#93000a",
+    "red": "#ffb4ab",
+    "pink": "#414465",
+    "mauve": "#86d1ea"
+  },
+  "settings": {
+    "bar": {
+      "position": "top",
+      "width": 100,
+      "opacity": 50,
+      "style": "modular",
+      "time": {
+        "format": "HH:mm:ss"
+      },
+      "autohide": false,
+      "autohideTimeout": 1000,
+      "modules": {
+        "left": [
+          [
+            "left",
+            "workspaces",
+            "focus"
+          ]
+        ],
+        "center": [
+          [
+            "timedate",
+            "media",
+            "weather",
+            "sysmon",
+            "info"
+          ]
+        ],
+        "right": [
+          "tray",
+          [
+            "wifi",
+            "bt",
+            "vol",
+            "bat"
+          ]
+        ]
+      },
+      "workspaceCount": 6,
+      "groupColors": {
+        "g_timedate": "#ffb77d",
+        "g_kb": "#454a21",
+        "g_wifi": "#82d5c8",
+        "g_workspaces": "#86d1ea"
+      },
+      "workspacesStyle": "numbers",
+      "distinctPills": false,
+      "timeStyle": "material",
+      "timeShowDate": true,
+      "sysmonStyle": "circle",
+      "sysmonStats": [
+        "cpu",
+        "ram",
+        "temp"
+      ],
+      "batStyle": "text",
+      "batShowIcon": true,
+      "batShowPercent": true,
+      "wifiStyle": "text",
+      "wifiShowName": true,
+      "wifiShowIcon": true,
+      "btStyle": "text",
+      "btShowName": true,
+      "volStyle": "text",
+      "mediaShowDuration": true,
+      "mediaShowIcon": true,
+      "mediaShowControls": true,
+      "hideEmptyWorkspaces": true,
+      "visAlignment": "center",
+      "visBarCount": 16,
+      "visContinuous": true,
+      "kbStyle": "text",
+      "height": 40,
+      "centerByEdges": true,
+      "mediaInfoMode": "duration",
+      "mediaWidth": 140,
+      "menuShowLauncher": false,
+      "menuStyle": "icon",
+      "btShowIcon": true,
+      "volShowPercent": true,
+      "menuItems": [
+        "settings",
+        "caffeine"
+      ],
+      "mediaHideWhenIdle": false,
+      "mediaStyle": "classic",
+      "weatherStyle": "christmas",
+      "trayStyle": "default",
+      "weatherShowIcon": true,
+      "trayAccent": "mauve",
+      "workspacesAccent": "mauve"
+    },
+    "theme": {
+      "fontFamily": "JetBrainsMono Nerd Font Mono",
+      "borderRadius": 10,
+      "matugen": true,
+      "elementOpacity": 50,
+      "colors": {
+        "base": "#0f2419",
+        "blue": "#a8d8f0",
+        "crust": "#08160f",
+        "green": "#3fae5a",
+        "mantle": "#0b1d14",
+        "maroon": "#a3162b",
+        "mauve": "#d92f43",
+        "overlay0": "#4d7560",
+        "overlay1": "#668c77",
+        "overlay2": "#80a28f",
+        "peach": "#e5975a",
+        "pink": "#f4a6b4",
+        "red": "#d62839",
+        "sapphire": "#7cc0e3",
+        "subtext0": "#c9d6cc",
+        "subtext1": "#e3e9e2",
+        "surface0": "#173323",
+        "surface1": "#1f402d",
+        "surface2": "#2a4f39",
+        "teal": "#5cc9a7",
+        "text": "#fdf8ee",
+        "yellow": "#f6c945"
+      },
+      "blurBackground": true,
+      "blurStyle": "blur",
+      "mode": "dark",
+      "christmasDecorations": false
+    },
+    "notifications": {
+      "position": "top right",
+      "defaultStyle": "classic",
+      "screenshotStyle": "classic",
+      "weatherStyle": "classic",
+      "batteryStyle": "classic",
+      "updateStyle": "classic"
+    },
+    "dock": {
+      "enabled": false,
+      "position": "bottom",
+      "elementSize": 44,
+      "floating": true,
+      "opacity": 42,
+      "autohide": false,
+      "autohideTimeout": 1000,
+      "overrideBoundsCorrection": false,
+      "enableScrolling": false,
+      "visibleElements": 7,
+      "hoverScale": 136,
+      "cascadeScale": true,
+      "exclusive": false,
+      "background": false,
+      "onTop": true,
+      "showRunningApps": false,
+      "smartAutohide": true
+    },
+    "widgets": {
+      "hideBarInRedactor": true
+    },
+    "launcher": {
+      "position": "top",
+      "width": 750,
+      "itemCount": 12,
+      "smartRanking": true
+    },
+    "lockscreen": {
+      "backgroundMode": "follow",
+      "promptBackdropMode": "desktop",
+      "introPool": [
+        "wave",
+        "christmas"
+      ]
+    },
+    "osd": {
+      "horizontalPosition": 50,
+      "verticalPosition": 90,
+      "orientation": "horizontal",
+      "showCapsLock": true,
+      "showNumLock": true,
+      "showAirplane": true,
+      "attachToBar": true
+    },
+    "wallpaperTransition": {
+      "mode": "random",
+      "pool": [
+        "fade",
+        "wipe",
+        "swipe"
+      ],
+      "effects": {
+        "fade": {
+          "duration": 1000
+        },
+        "wipe": {
+          "duration": 1600,
+          "orientation": "random"
+        },
+        "circle": {
+          "duration": 1600,
+          "origin": "random"
+        },
+        "swipe": {
+          "duration": 1600,
+          "direction": "random"
+        },
+        "paint": {
+          "duration": 2400
+        }
+      }
+    }
+  },
+  "widgets": [],
+  "canvas": {
+    "width": 1600,
+    "height": 900
+  },
+  "images": {},
+  "wallpaper": {
+    "file": "wallpaper.jpg",
+    "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-41mgek3co7/wallpaper.jpg",
+    "sha256": "75cbf4df16623d8eabbff5dc28a67bb85d6b0a19e8440bf30d27d8b6c6de5c9e",
+    "width": 3840,
+    "height": 2160
+  }
+}
