@@ -1,0 +1,358 @@
+{
+  "format": 1,
+  "kind": "serpantinum-preset",
+  "id": "qjxl75n291",
+  "name": "zorin-soline",
+  "description": "Clean and minimal icy mountain setup featuring a depth-effect clock, sleek translucent widgets, and a compact music player with lyrics & visualizer.",
+  "tags": [
+    "minimal",
+    "mountain",
+    "blue",
+    "clean",
+    "aesthetic"
+  ],
+  "author": {
+    "id": 222837006,
+    "login": "redzz9999"
+  },
+  "created": 1796177269069,
+  "shellVersion": "2.6.2",
+  "palette": {
+    "base": "#0b0f12",
+    "mantle": "#181c20",
+    "crust": "#101417",
+    "surface0": "#1c2024",
+    "surface1": "#262a2e",
+    "surface2": "#313539",
+    "overlay0": "#e0e3e8",
+    "overlay1": "#e0e3e8",
+    "overlay2": "#e0e3e8",
+    "text": "#e0e3e8",
+    "subtext0": "#c1c7ce",
+    "subtext1": "#8b9198",
+    "blue": "#97ccf9",
+    "sapphire": "#024b71",
+    "teal": "#b8c8d9",
+    "green": "#b8c8d9",
+    "yellow": "#394856",
+    "peach": "#d0bfe7",
+    "maroon": "#93000a",
+    "red": "#ffb4ab",
+    "pink": "#4d4162",
+    "mauve": "#97ccf9"
+  },
+  "settings": {
+    "bar": {
+      "position": "right",
+      "width": 30,
+      "height": 46,
+      "style": "fill",
+      "distinctPills": true,
+      "centerByEdges": true,
+      "time": {
+        "format": "HH:mm:ss"
+      },
+      "autohide": false,
+      "autohideTimeout": 250,
+      "modules": {
+        "left": [
+          "workspaces",
+          "sysmon"
+        ],
+        "center": [
+          "vis",
+          "bt"
+        ],
+        "right": [
+          "vol",
+          "wifi",
+          "left",
+          "bat"
+        ]
+      },
+      "opacity": 100,
+      "sysmonStats": [
+        "cpu",
+        "ram",
+        "temp"
+      ],
+      "sysmonStyle": "circle",
+      "visContinuous": false,
+      "visAlignment": "center",
+      "timeStyle": "badge",
+      "menuStyle": "icon",
+      "mediaInfoMode": "duration",
+      "mediaWidth": 80,
+      "kbStyle": "button",
+      "menuItems": [
+        "settings"
+      ],
+      "kbShowIcon": true,
+      "workspacesStyle": "numbers",
+      "workspacesAccent": "mauve"
+    },
+    "theme": {
+      "fontFamily": "AdwaitaMono Nerd Font",
+      "borderRadius": 24,
+      "matugen": true,
+      "mode": "dark",
+      "blurBackground": true,
+      "blurStyle": "liquid",
+      "elementOpacity": 38,
+      "colors": {
+        "base": "#0b0f12",
+        "mantle": "#181c20",
+        "crust": "#101417",
+        "surface0": "#1c2024",
+        "surface1": "#262a2e",
+        "surface2": "#313539",
+        "overlay0": "#e0e3e8",
+        "overlay1": "#e0e3e8",
+        "overlay2": "#e0e3e8",
+        "subtext0": "#ffffff",
+        "subtext1": "#ffffff",
+        "text": "#ffffff",
+        "lavender": "#000000",
+        "blue": "#97ccf9",
+        "sapphire": "#024b71",
+        "sky": "#000000",
+        "teal": "#b8c8d9",
+        "green": "#b8c8d9",
+        "yellow": "#394856",
+        "peach": "#d0bfe7",
+        "maroon": "#93000a",
+        "red": "#ffb4ab",
+        "mauve": "#97ccf9",
+        "pink": "#4d4162",
+        "flamingo": "#000000",
+        "rosewater": "#000000"
+      },
+      "christmasDecorations": false
+    },
+    "notifications": {
+      "position": "top right",
+      "defaultStyle": "classic"
+    },
+    "dock": {
+      "enabled": true,
+      "position": "left",
+      "onTop": false,
+      "elementSize": 50,
+      "floating": false,
+      "background": true,
+      "exclusive": false,
+      "autohide": true,
+      "smartAutohide": true,
+      "autohideTimeout": 850,
+      "overrideBoundsCorrection": true,
+      "enableScrolling": true,
+      "visibleElements": 8,
+      "scrollingElements": 7,
+      "maxVisibleElements": 7,
+      "maxElements": 7,
+      "hoverScale": 160,
+      "cascadeScale": true,
+      "focusRunning": false,
+      "showRunningIndicators": true,
+      "showRunningApps": false,
+      "runningScope": "auto",
+      "iconsOnly": false
+    },
+    "lockscreen": {
+      "backgroundMode": "custom",
+      "promptBackdropMode": "desktop"
+    },
+    "wallpaperTransition": {
+      "mode": "random",
+      "pool": [
+        "fade",
+        "wipe",
+        "circle",
+        "swipe"
+      ],
+      "effects": {
+        "fade": {
+          "duration": 900
+        },
+        "wipe": {
+          "duration": 1600,
+          "orientation": "random"
+        },
+        "circle": {
+          "duration": 1600,
+          "origin": "random"
+        },
+        "swipe": {
+          "duration": 1600,
+          "direction": "top_right"
+        },
+        "paint": {
+          "duration": 2400
+        },
+        "wave": {
+          "duration": 1800,
+          "direction": "random"
+        },
+        "blinds": {
+          "duration": 1600,
+          "orientation": "random"
+        },
+        "clock": {
+          "duration": 1800,
+          "origin": "center"
+        },
+        "hex": {
+          "duration": 2000,
+          "size": 80
+        },
+        "ink": {
+          "duration": 3000
+        }
+      }
+    }
+  },
+  "widgets": [
+    {
+      "type": "time",
+      "wType": "time",
+      "wVariant": "stretched",
+      "wX": 510,
+      "wY": 0,
+      "wWidth": 900,
+      "wHeight": 525.2876644865514,
+      "wOpacity": 0.49285714285714294,
+      "wRotation": 0,
+      "wId": "w_1796173149091_943",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "image",
+      "wType": "image",
+      "wVariant": "rect",
+      "wX": 1797,
+      "wY": 0,
+      "wWidth": 123,
+      "wHeight": 135,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1796175699526_754",
+      "stretchWidth": false,
+      "stretchHeight": false,
+      "wImage": "image-0"
+    },
+    {
+      "type": "image",
+      "wType": "image",
+      "wVariant": "rect",
+      "wX": 166,
+      "wY": 228.34144279850784,
+      "wWidth": 1754,
+      "wHeight": 759,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1796173012377_730",
+      "stretchWidth": false,
+      "stretchHeight": false,
+      "wImage": "image-1"
+    },
+    {
+      "type": "user",
+      "wType": "user",
+      "wVariant": "default",
+      "wX": 1660,
+      "wY": 940,
+      "wWidth": 260,
+      "wHeight": 140,
+      "wOpacity": 0.7636363636363638,
+      "wRotation": 0,
+      "wId": "w_1796173872508_966",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "music",
+      "wType": "music",
+      "wVariant": "full",
+      "wX": 0,
+      "wY": 960,
+      "wWidth": 288,
+      "wHeight": 120,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1796174580096_188",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "lyricsAlignment": "right",
+      "type": "music",
+      "wType": "music",
+      "wVariant": "simpleLyrics",
+      "wX": 0,
+      "wY": 797.4810953718857,
+      "wWidth": 279.6453711074741,
+      "wHeight": 162.51890462811423,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1796174013691_217",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "visualizer",
+      "wType": "visualizer",
+      "wVariant": "bars",
+      "wX": 288,
+      "wY": 776.6828855970159,
+      "wWidth": 298.9813444693665,
+      "wHeight": 90.99908627489336,
+      "wOpacity": 1,
+      "wRotation": 90,
+      "wId": "w_1796175655587_168",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "visualizer",
+      "wType": "visualizer",
+      "wVariant": "bars",
+      "wX": 1533,
+      "wY": 940,
+      "wWidth": 140,
+      "wHeight": 127,
+      "wOpacity": 1,
+      "wRotation": 270,
+      "wId": "w_1796176128121_599",
+      "stretchWidth": false,
+      "stretchHeight": false
+    }
+  ],
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "images": {
+    "image-0": {
+      "file": "image-0.png",
+      "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-qjxl75n291/image-0.png",
+      "sha256": "8af3f4e1bd5935537a70ba03ddf7e894fcc8e81c41c85c17290aeac8d326682c",
+      "width": 512,
+      "height": 512
+    },
+    "image-1": {
+      "file": "image-1.png",
+      "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-qjxl75n291/image-1.png",
+      "sha256": "0af588cc279de816f1cdf20f52fd95aca0874c6cd7d3363e567ab4880b16811b",
+      "width": 1822,
+      "height": 786
+    }
+  },
+  "wallpaper": {
+    "file": "wallpaper.jpg",
+    "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-qjxl75n291/wallpaper.jpg",
+    "sha256": "442ba10a75658cfb2cc3a04d3efe27c12a7f8b64528a680cb5d85ddf482ecdf4",
+    "width": 3840,
+    "height": 2724
+  }
+}
