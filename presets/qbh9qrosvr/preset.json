@@ -1,0 +1,193 @@
+{
+  "format": 1,
+  "kind": "serpantinum-preset",
+  "id": "qbh9qrosvr",
+  "name": "MacOs laptop",
+  "description": "",
+  "tags": [],
+  "author": {
+    "id": 282646788,
+    "login": "snieszkokarol3-design"
+  },
+  "created": 1796229941045,
+  "shellVersion": "2.6.4",
+  "palette": {
+    "base": "#0e1a14",
+    "mantle": "#0a130f",
+    "crust": "#060c09",
+    "surface0": "#193325",
+    "surface1": "#244a36",
+    "surface2": "#316148",
+    "overlay0": "#4e916c",
+    "overlay1": "#63ac83",
+    "overlay2": "#79c79a",
+    "text": "#e8fceb",
+    "subtext0": "#badcb3",
+    "subtext1": "#d1ecd1",
+    "blue": "#72cf8d",
+    "sapphire": "#68b8a0",
+    "teal": "#68b8a0",
+    "green": "#72cf8d",
+    "yellow": "#f9e2af",
+    "peach": "#f9e2af",
+    "maroon": "#eba0ac",
+    "red": "#fab387",
+    "pink": "#f5c2e7",
+    "mauve": "#94e2d5"
+  },
+  "settings": {
+    "bar": {
+      "position": "top",
+      "width": 100,
+      "opacity": 100,
+      "style": "fill",
+      "time": {
+        "format": "HH:mm:ss"
+      },
+      "autohide": false,
+      "autohideTimeout": 1000,
+      "modules": {
+        "left": [
+          "left",
+          "media",
+          "sysmon"
+        ],
+        "center": [
+          "timedate",
+          "info"
+        ],
+        "right": [
+          "bat",
+          "wifi",
+          "bt",
+          "vol",
+          "kb"
+        ]
+      },
+      "distinctPills": false,
+      "groupColors": {
+        "g_timedate": "#cba6f7"
+      },
+      "workspaceCount": 7,
+      "visBarCount": 20,
+      "batStyle": "text",
+      "centerByEdges": true,
+      "menuShowLauncher": false,
+      "workspacesStyle": "pills",
+      "timeStyle": "classic",
+      "height": 28,
+      "menuStyle": "icon",
+      "wifiStyle": "text",
+      "btStyle": "text",
+      "volStyle": "text",
+      "mediaHideWhenIdle": true,
+      "kbStyle": "text"
+    },
+    "theme": {
+      "fontFamily": "Adwaita Mono",
+      "borderRadius": 32,
+      "matugen": false,
+      "colors": {
+        "base": "#0e1a14",
+        "blue": "#72cf8d",
+        "crust": "#060c09",
+        "green": "#72cf8d",
+        "mantle": "#0a130f",
+        "maroon": "#eba0ac",
+        "mauve": "#94e2d5",
+        "overlay0": "#4e916c",
+        "overlay1": "#63ac83",
+        "overlay2": "#79c79a",
+        "peach": "#f9e2af",
+        "pink": "#f5c2e7",
+        "red": "#fab387",
+        "sapphire": "#68b8a0",
+        "subtext0": "#badcb3",
+        "subtext1": "#d1ecd1",
+        "surface0": "#193325",
+        "surface1": "#244a36",
+        "surface2": "#316148",
+        "teal": "#68b8a0",
+        "text": "#e8fceb",
+        "yellow": "#f9e2af"
+      },
+      "blurBackground": true,
+      "blurStyle": "liquid",
+      "elementOpacity": 0,
+      "christmasDecorations": false
+    },
+    "notifications": {
+      "position": "top right"
+    },
+    "launcher": {
+      "position": "top",
+      "width": 1200,
+      "itemCount": 7,
+      "smartRanking": true,
+      "searchProvider": "brave"
+    },
+    "dock": {
+      "enabled": true,
+      "position": "bottom",
+      "onTop": true,
+      "elementSize": 50,
+      "floating": true,
+      "opacity": 100,
+      "exclusive": true,
+      "autohide": false,
+      "smartAutohide": true,
+      "autohideTimeout": 250,
+      "overrideBoundsCorrection": true,
+      "enableScrolling": false,
+      "visibleElements": 7,
+      "hoverScale": 130,
+      "cascadeScale": true,
+      "focusRunning": true,
+      "showRunningIndicators": true,
+      "showRunningApps": true,
+      "runningScope": "auto"
+    },
+    "lockscreen": {
+      "backgroundMode": "follow"
+    },
+    "wallpaperTransition": {
+      "mode": "random",
+      "pool": [
+        "fade",
+        "wipe",
+        "circle",
+        "swipe"
+      ],
+      "effects": {
+        "fade": {
+          "duration": 1000
+        },
+        "wipe": {
+          "duration": 1600,
+          "orientation": "random"
+        },
+        "circle": {
+          "duration": 1600,
+          "origin": "random"
+        },
+        "swipe": {
+          "duration": 1600,
+          "direction": "random"
+        }
+      }
+    }
+  },
+  "widgets": [],
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "images": {},
+  "wallpaper": {
+    "file": "wallpaper.jpg",
+    "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-qbh9qrosvr/wallpaper.jpg",
+    "sha256": "bd36a97ec8915b0bef97944fe261928f2d3d8f1ca33ccab7455c1cd560fcfb3f",
+    "width": 3840,
+    "height": 2160
+  }
+}
