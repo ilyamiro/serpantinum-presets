@@ -1,0 +1,456 @@
+{
+  "format": 1,
+  "kind": "serpantinum-preset",
+  "id": "dh3o1thwom",
+  "name": "Windows 11 Dark",
+  "description": "Simple theme mimicking the look of windows 11 using the new dock module for the bar",
+  "tags": [
+    "windows",
+    "minimalistic",
+    "dark"
+  ],
+  "author": {
+    "id": 261296142,
+    "login": "joshuapieroway"
+  },
+  "created": 1796513370081,
+  "shellVersion": "2.7.2",
+  "palette": {
+    "base": "#0c0e13",
+    "mantle": "#1c1c1c",
+    "crust": "#141414",
+    "surface0": "#2c2c2c",
+    "surface1": "#323232",
+    "surface2": "#3d3d3d",
+    "overlay0": "#484848",
+    "overlay1": "#616161",
+    "overlay2": "#7a7a7a",
+    "text": "#ffffff",
+    "subtext0": "#cccccc",
+    "subtext1": "#a6a6a6",
+    "blue": "#4cc2ff",
+    "sapphire": "#0078d4",
+    "teal": "#00b7c3",
+    "green": "#6ccb5f",
+    "yellow": "#fce100",
+    "peach": "#ffb900",
+    "maroon": "#c42b1c",
+    "red": "#ff99a4",
+    "pink": "#c299ff",
+    "mauve": "#60cdff"
+  },
+  "settings": {
+    "bar": {
+      "position": "bottom",
+      "width": 100,
+      "height": 48,
+      "style": "fill",
+      "distinctPills": false,
+      "centerByEdges": true,
+      "time": {
+        "format": "HH:mm:ss"
+      },
+      "autohide": false,
+      "autohideTimeout": 1000,
+      "groupColors": {
+        "g_bt": "#a5d396",
+        "g_timedate": "#1e4d51",
+        "g_vol": "#60cdff",
+        "g_wifi": "#c299ff"
+      },
+      "modules": {
+        "left": [
+          "workspaces"
+        ],
+        "center": [
+          "dock"
+        ],
+        "right": [
+          "tray",
+          [
+            "wifi",
+            "bt",
+            "vol",
+            "bat"
+          ],
+          "timedate"
+        ]
+      },
+      "opacity": 100,
+      "visBarCount": 10,
+      "mediaShowDuration": false,
+      "mediaShowIcon": true,
+      "mediaShowControls": true,
+      "volStyle": "text",
+      "btStyle": "text",
+      "sysmonStyle": "wave",
+      "workspaceCount": 6,
+      "hideEmptyWorkspaces": true,
+      "workspacesStyle": "morph",
+      "timeStyle": "classic",
+      "wifiStyle": "text",
+      "kbStyle": "text",
+      "mediaInfoMode": "author",
+      "mediaWidth": 100,
+      "volShowPercent": false,
+      "btShowName": false,
+      "btShowIcon": true,
+      "wifiShowName": false,
+      "sysmonStats": [
+        "cpu",
+        "temp",
+        "ram",
+        "disk"
+      ],
+      "menuStyle": "icon",
+      "menuShowLauncher": true,
+      "visContinuous": false,
+      "batShowPercent": false,
+      "batShowIcon": true,
+      "mediaHideWhenIdle": true,
+      "menuItems": [
+        "nightlight",
+        "caffeine",
+        "shuffle"
+      ],
+      "visAlignment": "center",
+      "batStyle": "text",
+      "mediaStyle": "ambient",
+      "trayStyle": "default",
+      "weatherStyle": "default",
+      "workspacesAccent": "mauve",
+      "visAccent": "mauve",
+      "dockEnableScrolling": false,
+      "dockApps": [
+        {
+          "name": "Kitty",
+          "comment": "Fast, feature-rich, GPU based terminal",
+          "desktop_id": "kitty.desktop",
+          "icon": "kitty"
+        },
+        {
+          "name": "Files",
+          "comment": "Access and organize files",
+          "desktop_id": "ski.desktop",
+          "icon": "ski"
+        },
+        {
+          "name": "Firefox",
+          "comment": "Fast and private browser",
+          "desktop_id": "firefox",
+          "icon": "firefox"
+        },
+        {
+          "name": "Liner",
+          "comment": "Liner Music Player",
+          "desktop_id": "liner",
+          "icon": "liner"
+        },
+        {
+          "name": "Vesktop",
+          "comment": "Vesktop is a custom Discord App aiming to give you better performance and improve linux support. Vencord comes pre-installed",
+          "desktop_id": "vesktop",
+          "icon": "vesktop"
+        },
+        {
+          "name": "Obsidian",
+          "comment": "Knowledge base for Markdown notes",
+          "desktop_id": "obsidian",
+          "icon": "obsidian"
+        },
+        {
+          "name": "TwintailLauncher",
+          "comment": "Your anime games, one launcher",
+          "desktop_id": "twintaillauncher",
+          "icon": "twintaillauncher"
+        },
+        {
+          "name": "Prism Launcher",
+          "comment": "Discover, manage, and play Minecraft instances",
+          "desktop_id": "org.prismlauncher.PrismLauncher",
+          "icon": "org.prismlauncher.PrismLauncher"
+        }
+      ],
+      "micStyle": "text",
+      "wifiAccent": "#f1f2f3",
+      "volAccent": "#ffffff",
+      "micShowPercent": false,
+      "micAccent": "#ffffff",
+      "btAccent": "#ffffff",
+      "batAccent": "#ffffff",
+      "kbShowIcon": true
+    },
+    "theme": {
+      "fontFamily": "Google Sans",
+      "borderRadius": 10,
+      "matugen": false,
+      "colors": {
+        "base": "#0c0e13",
+        "blue": "#4cc2ff",
+        "crust": "#141414",
+        "flamingo": "#000000",
+        "green": "#6ccb5f",
+        "lavender": "#99ebff",
+        "mantle": "#1c1c1c",
+        "maroon": "#c42b1c",
+        "mauve": "#60cdff",
+        "overlay0": "#484848",
+        "overlay1": "#616161",
+        "overlay2": "#7a7a7a",
+        "peach": "#ffb900",
+        "pink": "#c299ff",
+        "red": "#ff99a4",
+        "rosewater": "#e2e2e9",
+        "sapphire": "#0078d4",
+        "sky": "#0091f8",
+        "subtext0": "#cccccc",
+        "subtext1": "#a6a6a6",
+        "surface0": "#2c2c2c",
+        "surface1": "#323232",
+        "surface2": "#3d3d3d",
+        "teal": "#00b7c3",
+        "text": "#ffffff",
+        "yellow": "#fce100"
+      },
+      "elementOpacity": 100,
+      "blurBackground": false,
+      "blurStyle": "blur",
+      "mode": "dark",
+      "christmasDecorations": false
+    },
+    "notifications": {
+      "position": "bottom right",
+      "horizontalPosition": 88,
+      "verticalPosition": 85,
+      "showEmptyGraphic": true,
+      "defaultStyle": "material",
+      "screenshotStyle": "material",
+      "weatherStyle": "material",
+      "batteryStyle": "material",
+      "updateStyle": "material"
+    },
+    "dock": {
+      "enabled": false,
+      "position": "right",
+      "onTop": false,
+      "elementSize": 50,
+      "floating": false,
+      "background": true,
+      "exclusive": false,
+      "autohide": false,
+      "smartAutohide": true,
+      "autohideTimeout": 1500,
+      "overrideBoundsCorrection": false,
+      "enableScrolling": false,
+      "visibleElements": 7,
+      "scrollingElements": 7,
+      "maxVisibleElements": 7,
+      "maxElements": 7,
+      "hoverScale": 150,
+      "cascadeScale": false,
+      "focusRunning": true,
+      "showRunningIndicators": true,
+      "showRunningApps": true,
+      "runningScope": "auto",
+      "opacity": 100,
+      "iconsOnly": true
+    },
+    "launcher": {
+      "position": "bottom",
+      "width": 550,
+      "itemCount": 6,
+      "smartRanking": true,
+      "searchProvider": "google",
+      "appLayout": "list",
+      "gridRows": 4,
+      "gridShowNames": true
+    },
+    "lockscreen": {
+      "backgroundMode": "follow",
+      "introMode": "custom",
+      "introPool": [
+        "wave",
+        "curl",
+        "drop",
+        "flip",
+        "glitch"
+      ],
+      "promptBackdropMode": "desktop"
+    },
+    "widgets": {
+      "hideBarInRedactor": false,
+      "showDistances": true
+    },
+    "wallpaperTransition": {
+      "mode": "random",
+      "pool": [
+        "wave"
+      ],
+      "effects": {
+        "fade": {
+          "duration": 1000
+        },
+        "wipe": {
+          "duration": 1600,
+          "orientation": "random"
+        },
+        "circle": {
+          "duration": 1600,
+          "origin": "random"
+        },
+        "swipe": {
+          "duration": 1600,
+          "direction": "top_right"
+        },
+        "paint": {
+          "duration": 2400
+        },
+        "wave": {
+          "duration": 1800,
+          "direction": "random"
+        },
+        "blinds": {
+          "duration": 1600,
+          "orientation": "random"
+        },
+        "clock": {
+          "duration": 1800,
+          "origin": "center"
+        },
+        "hex": {
+          "duration": 2000,
+          "size": 80
+        },
+        "ink": {
+          "duration": 3000
+        }
+      }
+    },
+    "osd": {
+      "showKeyboardLayout": true,
+      "horizontalPosition": 50,
+      "verticalPosition": 90
+    }
+  },
+  "widgets": [],
+  "canvas": {
+    "width": 2560,
+    "height": 1440
+  },
+  "lockscreen": {
+    "version": 3,
+    "ref": {
+      "w": 2560,
+      "h": 1440
+    },
+    "panel": {
+      "x": 1060,
+      "y": 420,
+      "w": 480,
+      "h": 566,
+      "opacity": 1
+    },
+    "screen": [
+      {
+        "ih": 329.35222886805695,
+        "iid": "i_1793833182596_96501",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "clock",
+        "ivariant": "lockscreen",
+        "iw": 389.0302933618073,
+        "ix": 1085.4848533190964,
+        "iy": 415.4724702380953
+      },
+      {
+        "ih": 70.7035349639148,
+        "iid": "i_1796513198392_66084",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "fingerprint",
+        "ivariant": "classic",
+        "iw": 196.39870823309667,
+        "ix": 1181.8006458834516,
+        "iy": 866.8636532738094,
+        "showText": false
+      }
+    ],
+    "items": [
+      {
+        "ih": 40,
+        "iid": "i_1793682569163_35144",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "password",
+        "ivariant": "filled",
+        "iw": 380,
+        "ix": 50,
+        "iy": 440
+      },
+      {
+        "ih": 40,
+        "iid": "i_1793682569163_11180",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "user",
+        "ivariant": "filled",
+        "iw": 180,
+        "ix": 50,
+        "iy": 380
+      },
+      {
+        "ih": 300,
+        "iid": "i_1794118427992_78879",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "avatar",
+        "ivariant": "round",
+        "iw": 300,
+        "ix": 90,
+        "iy": 38.66666666666666
+      },
+      {
+        "ih": 40,
+        "iid": "i_1793682569163_8331",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "lockstatus",
+        "ivariant": "filled",
+        "iw": 180,
+        "ix": 250,
+        "iy": 380
+      },
+      {
+        "ih": 40.54704595185996,
+        "iid": "i_1793682569163_13600",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "battery",
+        "ivariant": "button",
+        "iw": 59.628008752735234,
+        "ix": 210.18599562363238,
+        "iy": 500
+      }
+    ]
+  },
+  "images": {},
+  "wallpaper": {
+    "file": "wallpaper.jpg",
+    "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-dh3o1thwom/wallpaper.jpg",
+    "sha256": "51b871f843742d08141aa233cedc2820d92d33d5893a84481ab0011da88de99c",
+    "width": 3840,
+    "height": 2400
+  },
+  "font": {
+    "file": "font.ttf",
+    "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-dh3o1thwom/font.ttf",
+    "sha256": "08f022f46f30b5fb77368a1c7b7033e494f73aaac045ca2063e71d5f3fb0df4f"
+  }
+}
