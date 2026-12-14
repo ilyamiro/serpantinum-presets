@@ -1,0 +1,505 @@
+{
+  "format": 1,
+  "kind": "serpantinum-preset",
+  "id": "iwatyfcsds",
+  "name": "Kohaku Matugen",
+  "description": "MADE BY ASTRA 6.3!!!\r\nAISLOP!",
+  "tags": [],
+  "author": {
+    "id": 179048558,
+    "login": "pullskryt"
+  },
+  "created": 1797281026151,
+  "shellVersion": "2.7.3",
+  "palette": {
+    "base": "#090f0e",
+    "mantle": "#161d1b",
+    "crust": "#0e1513",
+    "surface0": "#1a211f",
+    "surface1": "#252b2a",
+    "surface2": "#303635",
+    "overlay0": "#dde4e1",
+    "overlay1": "#dde4e1",
+    "overlay2": "#dde4e1",
+    "text": "#dde4e1",
+    "subtext0": "#bec9c6",
+    "subtext1": "#899390",
+    "blue": "#82d5c8",
+    "sapphire": "#005048",
+    "teal": "#b1ccc6",
+    "green": "#b1ccc6",
+    "yellow": "#334b47",
+    "peach": "#adcae6",
+    "maroon": "#93000a",
+    "red": "#ffb4ab",
+    "pink": "#2d4960",
+    "mauve": "#82d5c8"
+  },
+  "settings": {
+    "lockscreen": {
+      "introPool": [
+        "wave",
+        "curl"
+      ],
+      "wallpaperBlur": 49
+    },
+    "theme": {
+      "fontFamily": "Noto Serif",
+      "borderRadius": 12,
+      "elementOpacity": 91,
+      "blurBackground": true,
+      "blurStyle": "blur",
+      "matugen": true,
+      "colors": {
+        "base": "#090f0e",
+        "mantle": "#161d1b",
+        "crust": "#0e1513",
+        "text": "#dde4e1",
+        "subtext0": "#bec9c6",
+        "subtext1": "#899390",
+        "surface0": "#1a211f",
+        "surface1": "#252b2a",
+        "surface2": "#303635",
+        "overlay0": "#dde4e1",
+        "overlay1": "#dde4e1",
+        "overlay2": "#dde4e1",
+        "blue": "#82d5c8",
+        "sapphire": "#005048",
+        "peach": "#adcae6",
+        "green": "#b1ccc6",
+        "red": "#ffb4ab",
+        "mauve": "#82d5c8",
+        "pink": "#2d4960",
+        "yellow": "#334b47",
+        "maroon": "#93000a",
+        "teal": "#b1ccc6"
+      },
+      "christmasDecorations": false
+    },
+    "notifications": {
+      "position": "bottom center",
+      "horizontalPosition": 50,
+      "verticalPosition": 95,
+      "showEmptyGraphic": true,
+      "defaultStyle": "material",
+      "screenshotStyle": "material",
+      "weatherStyle": "material",
+      "batteryStyle": "material",
+      "updateStyle": "material"
+    },
+    "bar": {
+      "autohide": false,
+      "modules": {
+        "left": [
+          "left",
+          "workspaces"
+        ],
+        "center": [
+          "media"
+        ],
+        "right": [
+          [
+            "tray",
+            "kb",
+            "wifi",
+            "bt",
+            "mic",
+            "vol",
+            "bat"
+          ]
+        ]
+      },
+      "position": "top",
+      "width": 100,
+      "height": 36,
+      "style": "modular",
+      "distinctPills": false,
+      "centerByEdges": true,
+      "autohideTimeout": 1000,
+      "menuStyle": "button",
+      "workspacesStyle": "pills",
+      "sysmonStyle": "wave",
+      "sysmonStats": [
+        "cpu",
+        "ram",
+        "temp",
+        "disk"
+      ],
+      "visBarCount": 17,
+      "mediaStyle": "classic",
+      "trayStyle": "default",
+      "timeStyle": "classic",
+      "weatherStyle": "default",
+      "kbStyle": "button",
+      "wifiStyle": "button",
+      "btStyle": "button",
+      "volStyle": "button",
+      "micStyle": "button",
+      "batStyle": "classic"
+    },
+    "dock": {
+      "enabled": true,
+      "position": "bottom",
+      "onTop": true,
+      "elementSize": 34,
+      "floating": true,
+      "background": true,
+      "exclusive": true,
+      "autohide": true,
+      "smartAutohide": true,
+      "autohideTimeout": 550,
+      "overrideBoundsCorrection": true,
+      "enableScrolling": false,
+      "visibleElements": 8,
+      "hoverScale": 115,
+      "cascadeScale": true,
+      "focusRunning": true,
+      "showRunningIndicators": true,
+      "showRunningApps": true,
+      "runningScope": "auto",
+      "iconsOnly": false
+    },
+    "launcher": {
+      "position": "bottom",
+      "width": 610,
+      "itemCount": 4,
+      "smartRanking": true,
+      "searchProvider": "google",
+      "appLayout": "grid"
+    },
+    "osd": {
+      "horizontalPosition": 50,
+      "verticalPosition": 90,
+      "orientation": "horizontal",
+      "showCapsLock": true,
+      "showNumLock": true,
+      "showAirplane": true,
+      "attachToBar": true
+    },
+    "wallpaperTransition": {
+      "mode": "fade",
+      "pool": [
+        "fade",
+        "wipe",
+        "circle",
+        "swipe",
+        "paint"
+      ],
+      "effects": {
+        "fade": {
+          "duration": 900
+        },
+        "wipe": {
+          "duration": 1600,
+          "orientation": "random"
+        },
+        "circle": {
+          "duration": 1600,
+          "origin": "random"
+        },
+        "swipe": {
+          "duration": 1600,
+          "direction": "random"
+        },
+        "paint": {
+          "duration": 2400
+        }
+      }
+    }
+  },
+  "widgets": [
+    {
+      "type": "image",
+      "wType": "image",
+      "wVariant": "rect",
+      "wX": 0,
+      "wY": 0,
+      "wWidth": 700,
+      "wHeight": 1080,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false,
+      "wImage": "image-0"
+    },
+    {
+      "type": "image",
+      "wType": "image",
+      "wVariant": "rect",
+      "wX": 1220,
+      "wY": 0,
+      "wWidth": 700,
+      "wHeight": 1080,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false,
+      "wImage": "image-1"
+    },
+    {
+      "type": "image",
+      "wType": "image",
+      "wVariant": "rect",
+      "wX": 0,
+      "wY": 122,
+      "wWidth": 342,
+      "wHeight": 342,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false,
+      "wImage": "image-2"
+    },
+    {
+      "type": "image",
+      "wType": "image",
+      "wVariant": "rect",
+      "wX": 299,
+      "wY": 39,
+      "wWidth": 204,
+      "wHeight": 204,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false,
+      "wImage": "image-3"
+    },
+    {
+      "type": "image",
+      "wType": "image",
+      "wVariant": "rect",
+      "wX": 55,
+      "wY": 728,
+      "wWidth": 180,
+      "wHeight": 180,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false,
+      "wImage": "image-4"
+    },
+    {
+      "type": "image",
+      "wType": "image",
+      "wVariant": "rect",
+      "wX": 209,
+      "wY": 735,
+      "wWidth": 242,
+      "wHeight": 242,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false,
+      "wImage": "image-5"
+    },
+    {
+      "type": "image",
+      "wType": "image",
+      "wVariant": "rect",
+      "wX": 1306,
+      "wY": 26,
+      "wWidth": 248,
+      "wHeight": 248,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false,
+      "wImage": "image-6"
+    },
+    {
+      "type": "image",
+      "wType": "image",
+      "wVariant": "rect",
+      "wX": 1628,
+      "wY": 377,
+      "wWidth": 292,
+      "wHeight": 292,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false,
+      "wImage": "image-7"
+    },
+    {
+      "type": "image",
+      "wType": "image",
+      "wVariant": "rect",
+      "wX": 1351,
+      "wY": 613,
+      "wWidth": 286,
+      "wHeight": 286,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false,
+      "wImage": "image-8"
+    },
+    {
+      "type": "image",
+      "wType": "image",
+      "wVariant": "rect",
+      "wX": 1655,
+      "wY": 808,
+      "wWidth": 166,
+      "wHeight": 166,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false,
+      "wImage": "image-9"
+    },
+    {
+      "type": "time",
+      "wType": "time",
+      "wVariant": "lockscreen",
+      "wX": 165,
+      "wY": 206,
+      "wWidth": 236,
+      "wHeight": 270,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "music",
+      "wType": "music",
+      "wVariant": "round",
+      "wX": 1488,
+      "wY": 192,
+      "wWidth": 298,
+      "wHeight": 298,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "weather",
+      "wType": "weather",
+      "wVariant": "compact",
+      "wX": 178,
+      "wY": 597,
+      "wWidth": 210,
+      "wHeight": 102,
+      "wOpacity": 0.38,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false,
+      "accentColor": "#b1ccc6"
+    },
+    {
+      "type": "cpu",
+      "wType": "cpu",
+      "wVariant": "circle",
+      "wX": 1478,
+      "wY": 540,
+      "wWidth": 146,
+      "wHeight": 146,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false,
+      "sineWave": false,
+      "lineThickness": 4
+    },
+    {
+      "type": "ram",
+      "wType": "ram",
+      "wVariant": "circle",
+      "wX": 1662,
+      "wY": 671,
+      "wWidth": 146,
+      "wHeight": 146,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false,
+      "sineWave": false,
+      "lineThickness": 4
+    }
+  ],
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "images": {
+    "image-0": {
+      "file": "image-0.png",
+      "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-iwatyfcsds/image-0.png",
+      "sha256": "af6fe9d78e1f266d9056d33d8ae6593991c4b5110e8536fe7fc7ef12f18be50a",
+      "width": 700,
+      "height": 1080
+    },
+    "image-1": {
+      "file": "image-1.png",
+      "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-iwatyfcsds/image-1.png",
+      "sha256": "645de14515f87d0b370b4c01df09154a8d9f2cfdff171424ac99522f9097bccf",
+      "width": 700,
+      "height": 1080
+    },
+    "image-2": {
+      "file": "image-2.png",
+      "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-iwatyfcsds/image-2.png",
+      "sha256": "5a4f24bd9b0a7d4aa17763e0553f9502647dc2ee0a4a65c7199b2eeb87152b5b",
+      "width": 342,
+      "height": 342
+    },
+    "image-3": {
+      "file": "image-3.png",
+      "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-iwatyfcsds/image-3.png",
+      "sha256": "907073438aee34b4f5f4d30ec4f43627d45cf0aca97915ff8d4a74f4ab3ac30d",
+      "width": 204,
+      "height": 204
+    },
+    "image-4": {
+      "file": "image-4.png",
+      "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-iwatyfcsds/image-4.png",
+      "sha256": "918be47c12ba16cb477d594c156512feab82d68cf8597919d32a925ef6b3f86e",
+      "width": 180,
+      "height": 180
+    },
+    "image-5": {
+      "file": "image-5.png",
+      "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-iwatyfcsds/image-5.png",
+      "sha256": "36023adfa155ded43b5def337623acc1f9012388cded03242d7075c3957a0e47",
+      "width": 242,
+      "height": 242
+    },
+    "image-6": {
+      "file": "image-6.png",
+      "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-iwatyfcsds/image-6.png",
+      "sha256": "0b21ecfb5ef1e7da155af0f67f8febd7eb6f6a393cf1c9db6f0b2a006240eddb",
+      "width": 248,
+      "height": 248
+    },
+    "image-7": {
+      "file": "image-7.png",
+      "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-iwatyfcsds/image-7.png",
+      "sha256": "1f100e3548875f48f689a948c809b9c11d380167adfeb215db05c18dc54863a1",
+      "width": 292,
+      "height": 292
+    },
+    "image-8": {
+      "file": "image-8.png",
+      "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-iwatyfcsds/image-8.png",
+      "sha256": "f178930c52f07a50ea19ca464da6a7752351cf44a7dbc9504d8745221b2b116e",
+      "width": 286,
+      "height": 286
+    },
+    "image-9": {
+      "file": "image-9.png",
+      "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-iwatyfcsds/image-9.png",
+      "sha256": "1419c82d42a18d371186bd94ac4e4b5d2521bf9e5501493da4e7454a8f957e42",
+      "width": 166,
+      "height": 166
+    }
+  },
+  "wallpaper": {
+    "file": "wallpaper.jpg",
+    "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-iwatyfcsds/wallpaper.jpg",
+    "sha256": "2e450dfbdd8d10b981d2b375dd528d16275a713ad1e428914764c45f33e8cc82",
+    "width": 1672,
+    "height": 941
+  }
+}
