@@ -1,0 +1,564 @@
+{
+  "format": 1,
+  "kind": "serpantinum-preset",
+  "id": "ffc02cvlwp",
+  "name": "MacOs 27-Golden Gate v2.0",
+  "description": "",
+  "tags": [
+    "macos"
+  ],
+  "author": {
+    "id": 193549308,
+    "login": "eclipse0323"
+  },
+  "created": 1797421934265,
+  "shellVersion": "2.7.3",
+  "palette": {
+    "base": "#18181a",
+    "mantle": "#111113",
+    "crust": "#09090a",
+    "surface0": "#222225",
+    "surface1": "#2c2c30",
+    "surface2": "#3a3a3f",
+    "overlay0": "#636368",
+    "overlay1": "#8e8e93",
+    "overlay2": "#aeaeb2",
+    "text": "#f5f5f7",
+    "subtext0": "#98989d",
+    "subtext1": "#d1d1d6",
+    "blue": "#a1a1aa",
+    "sapphire": "#b8bec8",
+    "teal": "#88b8be",
+    "green": "#5ec97e",
+    "yellow": "#e5c86b",
+    "peach": "#e09a64",
+    "maroon": "#b84440",
+    "red": "#e55b55",
+    "pink": "#d87a90",
+    "mauve": "#d4d4d8"
+  },
+  "settings": {
+    "theme": {
+      "fontFamily": "SF Pro Display",
+      "borderRadius": 24,
+      "matugen": false,
+      "colors": {
+        "crust": "#09090a",
+        "mantle": "#111113",
+        "base": "#18181a",
+        "surface0": "#222225",
+        "surface1": "#2c2c30",
+        "surface2": "#3a3a3f",
+        "overlay0": "#636368",
+        "overlay1": "#8e8e93",
+        "overlay2": "#aeaeb2",
+        "text": "#f5f5f7",
+        "subtext1": "#d1d1d6",
+        "subtext0": "#98989d",
+        "mauve": "#d4d4d8",
+        "blue": "#a1a1aa",
+        "sapphire": "#b8bec8",
+        "teal": "#88b8be",
+        "green": "#5ec97e",
+        "yellow": "#e5c86b",
+        "peach": "#e09a64",
+        "maroon": "#b84440",
+        "red": "#e55b55",
+        "pink": "#d87a90"
+      },
+      "blurBackground": true,
+      "blurStyle": "liquid",
+      "elementOpacity": 36,
+      "mode": "dark",
+      "christmasDecorations": false
+    },
+    "bar": {
+      "position": "top",
+      "width": 100,
+      "height": 28,
+      "opacity": 44,
+      "style": "fill",
+      "distinctPills": false,
+      "centerByEdges": false,
+      "autohide": false,
+      "autohideTimeout": 1000,
+      "workspaceCount": 6,
+      "hideEmptyWorkspaces": true,
+      "groupColors": {
+        "g_sysmon": "#d4d4d8",
+        "g_kb": "#f5f5f7"
+      },
+      "modules": {
+        "left": [
+          "left",
+          "focus",
+          "workspaces"
+        ],
+        "center": [],
+        "right": [
+          "tray",
+          [
+            "kb",
+            "wifi",
+            "bt",
+            "vol",
+            "bat"
+          ],
+          "timedate"
+        ]
+      },
+      "menuStyle": "icon",
+      "menuItems": [
+        "settings",
+        "launcher"
+      ],
+      "workspacesStyle": "morph",
+      "workspacesAccent": "mauve",
+      "time": {
+        "format": "HH:mm"
+      },
+      "timeStyle": "classic",
+      "timeShowDate": true,
+      "trayStyle": "default",
+      "kbStyle": "text",
+      "wifiStyle": "text",
+      "wifiShowIcon": true,
+      "wifiShowName": false,
+      "btStyle": "text",
+      "volStyle": "text",
+      "batStyle": "minimal",
+      "batShowIcon": true,
+      "batShowPercent": true,
+      "weatherStyle": "default",
+      "weatherShowIcon": true,
+      "sysmonStyle": "circle",
+      "sysmonStats": [
+        "cpu",
+        "ram"
+      ],
+      "sysmonLineThickness": 1.5,
+      "mediaStyle": "classic",
+      "mediaShowControls": false,
+      "mediaShowIcon": true,
+      "mediaWidth": 135,
+      "mediaInfoMode": "author",
+      "mediaHideWhenIdle": true,
+      "visContinuous": false,
+      "visBarCount": 7,
+      "visAlignment": "center"
+    },
+    "dock": {
+      "enabled": true,
+      "position": "bottom",
+      "elementSize": 56,
+      "floating": true,
+      "opacity": 42,
+      "exclusive": false,
+      "autohide": true,
+      "autohideTimeout": 500,
+      "smartAutohide": true,
+      "overrideBoundsCorrection": false,
+      "enableScrolling": false,
+      "visibleElements": 10,
+      "hoverScale": 138,
+      "cascadeScale": true,
+      "background": true,
+      "iconsOnly": false,
+      "focusRunning": true,
+      "showRunningIndicators": true,
+      "showRunningApps": true,
+      "runningScope": "auto",
+      "onTop": true
+    },
+    "osd": {
+      "horizontalPosition": 50,
+      "verticalPosition": 86,
+      "orientation": "horizontal",
+      "showCapsLock": true,
+      "showNumLock": true,
+      "showAirplane": true,
+      "attachToBar": false
+    },
+    "notifications": {
+      "position": "top right",
+      "horizontalPosition": 98,
+      "verticalPosition": 5,
+      "showEmptyGraphic": true,
+      "defaultStyle": "material",
+      "updateStyle": "material",
+      "batteryStyle": "classic",
+      "weatherStyle": "material",
+      "screenshotStyle": "material"
+    },
+    "launcher": {
+      "position": "center",
+      "width": 580,
+      "itemCount": 6,
+      "smartRanking": true,
+      "appLayout": "list",
+      "gridShowNames": true,
+      "gridRows": 4,
+      "gridColumns": 6
+    },
+    "lockscreen": {
+      "backgroundMode": "wallpaper",
+      "wallpaperBlur": 18
+    },
+    "wallpaperTransition": {
+      "mode": "custom",
+      "pool": [
+        "fade"
+      ],
+      "effects": {
+        "fade": {
+          "duration": 1000
+        },
+        "wipe": {
+          "duration": 1600,
+          "orientation": "random"
+        },
+        "circle": {
+          "duration": 1600,
+          "origin": "random"
+        },
+        "swipe": {
+          "duration": 1600,
+          "direction": "random"
+        },
+        "paint": {
+          "duration": 2400
+        }
+      }
+    }
+  },
+  "widgets": [
+    {
+      "wId": "mac27_bg_weather",
+      "type": "image",
+      "wType": "image",
+      "wVariant": "rect",
+      "wX": 1200,
+      "wY": 40,
+      "wWidth": 384,
+      "wHeight": 198,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false,
+      "wImage": "image-0"
+    },
+    {
+      "wId": "mac27_bg_clock",
+      "type": "image",
+      "wType": "image",
+      "wVariant": "rect",
+      "wX": 1200,
+      "wY": 246,
+      "wWidth": 186,
+      "wHeight": 186,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false,
+      "wImage": "image-1"
+    },
+    {
+      "wId": "mac27_bg_battery",
+      "type": "image",
+      "wType": "image",
+      "wVariant": "rect",
+      "wX": 1398,
+      "wY": 246,
+      "wWidth": 186,
+      "wHeight": 186,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false,
+      "wImage": "image-2"
+    },
+    {
+      "wId": "mac27_bg_music",
+      "type": "image",
+      "wType": "image",
+      "wVariant": "rect",
+      "wX": 1200,
+      "wY": 440,
+      "wWidth": 384,
+      "wHeight": 148,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false,
+      "wImage": "image-3"
+    },
+    {
+      "wId": "mac27_bg_activity",
+      "type": "image",
+      "wType": "image",
+      "wVariant": "rect",
+      "wX": 1200,
+      "wY": 596,
+      "wWidth": 384,
+      "wHeight": 132,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false,
+      "wImage": "image-4"
+    },
+    {
+      "wId": "mac27_weather",
+      "type": "weather",
+      "wType": "weather",
+      "wVariant": "full",
+      "wX": 1214,
+      "wY": 54,
+      "wWidth": 356,
+      "wHeight": 170,
+      "wOpacity": 0,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "wId": "mac27_clock",
+      "type": "time",
+      "wType": "time",
+      "wVariant": "analog",
+      "wX": 1223,
+      "wY": 269,
+      "wWidth": 140,
+      "wHeight": 140,
+      "wOpacity": 0,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "wId": "mac27_battery",
+      "type": "battery",
+      "wType": "battery",
+      "wVariant": "circle",
+      "wX": 1433,
+      "wY": 277,
+      "wWidth": 116,
+      "wHeight": 116,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false,
+      "sineWave": false,
+      "lineThickness": 7.5
+    },
+    {
+      "wId": "mac27_music",
+      "type": "music",
+      "wType": "music",
+      "wVariant": "full",
+      "wX": 1214,
+      "wY": 454,
+      "wWidth": 356,
+      "wHeight": 120,
+      "wOpacity": 0,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false,
+      "showVisualizer": false
+    },
+    {
+      "wId": "mac27_cpu",
+      "type": "cpu",
+      "wType": "cpu",
+      "wVariant": "graph",
+      "wX": 1216,
+      "wY": 612,
+      "wWidth": 168,
+      "wHeight": 100,
+      "wOpacity": 0,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false,
+      "updatesPerMinute": 30
+    },
+    {
+      "wId": "mac27_ram",
+      "type": "ram",
+      "wType": "ram",
+      "wVariant": "graph",
+      "wX": 1400,
+      "wY": 612,
+      "wWidth": 168,
+      "wHeight": 100,
+      "wOpacity": 0,
+      "wRotation": 0,
+      "stretchWidth": false,
+      "stretchHeight": false,
+      "updatesPerMinute": 30
+    }
+  ],
+  "canvas": {
+    "width": 1600,
+    "height": 900
+  },
+  "lockscreen": {
+    "version": 3,
+    "ref": {
+      "w": 1600,
+      "h": 900
+    },
+    "panel": {
+      "x": -1,
+      "y": 560,
+      "w": 360,
+      "h": 292,
+      "opacity": 0
+    },
+    "screen": [
+      {
+        "ih": 220,
+        "iid": "mac_lock_clock",
+        "iimage": "",
+        "iopacity": 0.96,
+        "irotation": 0,
+        "itype": "clock",
+        "ivariant": "lockscreen",
+        "iw": 600,
+        "ix": 500,
+        "iy": 62
+      },
+      {
+        "ih": 48,
+        "iid": "mac_lock_screen_fp",
+        "iimage": "",
+        "iopacity": 0.85,
+        "irotation": 0,
+        "itype": "fingerprint",
+        "ivariant": "ring",
+        "iw": 48,
+        "ix": 776,
+        "iy": 824,
+        "showText": false
+      }
+    ],
+    "items": [
+      {
+        "ih": 78,
+        "iid": "mac_lock_avatar",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "avatar",
+        "ivariant": "round",
+        "iw": 78,
+        "ix": 141,
+        "iy": 12
+      },
+      {
+        "ih": 34,
+        "iid": "mac_lock_user",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "user",
+        "ivariant": "plain",
+        "iw": 260,
+        "ix": 50,
+        "iy": 98
+      },
+      {
+        "ih": 40,
+        "iid": "mac_lock_password",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "password",
+        "ivariant": "glass",
+        "iw": 260,
+        "ix": 50,
+        "iy": 138
+      },
+      {
+        "ih": 48,
+        "iid": "mac_lock_fp",
+        "iimage": "",
+        "iopacity": 0.9,
+        "irotation": 0,
+        "itype": "fingerprint",
+        "ivariant": "ring",
+        "iw": 48,
+        "ix": 156,
+        "iy": 190,
+        "showText": false
+      },
+      {
+        "ih": 28,
+        "iid": "mac_lock_kb",
+        "iimage": "",
+        "iopacity": 0.85,
+        "irotation": 0,
+        "itype": "keyboard",
+        "ivariant": "text",
+        "iw": 64,
+        "ix": 112,
+        "iy": 252
+      },
+      {
+        "ih": 28,
+        "iid": "mac_lock_bat",
+        "iimage": "",
+        "iopacity": 0.85,
+        "irotation": 0,
+        "itype": "battery",
+        "ivariant": "text",
+        "iw": 76,
+        "ix": 184,
+        "iy": 252
+      }
+    ]
+  },
+  "images": {
+    "image-0": {
+      "file": "image-0.png",
+      "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-ffc02cvlwp/image-0.png",
+      "sha256": "a3b8cd0731910855efa9fdaf48e037aa476e751501746b973e198ab4151a509c",
+      "width": 768,
+      "height": 396
+    },
+    "image-1": {
+      "file": "image-1.png",
+      "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-ffc02cvlwp/image-1.png",
+      "sha256": "f0894ecdddfa42b1a6e6ab44216f94f0af5c593919d57449f646ce4d6799b265",
+      "width": 372,
+      "height": 372
+    },
+    "image-2": {
+      "file": "image-2.png",
+      "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-ffc02cvlwp/image-2.png",
+      "sha256": "650795236720708a8a397c2800d68071da859e3fd99556c939d6b762a10d160a",
+      "width": 372,
+      "height": 372
+    },
+    "image-3": {
+      "file": "image-3.png",
+      "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-ffc02cvlwp/image-3.png",
+      "sha256": "c48978cdb3ba2ddd798dc24a1c8048ee22eaf278a15bb8a503b5751d649f2909",
+      "width": 768,
+      "height": 296
+    },
+    "image-4": {
+      "file": "image-4.png",
+      "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-ffc02cvlwp/image-4.png",
+      "sha256": "705b5d0439cb6556f4490e86676482582ca0a6f95e7e529d49f6f14740938c45",
+      "width": 768,
+      "height": 264
+    }
+  },
+  "wallpaper": {
+    "file": "wallpaper.jpg",
+    "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-ffc02cvlwp/wallpaper.jpg",
+    "sha256": "8713b5752f68619dac0473c4d3b77944e8b618056697d116ce71ff643a2d7fde",
+    "width": 3840,
+    "height": 3840
+  }
+}
