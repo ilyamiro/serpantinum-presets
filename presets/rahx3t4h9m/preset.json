@@ -1,0 +1,586 @@
+{
+  "format": 1,
+  "kind": "serpantinum-preset",
+  "id": "rahx3t4h9m",
+  "name": "Socrates.",
+  "description": "Solo se que no se nada sobre lo que yo vivi para contarlo",
+  "tags": [
+    "minimalistic",
+    "black",
+    "white"
+  ],
+  "author": {
+    "id": 350585225,
+    "login": "samiepiahuve-boop"
+  },
+  "created": 1797624233970,
+  "shellVersion": "2.7.4",
+  "palette": {
+    "base": "#000000",
+    "mantle": "#050505",
+    "crust": "#000000",
+    "surface0": "#1a1a1a",
+    "surface1": "#2a2a2a",
+    "surface2": "#3a3a3a",
+    "overlay0": "#5a5a5a",
+    "overlay1": "#7a7a7a",
+    "overlay2": "#9a9a9a",
+    "text": "#ffffff",
+    "subtext0": "#a0a0a0",
+    "subtext1": "#c0c0c0",
+    "blue": "#ffffff",
+    "sapphire": "#e0e0e0",
+    "teal": "#c0c0c0",
+    "green": "#ffffff",
+    "yellow": "#ffffff",
+    "peach": "#cccccc",
+    "maroon": "#808080",
+    "red": "#a0a0a0",
+    "pink": "#e0e0e0",
+    "mauve": "#d0d0d0"
+  },
+  "settings": {
+    "lockscreen": {
+      "backgroundMode": "follow",
+      "introPool": [
+        "shatter",
+        "curl"
+      ]
+    },
+    "bar": {
+      "autohide": false,
+      "autohideTimeout": 1000,
+      "batShowIcon": true,
+      "batShowPercent": true,
+      "batStyle": "text",
+      "btShowName": false,
+      "centerByEdges": true,
+      "distinctPills": false,
+      "groupColors": {
+        "g_kb": "#ffffff",
+        "g_left": "#ffffff",
+        "g_media": "#ffffff",
+        "g_tray": "#e50914",
+        "g_wifi": "#ffffff",
+        "g_workspaces": "#ffffff",
+        "g_sysmon": "#ffffff"
+      },
+      "height": 37,
+      "hideEmptyWorkspaces": false,
+      "kbShowIcon": false,
+      "kbStyle": "text",
+      "menuStyle": "icon",
+      "modules": {
+        "left": [
+          [
+            "left",
+            "workspaces",
+            "media",
+            "vis"
+          ]
+        ],
+        "center": [
+          "timedate",
+          "info"
+        ],
+        "right": [
+          [
+            "sysmon",
+            "tray",
+            "kb",
+            "wifi",
+            "bt",
+            "vol",
+            "bat"
+          ]
+        ]
+      },
+      "opacity": 100,
+      "position": "left",
+      "style": "solid",
+      "sysmonLineThickness": 1.5,
+      "sysmonStats": {
+        "0": "cpu",
+        "1": "ram",
+        "2": "temp",
+        "3": "disk"
+      },
+      "sysmonStyle": "wave",
+      "time": {
+        "format": "HH:mm:ss"
+      },
+      "timeShowDate": true,
+      "timeStyle": "material",
+      "trayAccent": "#ffffff",
+      "trayStyle": "default",
+      "visAlignment": "right",
+      "visBarCount": 10,
+      "visContinuous": true,
+      "volShowPercent": false,
+      "volStyle": "button",
+      "width": 44,
+      "wifiShowName": true,
+      "wifiStyle": "button",
+      "workspaceCount": 6,
+      "workspacesStyle": "morph"
+    },
+    "dock": {
+      "autohide": true,
+      "autohideTimeout": 250,
+      "elementSize": 46,
+      "enableScrolling": false,
+      "enabled": false,
+      "floating": false,
+      "hoverScale": 112,
+      "opacity": 93,
+      "overrideBoundsCorrection": false,
+      "position": "top",
+      "smartAutohide": false,
+      "visibleElements": 7
+    },
+    "launcher": {
+      "itemCount": 10,
+      "position": "top",
+      "smartRanking": true,
+      "width": 600,
+      "searchProvider": "qwant",
+      "appLayout": "list"
+    },
+    "notifications": {
+      "horizontalPosition": 96,
+      "position": "top right",
+      "verticalPosition": 2,
+      "defaultStyle": "material"
+    },
+    "osd": {
+      "attachToBar": true,
+      "horizontalPosition": 50,
+      "orientation": "horizontal",
+      "showAirplane": true,
+      "showCapsLock": true,
+      "showNumLock": true,
+      "verticalPosition": 90,
+      "showKeyboardLayout": true
+    },
+    "theme": {
+      "blurBackground": true,
+      "blurStyle": "liquid",
+      "borderRadius": 8,
+      "christmasDecorations": false,
+      "colors": {
+        "base": "#000000",
+        "blue": "#ffffff",
+        "crust": "#000000",
+        "green": "#ffffff",
+        "mantle": "#050505",
+        "maroon": "#808080",
+        "mauve": "#d0d0d0",
+        "overlay0": "#5a5a5a",
+        "overlay1": "#7a7a7a",
+        "overlay2": "#9a9a9a",
+        "peach": "#cccccc",
+        "pink": "#e0e0e0",
+        "red": "#a0a0a0",
+        "sapphire": "#e0e0e0",
+        "subtext0": "#a0a0a0",
+        "subtext1": "#c0c0c0",
+        "surface0": "#1a1a1a",
+        "surface1": "#2a2a2a",
+        "surface2": "#3a3a3a",
+        "teal": "#c0c0c0",
+        "text": "#ffffff",
+        "yellow": "#ffffff"
+      },
+      "fontFamily": "JetBrains Mono",
+      "matugen": false
+    },
+    "widgets": {
+      "hideBarInRedactor": true
+    },
+    "wallpaperTransition": {
+      "mode": "custom",
+      "pool": [
+        "swipe",
+        "wave",
+        "clock",
+        "hex"
+      ],
+      "effects": {
+        "fade": {
+          "duration": 1000
+        },
+        "wipe": {
+          "duration": 1600,
+          "orientation": "random"
+        },
+        "circle": {
+          "duration": 1600,
+          "origin": "random"
+        },
+        "swipe": {
+          "duration": 1600,
+          "direction": "random"
+        },
+        "paint": {
+          "duration": 2400
+        },
+        "wave": {
+          "duration": 1800,
+          "direction": "random"
+        },
+        "blinds": {
+          "duration": 1600,
+          "orientation": "random"
+        },
+        "clock": {
+          "duration": 1800,
+          "origin": "center"
+        },
+        "hex": {
+          "duration": 2000,
+          "size": 80
+        },
+        "ink": {
+          "duration": 3000
+        }
+      }
+    }
+  },
+  "widgets": [
+    {
+      "fontFamily": "Z003",
+      "textContent": "Una vida sin examen no merece ser vivida porque en la vida no todo es triunfar aveces hay reflexionar de nosostro mismo y cuestionar de nos hicimos a nuestra vida. No todo es pelear ni gritar ni insultos... Hay que reflexionar  de lo que asemos...",
+      "type": "text",
+      "wType": "text",
+      "wVariant": "default",
+      "wX": 609,
+      "wY": 13,
+      "wWidth": 438,
+      "wHeight": 280,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1797622309883_311",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "visualizer",
+      "wType": "visualizer",
+      "wVariant": "bars",
+      "wX": 609,
+      "wY": 293,
+      "wWidth": 438,
+      "wHeight": 50,
+      "wOpacity": 1,
+      "wRotation": 180,
+      "wId": "w_1797622511614_656",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "calendar",
+      "wType": "calendar",
+      "wVariant": "month",
+      "wX": 1670,
+      "wY": 140,
+      "wWidth": 250,
+      "wHeight": 220,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1797622823291_836",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "time",
+      "wType": "time",
+      "wVariant": "minimal",
+      "wX": 1658.0633484162895,
+      "wY": 0,
+      "wWidth": 261.9366515837104,
+      "wHeight": 124.97737556561086,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1797622761722_39",
+      "stretchWidth": false,
+      "stretchHeight": false
+    }
+  ],
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "lockscreen": {
+    "version": 3,
+    "ref": {
+      "w": 1920,
+      "h": 1080
+    },
+    "panel": {
+      "x": 320,
+      "y": 260,
+      "w": 1280,
+      "h": 566,
+      "opacity": 1
+    },
+    "screen": [
+      {
+        "ih": 72,
+        "iid": "i_1797623129184_65926",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "fingerprint",
+        "ivariant": "classic",
+        "iw": 200,
+        "ix": 860,
+        "iy": 957.6,
+        "showText": true
+      },
+      {
+        "ih": 291.22878607742115,
+        "iid": "i_1797623311960_97069",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "widget:music",
+        "ivariant": "lyrics",
+        "iw": 349.47454329290537,
+        "ix": 1627.834801642577,
+        "iy": 0,
+        "lyricsAlignment": "left"
+      },
+      {
+        "ih": 220.9523809523809,
+        "iid": "i_1797623409996_71222",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "widget:calendar",
+        "ivariant": "default",
+        "iw": 280,
+        "ix": 266.42857142857133,
+        "iy": 0
+      },
+      {
+        "ih": 256.82539682539664,
+        "iid": "i_1797623422267_67645",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "notifications",
+        "ivariant": "card",
+        "iw": 318.2142857142859,
+        "ix": 250.11904761904748,
+        "iy": 220.9523809523809
+      },
+      {
+        "ih": 477.77777777777754,
+        "iid": "i_1797623361078_19670",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "clock",
+        "ivariant": "stretched",
+        "iw": 143.33333333333326,
+        "ix": 568.3333333333334,
+        "iy": 0
+      },
+      {
+        "ih": 360,
+        "iid": "i_1797623138874_65846",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "widget:text",
+        "ivariant": "default",
+        "iw": 368.8095238095236,
+        "ix": 711.6666666666666,
+        "iy": 0,
+        "fontFamily": "SF Mono",
+        "textContent": "Es mejor sufrir una injusticia que comerter la verdaderas consecuencias..."
+      }
+    ],
+    "items": [
+      {
+        "ih": 160,
+        "iid": "i_1796826257815_61580",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "widget:cpu",
+        "ivariant": "default",
+        "iw": 186,
+        "ix": 20,
+        "iy": 218
+      },
+      {
+        "ih": 160,
+        "iid": "i_1796826257815_43907",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "widget:ram",
+        "ivariant": "default",
+        "iw": 186,
+        "ix": 214,
+        "iy": 218
+      },
+      {
+        "ih": 160,
+        "iid": "i_1796826257815_8727",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "widget:temp",
+        "ivariant": "default",
+        "iw": 186,
+        "ix": 20,
+        "iy": 386
+      },
+      {
+        "ih": 34,
+        "iid": "i_1796826257815_80437",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "keyboard",
+        "ivariant": "button",
+        "iw": 72.375,
+        "ix": 563.8125,
+        "iy": 347
+      },
+      {
+        "ih": 34,
+        "iid": "i_1796826257815_5418",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "battery",
+        "ivariant": "button",
+        "iw": 87.96875,
+        "ix": 641.015625,
+        "iy": 347
+      },
+      {
+        "ih": 96,
+        "iid": "i_1796826257815_67729",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "widget:music",
+        "ivariant": "full",
+        "iw": 400,
+        "ix": 860,
+        "iy": 450
+      },
+      {
+        "ih": 44,
+        "iid": "i_1796826257815_14373",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "user",
+        "ivariant": "plain",
+        "iw": 185,
+        "ix": 540,
+        "iy": 240
+      },
+      {
+        "ih": 190,
+        "iid": "i_1796826257815_50689",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "widget:weather",
+        "ivariant": "full",
+        "iw": 380,
+        "ix": 20,
+        "iy": 20
+      },
+      {
+        "ih": 200,
+        "iid": "i_1796826257815_95641",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "avatar",
+        "ivariant": "round",
+        "iw": 200,
+        "ix": 540,
+        "iy": 20
+      },
+      {
+        "ih": 72,
+        "iid": "i_1796826257815_41293",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "fingerprint",
+        "ivariant": "classic",
+        "iw": 200,
+        "ix": 540,
+        "iy": 414,
+        "showText": true
+      },
+      {
+        "ih": 260,
+        "iid": "i_1796826257815_22336",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "notifications",
+        "ivariant": "card",
+        "iw": 400,
+        "ix": 860,
+        "iy": 20
+      },
+      {
+        "ih": 44,
+        "iid": "i_1796826257815_97774",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "password",
+        "ivariant": "glass",
+        "iw": 380,
+        "ix": 450,
+        "iy": 288
+      },
+      {
+        "fontFamily": "Z003",
+        "ih": 160,
+        "iid": "i_1797471577631_61643",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "widget:text",
+        "ivariant": "default",
+        "iw": 420,
+        "ix": 860,
+        "iy": 280,
+        "textContent": "La verdadera sabiduria esta en reconocer la propia ignorancia..."
+      },
+      {
+        "ih": 160,
+        "iid": "i_1796826257815_78109",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "widget:disk",
+        "ivariant": "default",
+        "iw": 186,
+        "ix": 214,
+        "iy": 386
+      }
+    ]
+  },
+  "images": {},
+  "wallpaper": {
+    "file": "wallpaper.jpg",
+    "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-rahx3t4h9m/wallpaper.jpg",
+    "sha256": "10ca749acdff7158a739c5ada1dec8ddba88516e014ca108e762b7048ab54dd0",
+    "width": 736,
+    "height": 414
+  }
+}
