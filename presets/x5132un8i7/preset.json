@@ -1,0 +1,383 @@
+{
+  "format": 1,
+  "kind": "serpantinum-preset",
+  "id": "x5132un8i7",
+  "name": "Nika",
+  "description": "",
+  "tags": [
+    "anime"
+  ],
+  "author": {
+    "id": 325677951,
+    "login": "catervince10-dev"
+  },
+  "created": 1797680299815,
+  "shellVersion": "2.7.3",
+  "palette": {
+    "base": "#101010",
+    "mantle": "#0a0a0a",
+    "crust": "#050505",
+    "surface0": "#1c1c1c",
+    "surface1": "#282828",
+    "surface2": "#343434",
+    "overlay0": "#505050",
+    "overlay1": "#6c6c6c",
+    "overlay2": "#888888",
+    "text": "#ffffff",
+    "subtext0": "#8b8b8b",
+    "subtext1": "#b3b3b3",
+    "blue": "#aca2fe",
+    "sapphire": "#98b9f5",
+    "teal": "#99ffe4",
+    "green": "#99ffe4",
+    "yellow": "#ffcfa8",
+    "peach": "#ffcfa8",
+    "maroon": "#f5a191",
+    "red": "#f5a191",
+    "pink": "#f5a191",
+    "mauve": "#caabf7"
+  },
+  "settings": {
+    "lockscreen": {
+      "backgroundMode": "follow",
+      "introMode": "custom",
+      "introPool": [
+        "burn"
+      ],
+      "wallpaperBlur": 100,
+      "promptBackdropMode": "desktop"
+    },
+    "bar": {
+      "autohide": false,
+      "autohideTimeout": 1950,
+      "batShowIcon": true,
+      "batShowPercent": true,
+      "batStyle": "text",
+      "btShowIcon": true,
+      "btShowName": false,
+      "btStyle": "text",
+      "centerByEdges": true,
+      "distinctPills": true,
+      "groupColors": {
+        "g_kb": "#9fcafc",
+        "g_wifi": "#2b4200"
+      },
+      "height": 37,
+      "hideEmptyWorkspaces": false,
+      "kbShowIcon": true,
+      "kbStyle": "button",
+      "mediaHeight": 60,
+      "mediaHideWhenIdle": true,
+      "mediaInfoMode": "duration",
+      "mediaShowControls": false,
+      "mediaShowDuration": true,
+      "mediaShowIcon": false,
+      "mediaStyle": "ambient",
+      "mediaWidth": 187,
+      "menuItems": [
+        "settings"
+      ],
+      "menuShowCaffeine": false,
+      "menuShowLauncher": true,
+      "menuShowNightLight": false,
+      "menuStyle": "icon",
+      "modules": {
+        "left": [
+          "left",
+          "workspaces",
+          "media"
+        ],
+        "center": [
+          "timedate"
+        ],
+        "right": [
+          "tray",
+          [
+            "wifi",
+            "bt",
+            "vol",
+            "bat"
+          ]
+        ]
+      },
+      "opacity": 100,
+      "position": "top",
+      "style": "modular",
+      "sysmonStats": [
+        "cpu",
+        "ram",
+        "temp",
+        "disk"
+      ],
+      "sysmonStyle": "wave",
+      "time": {
+        "format": "HH:mm:ss"
+      },
+      "timeShowDate": true,
+      "timeStyle": "classic",
+      "visAlignment": "center",
+      "visBarCount": 11,
+      "visContinuous": false,
+      "volShowIcon": true,
+      "volShowPercent": false,
+      "volStyle": "text",
+      "weatherShowIcon": false,
+      "width": 100,
+      "wifiShowIcon": true,
+      "wifiShowName": false,
+      "wifiStyle": "text",
+      "workspaceCount": 8,
+      "workspacesAccent": "mauve",
+      "workspacesStyle": "morph",
+      "trayStyle": "default",
+      "batAccent": "blue",
+      "focusAccent": "mauve",
+      "visAccent": "blue"
+    },
+    "dock": {
+      "autohide": false,
+      "autohideTimeout": 750,
+      "background": true,
+      "cascadeScale": true,
+      "elementSize": 48,
+      "enableScrolling": false,
+      "enabled": true,
+      "exclusive": false,
+      "floating": false,
+      "focusRunning": true,
+      "hoverScale": 130,
+      "itemCount": 0,
+      "onTop": true,
+      "opacity": 100,
+      "overrideBoundsCorrection": false,
+      "position": "left",
+      "runningScope": "auto",
+      "showRunningIndicators": true,
+      "smartAutohide": true,
+      "transparency": 100,
+      "visibleElements": 7
+    },
+    "launcher": {
+      "itemCount": 9,
+      "position": "center",
+      "smartRanking": true,
+      "width": 600
+    },
+    "notifications": {
+      "horizontalPosition": 88,
+      "position": "top right",
+      "verticalPosition": 10
+    },
+    "osd": {
+      "attachToBar": true,
+      "horizontalPosition": 50,
+      "orientation": "horizontal",
+      "showAirplane": true,
+      "showCapsLock": true,
+      "showNumLock": true,
+      "verticalPosition": 90
+    },
+    "theme": {
+      "blur": false,
+      "blurBackground": false,
+      "blurStyle": "blur",
+      "borderRadius": 10,
+      "christmasDecorations": false,
+      "colors": {
+        "base": "#101010",
+        "blue": "#aca2fe",
+        "crust": "#050505",
+        "green": "#99ffe4",
+        "mantle": "#0a0a0a",
+        "maroon": "#f5a191",
+        "mauve": "#caabf7",
+        "overlay0": "#505050",
+        "overlay1": "#6c6c6c",
+        "overlay2": "#888888",
+        "peach": "#ffcfa8",
+        "pink": "#f5a191",
+        "red": "#f5a191",
+        "sapphire": "#98b9f5",
+        "subtext0": "#8b8b8b",
+        "subtext1": "#b3b3b3",
+        "surface0": "#1c1c1c",
+        "surface1": "#282828",
+        "surface2": "#343434",
+        "teal": "#99ffe4",
+        "text": "#ffffff",
+        "yellow": "#ffcfa8"
+      },
+      "elementOpacity": 56,
+      "fontFamily": "Adwaita Mono",
+      "glassIncreaseContrast": false,
+      "glassReduceTransparency": false,
+      "glassStrength": 35,
+      "matugen": false
+    },
+    "wallpaperTransition": {
+      "effects": {
+        "circle": {
+          "duration": 2100,
+          "origin": "random"
+        },
+        "fade": {
+          "duration": 1000
+        },
+        "swipe": {
+          "direction": "random",
+          "duration": 1600
+        },
+        "wipe": {
+          "duration": 1600,
+          "orientation": "horizontal"
+        }
+      },
+      "mode": "custom",
+      "pool": [
+        "wipe"
+      ]
+    },
+    "widgets": {
+      "hideBarInRedactor": false,
+      "showDistances": true
+    }
+  },
+  "widgets": [
+    {
+      "type": "visualizer",
+      "wType": "visualizer",
+      "wVariant": "bars",
+      "wX": 0,
+      "wY": 825,
+      "wWidth": 1906.9921875,
+      "wHeight": 255,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1797679798320_1",
+      "stretchWidth": false,
+      "stretchHeight": false
+    }
+  ],
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "lockscreen": {
+    "version": 3,
+    "ref": {
+      "w": 1920,
+      "h": 1080
+    },
+    "panel": {
+      "x": 320,
+      "y": 280,
+      "w": 1280,
+      "h": 566,
+      "opacity": 0.7227272727272728
+    },
+    "screen": [
+      {
+        "ih": 245,
+        "iid": "i_1795469594262_12779",
+        "iimage": "",
+        "iopacity": 0.6368354512063369,
+        "irotation": 0,
+        "itype": "clock",
+        "ivariant": "minimal",
+        "iw": 294,
+        "ix": 816,
+        "iy": 288
+      }
+    ],
+    "items": [
+      {
+        "ih": 241.98562171744635,
+        "iid": "i_1797264242317_98644",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "widget:music",
+        "ivariant": "round",
+        "iw": 241.98562171744635,
+        "ix": 100,
+        "iy": 20
+      },
+      {
+        "ih": 44,
+        "iid": "i_1795469594326_35971",
+        "iimage": "",
+        "iopacity": 0.6999999999999992,
+        "irotation": 0,
+        "itype": "password",
+        "ivariant": "glass",
+        "iw": 380,
+        "ix": 440,
+        "iy": 400
+      },
+      {
+        "ih": 44,
+        "iid": "i_1795469594326_12256",
+        "iimage": "",
+        "iopacity": 0.6992857142857133,
+        "irotation": 0,
+        "itype": "user",
+        "ivariant": "plain",
+        "iw": 185,
+        "ix": 520,
+        "iy": 340
+      },
+      {
+        "ih": 250,
+        "iid": "i_1797679674261_57105",
+        "iimage": "image-0",
+        "iopacity": 1,
+        "irotation": 270,
+        "itype": "widget:image",
+        "ivariant": "round",
+        "iw": 250,
+        "ix": 500,
+        "iy": 80
+      },
+      {
+        "ih": 280,
+        "iid": "i_1797679744498_10889",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "widget:music",
+        "ivariant": "simpleLyrics",
+        "iw": 340,
+        "ix": 900,
+        "iy": 260,
+        "lyricsAlignment": "center",
+        "hideText": true
+      }
+    ]
+  },
+  "images": {
+    "image-0": {
+      "file": "image-0.jpg",
+      "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-x5132un8i7/image-0.jpg",
+      "sha256": "8d58827dc59fad58dd591e3903a58519ffd8e2e177c26a6db2eda193ccf2de19",
+      "width": 720,
+      "height": 1280
+    }
+  },
+  "wallpaper": {
+    "file": "wallpaper.jpg",
+    "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-x5132un8i7/wallpaper.jpg",
+    "sha256": "eed306993b52ddb77939956c31418539f93077ebdc8a26b29c7072ef63002973",
+    "width": 1920,
+    "height": 1080
+  },
+  "video": {
+    "file": "video.mp4",
+    "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-x5132un8i7/video.mp4",
+    "sha256": "e360d6d4e497a10f8f271c6d252adaaee0b6216ff055e690676bc6323184f2fa"
+  },
+  "font": {
+    "file": "font.ttf",
+    "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-x5132un8i7/font.ttf",
+    "sha256": "ffc549b7fc28057d624086111f1ba0b1f752d2d7ff7c5363dfa064e4dca17d47"
+  }
+}
