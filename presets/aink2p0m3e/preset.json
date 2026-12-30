@@ -1,0 +1,596 @@
+{
+  "format": 1,
+  "kind": "serpantinum-preset",
+  "id": "aink2p0m3e",
+  "name": "Frieren",
+  "description": "I love frieren",
+  "tags": [
+    "frieren"
+  ],
+  "author": {
+    "id": 309536323,
+    "login": "ninja-42"
+  },
+  "created": 1798601885708,
+  "shellVersion": "2.8.3",
+  "palette": {
+    "base": "#0c0e13",
+    "mantle": "#191c20",
+    "crust": "#111318",
+    "surface0": "#1d2024",
+    "surface1": "#282a2f",
+    "surface2": "#33353a",
+    "overlay0": "#e2e2e9",
+    "overlay1": "#e2e2e9",
+    "overlay2": "#e2e2e9",
+    "text": "#e2e2e9",
+    "subtext0": "#c4c6d0",
+    "subtext1": "#8e9099",
+    "blue": "#a9c7ff",
+    "sapphire": "#274777",
+    "teal": "#bec7dc",
+    "green": "#bec7dc",
+    "yellow": "#3e4759",
+    "peach": "#dcbce1",
+    "maroon": "#93000a",
+    "red": "#ffb4ab",
+    "pink": "#563e5c",
+    "mauve": "#a9c7ff"
+  },
+  "settings": {
+    "bar": {
+      "position": "top",
+      "width": 100,
+      "opacity": 100,
+      "style": "modular",
+      "time": {
+        "format": "HH:mm:ss"
+      },
+      "autohide": false,
+      "autohideTimeout": 10000,
+      "modules": {
+        "left": [
+          "workspaces",
+          "media",
+          "vis",
+          "dock"
+        ],
+        "center": [
+          [
+            "left",
+            "timedate",
+            "weather",
+            "p:chelovek231.compositor-settings/gear",
+            "p:archupdater.packages/packages"
+          ]
+        ],
+        "right": [
+          "tray",
+          [
+            "wifi",
+            "vol",
+            "bat"
+          ]
+        ]
+      },
+      "distinctPills": false,
+      "workspaceCount": 4,
+      "groupColors": {
+        "g_timedate": "#cba6f7",
+        "g_kb": "#f5c2e7",
+        "g_left": "#ffb4a8",
+        "g_sysmon": "#d92f43",
+        "g_wifi": "#f4a6b4"
+      },
+      "height": 38,
+      "centerByEdges": true,
+      "menuShowLauncher": true,
+      "menuStyle": "icon",
+      "hideEmptyWorkspaces": false,
+      "workspacesStyle": "christmas-2",
+      "timeStyle": "material",
+      "visBarCount": 8,
+      "visAlignment": "center",
+      "visContinuous": false,
+      "sysmonStyle": "christmas",
+      "sysmonStats": [
+        "cpu",
+        "ram",
+        "temp",
+        "disk"
+      ],
+      "batShowPercent": true,
+      "batShowIcon": true,
+      "wifiShowName": true,
+      "btStyle": "christmas",
+      "volShowPercent": true,
+      "volShowIcon": false,
+      "volStyle": "christmas",
+      "wifiShowIcon": false,
+      "wifiStyle": "christmas",
+      "kbStyle": "christmas",
+      "mediaInfoMode": "duration",
+      "mediaWidth": 110,
+      "mediaShowIcon": false,
+      "mediaShowControls": true,
+      "menuItems": [
+        "colorpicker",
+        "settings"
+      ],
+      "mediaStyle": "ambient",
+      "weatherStyle": "christmas",
+      "batStyle": "christmas",
+      "trayStyle": "default",
+      "trayAccent": "blue",
+      "mediaHideWhenIdle": false,
+      "volAccent": "blue",
+      "batAccent": "teal",
+      "sysmonAccent": "blue",
+      "dockApps": [
+        {
+          "name": "Vesktop",
+          "comment": "Vesktop is a custom Discord App aiming to give you better performance and improve linux support. Vencord comes pre-installed",
+          "desktop_id": "vesktop",
+          "icon": "vesktop"
+        },
+        {
+          "name": "Firefox",
+          "comment": "Fast and private browser",
+          "desktop_id": "firefox",
+          "icon": "firefox"
+        },
+        {
+          "name": "Steam",
+          "comment": "Application for managing and playing games on Steam",
+          "desktop_id": "steam",
+          "icon": "steam"
+        },
+        {
+          "name": "Liner (2.2.0)",
+          "comment": "Liner Music Player",
+          "desktop_id": "appimagekit_0722b5b23d340c806035bc03d36cc33a-Liner",
+          "icon": "appimagekit_0722b5b23d340c806035bc03d36cc33a_liner"
+        },
+        {
+          "name": "Deadlock Mod Manager",
+          "comment": "A mod manager for the Valve game Deadlock",
+          "desktop_id": "deadlock-modmanager",
+          "icon": "deadlock-modmanager"
+        }
+      ],
+      "dockEnableScrolling": false,
+      "dockShowRunningIndicators": true,
+      "dockAccent": "blue",
+      "focusStyle": "prism",
+      "workspacesAccent": "sapphire"
+    },
+    "theme": {
+      "fontFamily": "DaddyTimeMono Nerd Font",
+      "borderRadius": 13,
+      "matugen": true,
+      "colors": {
+        "base": "#000000",
+        "blue": "#ffffff",
+        "crust": "#000000",
+        "green": "#ffffff",
+        "mantle": "#050505",
+        "maroon": "#808080",
+        "mauve": "#d0d0d0",
+        "overlay0": "#5a5a5a",
+        "overlay1": "#7a7a7a",
+        "overlay2": "#9a9a9a",
+        "peach": "#cccccc",
+        "pink": "#e0e0e0",
+        "red": "#a0a0a0",
+        "sapphire": "#e0e0e0",
+        "subtext0": "#a0a0a0",
+        "subtext1": "#c0c0c0",
+        "surface0": "#1a1a1a",
+        "surface1": "#2a2a2a",
+        "surface2": "#3a3a3a",
+        "teal": "#c0c0c0",
+        "text": "#ffffff",
+        "yellow": "#ffffff"
+      },
+      "blurBackground": true,
+      "blurStyle": "blur",
+      "elementOpacity": 21,
+      "christmasDecorations": true
+    },
+    "notifications": {
+      "position": "bottom right",
+      "defaultStyle": "christmas",
+      "screenshotStyle": "christmas",
+      "weatherStyle": "christmas",
+      "batteryStyle": "christmas",
+      "updateStyle": "christmas"
+    },
+    "launcher": {
+      "position": "top",
+      "width": 600,
+      "itemCount": 6,
+      "smartRanking": true,
+      "searchProvider": "duckduckgo"
+    },
+    "widgets": {
+      "hideBarInRedactor": true
+    },
+    "dock": {
+      "enabled": false,
+      "position": "bottom",
+      "elementSize": 40,
+      "floating": true,
+      "opacity": 100,
+      "autohide": true,
+      "autohideTimeout": 1000,
+      "overrideBoundsCorrection": false,
+      "enableScrolling": false,
+      "visibleElements": 7,
+      "exclusive": false,
+      "onTop": true,
+      "smartAutohide": false,
+      "showRunningApps": true,
+      "cascadeScale": true,
+      "iconsOnly": false,
+      "background": true
+    },
+    "osd": {
+      "horizontalPosition": 50,
+      "verticalPosition": 90,
+      "orientation": "horizontal",
+      "showCapsLock": false,
+      "showNumLock": false,
+      "showAirplane": true,
+      "attachToBar": true
+    },
+    "wallpaperTransition": {
+      "mode": "custom",
+      "pool": [
+        "fade",
+        "ink"
+      ],
+      "effects": {
+        "fade": {
+          "duration": 1000
+        },
+        "wipe": {
+          "duration": 1600,
+          "orientation": "random"
+        },
+        "circle": {
+          "duration": 1600,
+          "origin": "random"
+        },
+        "swipe": {
+          "duration": 1600,
+          "direction": "random"
+        },
+        "paint": {
+          "duration": 3700
+        },
+        "wave": {
+          "duration": 1800,
+          "direction": "random"
+        },
+        "blinds": {
+          "duration": 1600,
+          "orientation": "random"
+        },
+        "clock": {
+          "duration": 1800,
+          "origin": "center"
+        },
+        "hex": {
+          "duration": 2000,
+          "size": 80
+        },
+        "ink": {
+          "duration": 3000
+        }
+      }
+    },
+    "lockscreen": {
+      "wallpaperBlur": 50,
+      "introPool": [
+        "christmas"
+      ],
+      "promptBackdropMode": "wallpaper"
+    }
+  },
+  "widgets": [
+    {
+      "type": "music",
+      "wType": "music",
+      "wVariant": "full",
+      "wX": 20,
+      "wY": 1300,
+      "wWidth": 420,
+      "wHeight": 120,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1793569015575_0_908",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "time",
+      "wType": "time",
+      "wVariant": "stretched",
+      "wX": 40,
+      "wY": 100,
+      "wWidth": 280,
+      "wHeight": 160,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1793569020409_569",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "user",
+      "wType": "user",
+      "wVariant": "default",
+      "wX": 2300,
+      "wY": 80,
+      "wWidth": 220,
+      "wHeight": 140,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1793569015575_1_670",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "uptime",
+      "wType": "uptime",
+      "wVariant": "default",
+      "wX": 2300,
+      "wY": 1200,
+      "wWidth": 220,
+      "wHeight": 220,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1798601570754_791",
+      "stretchWidth": false,
+      "stretchHeight": false
+    }
+  ],
+  "plugins": [
+    {
+      "id": "archupdater.packages",
+      "name": "Arch updates"
+    },
+    {
+      "id": "chelovek231.compositor-settings",
+      "name": "Compositor"
+    },
+    {
+      "id": "mrquster.live-translate",
+      "name": "Live Translate"
+    }
+  ],
+  "canvas": {
+    "width": 2560,
+    "height": 1440
+  },
+  "lockscreen": {
+    "version": 3,
+    "ref": {
+      "w": 2560,
+      "h": 1440
+    },
+    "panel": {
+      "x": -1,
+      "y": -1,
+      "w": 1280,
+      "h": 566,
+      "opacity": 1
+    },
+    "screen": [
+      {
+        "ih": 200,
+        "iid": "i_1798597964483_60663",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "clock",
+        "ivariant": "lockscreen",
+        "iw": 420,
+        "ix": 1070,
+        "iy": 418.4
+      },
+      {
+        "ih": 0,
+        "iid": "i_1798597964483_8528",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "fingerprint",
+        "ivariant": "classic",
+        "iw": 0,
+        "ix": 1280,
+        "iy": 1324.8,
+        "showText": true
+      }
+    ],
+    "items": [
+      {
+        "ih": 190,
+        "iid": "i_1798597964735_76111",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "widget:weather",
+        "ivariant": "full",
+        "iw": 380,
+        "ix": 20,
+        "iy": 20
+      },
+      {
+        "ih": 160,
+        "iid": "i_1798597964735_59419",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "widget:cpu",
+        "ivariant": "default",
+        "iw": 186,
+        "ix": 20,
+        "iy": 218
+      },
+      {
+        "ih": 160,
+        "iid": "i_1798597964735_97906",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "widget:ram",
+        "ivariant": "default",
+        "iw": 186,
+        "ix": 214,
+        "iy": 218
+      },
+      {
+        "ih": 160,
+        "iid": "i_1798597964735_91847",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "widget:temp",
+        "ivariant": "default",
+        "iw": 186,
+        "ix": 20,
+        "iy": 386
+      },
+      {
+        "ih": 160,
+        "iid": "i_1798597964735_75815",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "widget:disk",
+        "ivariant": "default",
+        "iw": 186,
+        "ix": 214,
+        "iy": 386
+      },
+      {
+        "ih": 200,
+        "iid": "i_1798597964735_58921",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "avatar",
+        "ivariant": "round",
+        "iw": 200,
+        "ix": 540,
+        "iy": 89
+      },
+      {
+        "ih": 44,
+        "iid": "i_1798597964735_68185",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "user",
+        "ivariant": "filled",
+        "iw": 185,
+        "ix": 450,
+        "iy": 305
+      },
+      {
+        "ih": 44,
+        "iid": "i_1798597964735_6205",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "lockstatus",
+        "ivariant": "filled",
+        "iw": 185,
+        "ix": 645,
+        "iy": 305
+      },
+      {
+        "ih": 44,
+        "iid": "i_1798597964735_78839",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "password",
+        "ivariant": "filled",
+        "iw": 380,
+        "ix": 450,
+        "iy": 357
+      },
+      {
+        "ih": 0,
+        "iid": "i_1798597964735_27790",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "keyboard",
+        "ivariant": "button",
+        "iw": 0,
+        "ix": 640,
+        "iy": 433
+      },
+      {
+        "ih": 0,
+        "iid": "i_1798597964735_40551",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "battery",
+        "ivariant": "button",
+        "iw": 0,
+        "ix": 685,
+        "iy": 433
+      },
+      {
+        "ih": 0,
+        "iid": "i_1798597964735_84940",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "fingerprint",
+        "ivariant": "classic",
+        "iw": 0,
+        "ix": 640,
+        "iy": 450,
+        "showText": true
+      },
+      {
+        "ih": 422,
+        "iid": "i_1798597964735_41351",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "notifications",
+        "ivariant": "card",
+        "iw": 400,
+        "ix": 860,
+        "iy": 20
+      },
+      {
+        "ih": 96,
+        "iid": "i_1798597964735_35687",
+        "iimage": "",
+        "iopacity": 1,
+        "irotation": 0,
+        "itype": "widget:music",
+        "ivariant": "full",
+        "iw": 400,
+        "ix": 860,
+        "iy": 450
+      }
+    ]
+  },
+  "images": {},
+  "wallpaper": {
+    "file": "wallpaper.jpg",
+    "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-aink2p0m3e/wallpaper.jpg",
+    "sha256": "7fc537ecf5bb0016b48448e060de0b54bc04efba30521f361cdeea0193ba5b43",
+    "width": 2560,
+    "height": 1440
+  }
+}
