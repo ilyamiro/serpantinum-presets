@@ -1,0 +1,481 @@
+{
+  "format": 1,
+  "kind": "serpantinum-preset",
+  "id": "ef8nfz2v0e",
+  "name": "Enigma",
+  "description": "A jellyfish 3,700 metres down in the Mariana Trench. Real film by NOAA Ocean Exploration, 2016, on an endless loop. Live wallpaper, with a matching lock screen.",
+  "tags": [
+    "live",
+    "ocean",
+    "jellyfish",
+    "nature",
+    "dark"
+  ],
+  "author": {
+    "id": 250554870,
+    "login": "hamza-abdelmoumene"
+  },
+  "created": 1798824459653,
+  "shellVersion": "2.8.4",
+  "palette": {
+    "base": "#04060e",
+    "mantle": "#03040a",
+    "crust": "#010207",
+    "surface0": "#060912",
+    "surface1": "#090c18",
+    "surface2": "#0c0f1e",
+    "overlay0": "#494e64",
+    "overlay1": "#6d7287",
+    "overlay2": "#9498ac",
+    "text": "#e9ecff",
+    "subtext0": "#a9adc1",
+    "subtext1": "#cfd3e6",
+    "blue": "#ff9d1e",
+    "sapphire": "#a79bff",
+    "teal": "#a79bff",
+    "green": "#ff9d1e",
+    "yellow": "#a79bff",
+    "peach": "#ff9d1e",
+    "maroon": "#ff9d1e",
+    "red": "#ff9d1e",
+    "pink": "#a79bff",
+    "mauve": "#ff9d1e"
+  },
+  "settings": {
+    "lockscreen": {
+      "backgroundMode": "wallpaper",
+      "wallpaperBlur": 0,
+      "promptBackdropMode": "wallpaper",
+      "introMode": "custom",
+      "introPool": [
+        "drop"
+      ]
+    },
+    "theme": {
+      "fontFamily": "B612 Mono",
+      "borderRadius": 6,
+      "matugen": false,
+      "colors": {
+        "crust": "#010207",
+        "mantle": "#03040a",
+        "base": "#04060e",
+        "surface0": "#060912",
+        "surface1": "#090c18",
+        "surface2": "#0c0f1e",
+        "overlay0": "#494e64",
+        "overlay1": "#6d7287",
+        "overlay2": "#9498ac",
+        "text": "#e9ecff",
+        "subtext1": "#cfd3e6",
+        "subtext0": "#a9adc1",
+        "mauve": "#ff9d1e",
+        "blue": "#ff9d1e",
+        "sapphire": "#a79bff",
+        "teal": "#a79bff",
+        "green": "#ff9d1e",
+        "yellow": "#a79bff",
+        "peach": "#ff9d1e",
+        "maroon": "#ff9d1e",
+        "red": "#ff9d1e",
+        "pink": "#a79bff"
+      },
+      "blurBackground": true,
+      "blurStyle": "blur",
+      "elementOpacity": 74,
+      "mode": "dark",
+      "christmasDecorations": false
+    },
+    "bar": {
+      "position": "top",
+      "width": 100,
+      "opacity": 0,
+      "style": "fill",
+      "distinctPills": false,
+      "time": {
+        "format": "HH:mm"
+      },
+      "autohide": false,
+      "autohideTimeout": 1000,
+      "workspaceCount": 4,
+      "hideEmptyWorkspaces": false,
+      "workspacesStyle": "pacman",
+      "timeStyle": "pill",
+      "visContinuous": true,
+      "visBarCount": 10,
+      "sysmonStyle": "text",
+      "sysmonStats": [
+        "cpu",
+        "ram"
+      ],
+      "batShowIcon": true,
+      "batShowPercent": true,
+      "batStyle": "text",
+      "wifiStyle": "text",
+      "btStyle": "text",
+      "volStyle": "text",
+      "kbStyle": "text",
+      "trayStyle": "default",
+      "weatherStyle": "default",
+      "weatherShowIcon": false,
+      "visAlignment": "center",
+      "height": 40,
+      "centerByEdges": true,
+      "menuStyle": "icon",
+      "menuItems": [
+        "settings"
+      ],
+      "timeShowDate": true,
+      "mediaStyle": "classic",
+      "mediaShowControls": false,
+      "mediaShowIcon": true,
+      "mediaWidth": 110,
+      "mediaInfoMode": "author",
+      "mediaHideWhenIdle": false,
+      "workspacesAccent": "mauve",
+      "sysmonLineThickness": 2,
+      "btShowIcon": true,
+      "btShowName": false,
+      "wifiShowName": false,
+      "modules": {
+        "left": [
+          "workspaces",
+          "focus"
+        ],
+        "center": [
+          "timedate"
+        ],
+        "right": [
+          [
+            "vol",
+            "wifi",
+            "bat"
+          ]
+        ]
+      }
+    },
+    "dock": {
+      "enabled": true,
+      "position": "bottom",
+      "elementSize": 38,
+      "floating": true,
+      "opacity": 60,
+      "exclusive": false,
+      "autohide": false,
+      "autohideTimeout": 500,
+      "overrideBoundsCorrection": false,
+      "enableScrolling": false,
+      "visibleElements": 9,
+      "hoverScale": 118,
+      "cascadeScale": false,
+      "background": true,
+      "iconsOnly": false,
+      "focusRunning": true,
+      "showRunningIndicators": true,
+      "showRunningApps": true,
+      "onTop": true,
+      "smartAutohide": true
+    },
+    "osd": {
+      "horizontalPosition": 98,
+      "verticalPosition": 6,
+      "orientation": "horizontal",
+      "showCapsLock": true,
+      "showNumLock": true,
+      "showAirplane": true,
+      "showKeyboardLayout": false,
+      "attachToBar": false
+    },
+    "notifications": {
+      "position": "top right",
+      "horizontalPosition": 98,
+      "verticalPosition": 6,
+      "showEmptyGraphic": true,
+      "defaultStyle": "material",
+      "updateStyle": "material",
+      "batteryStyle": "classic",
+      "weatherStyle": "material",
+      "screenshotStyle": "material"
+    },
+    "launcher": {
+      "position": "center",
+      "width": 560,
+      "itemCount": 6,
+      "smartRanking": true,
+      "appLayout": "grid",
+      "gridRows": 5,
+      "gridColumns": 7
+    },
+    "wallpaperTransition": {
+      "mode": "random",
+      "pool": [
+        "paint"
+      ],
+      "effects": {
+        "fade": {
+          "duration": 1000
+        },
+        "wipe": {
+          "duration": 1600,
+          "orientation": "random"
+        },
+        "circle": {
+          "duration": 1600,
+          "origin": "random"
+        },
+        "swipe": {
+          "duration": 1600,
+          "direction": "random"
+        },
+        "paint": {
+          "duration": 2400
+        },
+        "wave": {
+          "duration": 1800,
+          "direction": "random"
+        },
+        "blinds": {
+          "duration": 1600,
+          "orientation": "random"
+        },
+        "clock": {
+          "duration": 1800,
+          "origin": "center"
+        },
+        "hex": {
+          "duration": 2000,
+          "size": 80
+        },
+        "ink": {
+          "duration": 3000
+        }
+      }
+    }
+  },
+  "widgets": [
+    {
+      "type": "time",
+      "wType": "time",
+      "wVariant": "stretched",
+      "wX": 60,
+      "wY": 100,
+      "wWidth": 580,
+      "wHeight": 372,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1798813330625_0_485",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "textContent": "3700 m, Mariana Trench",
+      "type": "text",
+      "wType": "text",
+      "wVariant": "default",
+      "wX": 70,
+      "wY": 486,
+      "wWidth": 360,
+      "wHeight": 38,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1798813330626_1_318",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "type": "music",
+      "wType": "music",
+      "wVariant": "full",
+      "wX": 64,
+      "wY": 606,
+      "wWidth": 356,
+      "wHeight": 114,
+      "wOpacity": 0,
+      "wRotation": 0,
+      "wId": "w_1798813330626_2_824",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "lineThickness": 3,
+      "sineWave": false,
+      "type": "cpu",
+      "wType": "cpu",
+      "wVariant": "circle",
+      "wX": 452,
+      "wY": 616,
+      "wWidth": 92,
+      "wHeight": 92,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1798813330626_3_55",
+      "stretchWidth": false,
+      "stretchHeight": false
+    },
+    {
+      "lineThickness": 3,
+      "sineWave": false,
+      "type": "temp",
+      "wType": "temp",
+      "wVariant": "circle",
+      "wX": 560,
+      "wY": 616,
+      "wWidth": 92,
+      "wHeight": 92,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1798813330626_4_15",
+      "stretchWidth": false,
+      "stretchHeight": false
+    }
+  ],
+  "canvas": {
+    "width": 1280,
+    "height": 800
+  },
+  "lockscreen": {
+    "version": 3,
+    "ref": {
+      "w": 1280,
+      "h": 800
+    },
+    "panel": {
+      "x": 140,
+      "y": 241,
+      "w": 420,
+      "h": 318,
+      "opacity": 0.86
+    },
+    "screen": [
+      {
+        "iid": "i_60_100_580",
+        "itype": "clock",
+        "ivariant": "stretched",
+        "ix": 60,
+        "iy": 100,
+        "iw": 580,
+        "ih": 372,
+        "iopacity": 1,
+        "irotation": 0,
+        "iimage": ""
+      },
+      {
+        "textContent": "3700 m, Mariana Trench",
+        "iid": "i_70_486_360",
+        "itype": "widget:text",
+        "ivariant": "default",
+        "ix": 70,
+        "iy": 486,
+        "iw": 360,
+        "ih": 38,
+        "iopacity": 1,
+        "irotation": 0,
+        "iimage": ""
+      },
+      {
+        "iid": "i_64_640_356",
+        "itype": "widget:music",
+        "ivariant": "full",
+        "ix": 64,
+        "iy": 640,
+        "iw": 356,
+        "ih": 114,
+        "iopacity": 0,
+        "irotation": 0,
+        "iimage": ""
+      },
+      {
+        "showText": false,
+        "iid": "i_640_736_0",
+        "itype": "fingerprint",
+        "ivariant": "ring",
+        "ix": 640,
+        "iy": 736,
+        "iw": 0,
+        "ih": 0,
+        "iopacity": 0.9,
+        "irotation": 0,
+        "iimage": ""
+      }
+    ],
+    "items": [
+      {
+        "iid": "i_150_24_120",
+        "itype": "avatar",
+        "ivariant": "round",
+        "ix": 150,
+        "iy": 24,
+        "iw": 120,
+        "ih": 120,
+        "iopacity": 1,
+        "irotation": 0,
+        "iimage": ""
+      },
+      {
+        "iid": "i_60_152_300",
+        "itype": "user",
+        "ivariant": "plain",
+        "ix": 60,
+        "iy": 152,
+        "iw": 300,
+        "ih": 40,
+        "iopacity": 1,
+        "irotation": 0,
+        "iimage": ""
+      },
+      {
+        "iid": "i_34_202_352",
+        "itype": "password",
+        "ivariant": "filled",
+        "ix": 34,
+        "iy": 202,
+        "iw": 352,
+        "ih": 46,
+        "iopacity": 1,
+        "irotation": 0,
+        "iimage": ""
+      },
+      {
+        "iid": "i_176_276_0",
+        "itype": "keyboard",
+        "ivariant": "button",
+        "ix": 176,
+        "iy": 276,
+        "iw": 0,
+        "ih": 0,
+        "iopacity": 1,
+        "irotation": 0,
+        "iimage": ""
+      },
+      {
+        "iid": "i_244_276_0",
+        "itype": "battery",
+        "ivariant": "button",
+        "ix": 244,
+        "iy": 276,
+        "iw": 0,
+        "ih": 0,
+        "iopacity": 1,
+        "irotation": 0,
+        "iimage": ""
+      }
+    ]
+  },
+  "images": {},
+  "wallpaper": {
+    "file": "wallpaper.jpg",
+    "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-ef8nfz2v0e/wallpaper.jpg",
+    "sha256": "c7fa792f771fae12ed990f8a07340297cdfd87ec18a4d07fd321469babb7d786",
+    "width": 1920,
+    "height": 1200
+  },
+  "video": {
+    "file": "video.mp4",
+    "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-ef8nfz2v0e/video.mp4",
+    "sha256": "2df89dd0f1abb92eb2e43970c6b34bd974935b7652dc0c9c46a822b3e68ca4fa"
+  },
+  "font": {
+    "file": "font.ttf",
+    "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-ef8nfz2v0e/font.ttf",
+    "sha256": "b98cb96cc8a6206dae08c063d60902df7e6d40f86139ebdb97256704253c9c69"
+  }
+}
