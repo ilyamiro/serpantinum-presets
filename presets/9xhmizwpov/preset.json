@@ -1,0 +1,476 @@
+{
+  "format": 1,
+  "kind": "serpantinum-preset",
+  "id": "9xhmizwpov",
+  "name": "win 11",
+  "description": "",
+  "tags": [
+    "dark"
+  ],
+  "author": {
+    "id": 257102547,
+    "login": "ArseniiTkachuk"
+  },
+  "created": 1798797326363,
+  "shellVersion": "2.8.4",
+  "palette": {
+    "base": "#0c0e13",
+    "mantle": "#1c1c1c",
+    "crust": "#141414",
+    "surface0": "#2c2c2c",
+    "surface1": "#323232",
+    "surface2": "#3d3d3d",
+    "overlay0": "#484848",
+    "overlay1": "#616161",
+    "overlay2": "#7a7a7a",
+    "text": "#ffffff",
+    "subtext0": "#cccccc",
+    "subtext1": "#a6a6a6",
+    "blue": "#4cc2ff",
+    "sapphire": "#0078d4",
+    "teal": "#00b7c3",
+    "green": "#6ccb5f",
+    "yellow": "#fce100",
+    "peach": "#ffb900",
+    "maroon": "#c42b1c",
+    "red": "#ff99a4",
+    "pink": "#c299ff",
+    "mauve": "#60cdff"
+  },
+  "settings": {
+    "lockscreen": {
+      "backgroundMode": "follow",
+      "introMode": "custom",
+      "introPool": [
+        "wave",
+        "curl",
+        "drop",
+        "flip",
+        "glitch"
+      ],
+      "promptBackdropMode": "desktop"
+    },
+    "bar": {
+      "position": "bottom",
+      "width": 100,
+      "height": 48,
+      "style": "fill",
+      "distinctPills": false,
+      "centerByEdges": true,
+      "time": {
+        "format": "HH:mm:ss"
+      },
+      "autohide": false,
+      "autohideTimeout": 1000,
+      "groupColors": {
+        "g_bt": "#a5d396",
+        "g_timedate": "#1e4d51",
+        "g_vol": "#60cdff",
+        "g_wifi": "#c299ff",
+        "g_p:serpantinum.cursors/cursors": "#4cc2ff"
+      },
+      "modules": {
+        "left": [
+          "weather"
+        ],
+        "center": [
+          "p:yeppy-max.boa/button",
+          "dock"
+        ],
+        "right": [
+          "tray",
+          [
+            "p:archupdater.packages/packages",
+            "kb",
+            "wifi",
+            "bt",
+            "vol",
+            "bat"
+          ],
+          "timedate"
+        ]
+      },
+      "opacity": 100,
+      "visBarCount": 10,
+      "mediaShowDuration": false,
+      "mediaShowIcon": true,
+      "mediaShowControls": true,
+      "volStyle": "text",
+      "btStyle": "text",
+      "sysmonStyle": "wave",
+      "workspaceCount": 6,
+      "hideEmptyWorkspaces": true,
+      "workspacesStyle": "morph",
+      "timeStyle": "classic",
+      "wifiStyle": "text",
+      "kbStyle": "text",
+      "mediaInfoMode": "author",
+      "mediaWidth": 100,
+      "volShowPercent": true,
+      "btShowName": false,
+      "btShowIcon": true,
+      "wifiShowName": false,
+      "sysmonStats": [
+        "cpu",
+        "temp",
+        "ram",
+        "disk"
+      ],
+      "menuStyle": "icon",
+      "menuShowLauncher": true,
+      "visContinuous": false,
+      "batShowPercent": true,
+      "batShowIcon": true,
+      "mediaHideWhenIdle": true,
+      "menuItems": [
+        "nightlight",
+        "caffeine",
+        "shuffle"
+      ],
+      "visAlignment": "center",
+      "batStyle": "text",
+      "mediaStyle": "ambient",
+      "trayStyle": "default",
+      "weatherStyle": "default",
+      "workspacesAccent": "mauve",
+      "visAccent": "mauve",
+      "dockEnableScrolling": false,
+      "dockApps": [
+        {
+          "name": "Files",
+          "comment": "Access and organize files",
+          "desktop_id": "ski.desktop",
+          "icon": "ski"
+        },
+        {
+          "name": "Kitty",
+          "comment": "Fast, feature-rich, GPU based terminal",
+          "desktop_id": "kitty.desktop",
+          "icon": "kitty"
+        },
+        {
+          "name": "Firefox",
+          "comment": "Fast and private browser",
+          "desktop_id": "firefox",
+          "icon": "firefox"
+        },
+        {
+          "name": "Oracle VirtualBox",
+          "comment": "Run several virtual systems on a single host computer",
+          "desktop_id": "virtualbox",
+          "icon": "virtualbox"
+        },
+        {
+          "name": "Steam",
+          "comment": "Application for managing and playing games on Steam",
+          "desktop_id": "steam",
+          "icon": "steam"
+        }
+      ],
+      "micStyle": "text",
+      "wifiAccent": "#f1f2f3",
+      "volAccent": "#ffffff",
+      "micShowPercent": false,
+      "micAccent": "#ffffff",
+      "btAccent": "#ffffff",
+      "batAccent": "#ffffff",
+      "kbShowIcon": true,
+      "dockAccent": "mauve",
+      "timeShowDate": true,
+      "wifiShowIcon": true
+    },
+    "theme": {
+      "fontFamily": "Google Sans",
+      "borderRadius": 10,
+      "matugen": false,
+      "colors": {
+        "base": "#0c0e13",
+        "blue": "#4cc2ff",
+        "crust": "#141414",
+        "flamingo": "#000000",
+        "green": "#6ccb5f",
+        "lavender": "#99ebff",
+        "mantle": "#1c1c1c",
+        "maroon": "#c42b1c",
+        "mauve": "#60cdff",
+        "overlay0": "#484848",
+        "overlay1": "#616161",
+        "overlay2": "#7a7a7a",
+        "peach": "#ffb900",
+        "pink": "#c299ff",
+        "red": "#ff99a4",
+        "rosewater": "#e2e2e9",
+        "sapphire": "#0078d4",
+        "sky": "#0091f8",
+        "subtext0": "#cccccc",
+        "subtext1": "#a6a6a6",
+        "surface0": "#2c2c2c",
+        "surface1": "#323232",
+        "surface2": "#3d3d3d",
+        "teal": "#00b7c3",
+        "text": "#ffffff",
+        "yellow": "#fce100"
+      },
+      "elementOpacity": 100,
+      "blurBackground": false,
+      "blurStyle": "blur",
+      "mode": "dark",
+      "christmasDecorations": false
+    },
+    "notifications": {
+      "position": "bottom right",
+      "horizontalPosition": 88,
+      "verticalPosition": 85,
+      "showEmptyGraphic": true,
+      "defaultStyle": "classic",
+      "screenshotStyle": "material",
+      "weatherStyle": "classic",
+      "batteryStyle": "classic",
+      "updateStyle": "classic"
+    },
+    "dock": {
+      "enabled": false,
+      "position": "right",
+      "onTop": false,
+      "elementSize": 50,
+      "floating": false,
+      "background": true,
+      "exclusive": false,
+      "autohide": false,
+      "smartAutohide": true,
+      "autohideTimeout": 1500,
+      "overrideBoundsCorrection": false,
+      "enableScrolling": false,
+      "visibleElements": 7,
+      "scrollingElements": 7,
+      "maxVisibleElements": 7,
+      "maxElements": 7,
+      "hoverScale": 150,
+      "cascadeScale": false,
+      "focusRunning": true,
+      "showRunningIndicators": true,
+      "showRunningApps": true,
+      "runningScope": "auto",
+      "opacity": 100,
+      "iconsOnly": true
+    },
+    "launcher": {
+      "position": "bottom",
+      "width": 550,
+      "itemCount": 6,
+      "smartRanking": true,
+      "searchProvider": "google",
+      "appLayout": "list",
+      "gridRows": 4,
+      "gridShowNames": true
+    },
+    "widgets": {
+      "hideBarInRedactor": false,
+      "showDistances": true
+    },
+    "wallpaperTransition": {
+      "mode": "random",
+      "pool": [
+        "wave"
+      ],
+      "effects": {
+        "fade": {
+          "duration": 1000
+        },
+        "wipe": {
+          "duration": 1600,
+          "orientation": "random"
+        },
+        "circle": {
+          "duration": 1600,
+          "origin": "random"
+        },
+        "swipe": {
+          "duration": 1600,
+          "direction": "top_right"
+        },
+        "paint": {
+          "duration": 2400
+        },
+        "wave": {
+          "duration": 1800,
+          "direction": "random"
+        },
+        "blinds": {
+          "duration": 1600,
+          "orientation": "random"
+        },
+        "clock": {
+          "duration": 1800,
+          "origin": "center"
+        },
+        "hex": {
+          "duration": 2000,
+          "size": 80
+        },
+        "ink": {
+          "duration": 3000
+        }
+      }
+    },
+    "osd": {
+      "showKeyboardLayout": true,
+      "horizontalPosition": 50,
+      "verticalPosition": 90
+    }
+  },
+  "widgets": [
+    {
+      "type": "time",
+      "wType": "time",
+      "wVariant": "minimal",
+      "wX": 726.4080689749986,
+      "wY": 197.4059294829309,
+      "wWidth": 467.18386205000274,
+      "wHeight": 162.5940705170691,
+      "wOpacity": 1,
+      "wRotation": 0,
+      "wId": "w_1798797039718_326",
+      "stretchWidth": false,
+      "stretchHeight": false
+    }
+  ],
+  "plugins": [
+    {
+      "id": "archupdater.packages",
+      "name": "Arch updates"
+    },
+    {
+      "id": "blueberry.ambient",
+      "name": "Ambient"
+    },
+    {
+      "id": "blueberry.keybinds",
+      "name": "Keyboard shortcuts"
+    },
+    {
+      "id": "yeppy-max.boa",
+      "name": "Boa"
+    }
+  ],
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "lockscreen": {
+    "version": 3,
+    "ref": {
+      "w": 1920,
+      "h": 1080
+    },
+    "panel": {
+      "x": 735,
+      "y": 244.25,
+      "w": 480,
+      "h": 566,
+      "opacity": 1
+    },
+    "screen": [
+      {
+        "iid": "i_1793833182596_96501",
+        "itype": "clock",
+        "ivariant": "lockscreen",
+        "ix": 814,
+        "iy": 312,
+        "iw": 292,
+        "ih": 247,
+        "iopacity": 1,
+        "irotation": 0,
+        "iimage": ""
+      },
+      {
+        "showText": false,
+        "iid": "i_1796513198392_66084",
+        "itype": "fingerprint",
+        "ivariant": "classic",
+        "ix": 886,
+        "iy": 650,
+        "iw": 147,
+        "ih": 53,
+        "iopacity": 1,
+        "irotation": 0,
+        "iimage": ""
+      }
+    ],
+    "items": [
+      {
+        "iid": "i_1793682569163_35144",
+        "itype": "password",
+        "ivariant": "filled",
+        "ix": 50,
+        "iy": 440,
+        "iw": 380,
+        "ih": 40,
+        "iopacity": 1,
+        "irotation": 0,
+        "iimage": ""
+      },
+      {
+        "iid": "i_1793682569163_11180",
+        "itype": "user",
+        "ivariant": "filled",
+        "ix": 50,
+        "iy": 380,
+        "iw": 180,
+        "ih": 40,
+        "iopacity": 1,
+        "irotation": 0,
+        "iimage": ""
+      },
+      {
+        "iid": "i_1794118427992_78879",
+        "itype": "avatar",
+        "ivariant": "round",
+        "ix": 90,
+        "iy": 38.66666666666666,
+        "iw": 300,
+        "ih": 300,
+        "iopacity": 1,
+        "irotation": 0,
+        "iimage": ""
+      },
+      {
+        "iid": "i_1793682569163_8331",
+        "itype": "lockstatus",
+        "ivariant": "filled",
+        "ix": 250,
+        "iy": 380,
+        "iw": 180,
+        "ih": 40,
+        "iopacity": 1,
+        "irotation": 0,
+        "iimage": ""
+      },
+      {
+        "iid": "i_1793682569163_13600",
+        "itype": "battery",
+        "ivariant": "button",
+        "ix": 210.18599562363238,
+        "iy": 500,
+        "iw": 59.628008752735234,
+        "ih": 40.54704595185996,
+        "iopacity": 1,
+        "irotation": 0,
+        "iimage": ""
+      }
+    ]
+  },
+  "images": {},
+  "wallpaper": {
+    "file": "wallpaper.jpg",
+    "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-9xhmizwpov/wallpaper.jpg",
+    "sha256": "5f14342150e29589f4a31c1d529cc4cfc9eb70eb09d6cc5113c9cf2f3f31182d",
+    "width": 3840,
+    "height": 2400
+  },
+  "font": {
+    "file": "font.ttf",
+    "url": "https://github.com/ilyamiro/serpantinum-presets/releases/download/p-9xhmizwpov/font.ttf",
+    "sha256": "08f022f46f30b5fb77368a1c7b7033e494f73aaac045ca2063e71d5f3fb0df4f"
+  }
+}
